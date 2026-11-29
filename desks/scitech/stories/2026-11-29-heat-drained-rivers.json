@@ -1,0 +1,415 @@
+{
+ "id": "2026-11-29-heat-drained-rivers",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Record heat shrank the world's rivers and lakes. So where did the rain go?"
+  },
+  {
+   "id": "f1",
+   "text": "A study in the journal Science, led by the Chinese Academy of Sciences, tracked one hundred fifty river basins and over a million lakes. In twenty twenty-three and twenty twenty-four, the hottest years on record, global river flows ran about five point seven percent below normal."
+  },
+  {
+   "id": "f2",
+   "text": "Lakes and reservoirs lost nine point five percent of their stored water, the biggest synchronized drop since at least nineteen ninety-one. South America was hit hardest. Its river flows fell seventeen point eight percent, despite floods in places."
+  },
+  {
+   "id": "f3",
+   "text": "Hotter air pulls moisture from soils, rivers and lakes. And while global rainfall rose, much of it fell over the oceans. Co-author Sulagna Mishra calls it a paradox: a warmer world does not mean more usable water on land."
+  },
+  {
+   "id": "cta",
+   "text": "Will rivers bounce back in a cooler year? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE STUDY",
+   "seg": "f1",
+   "color": "accent"
+  },
+  {
+   "n": "02",
+   "name": "THE DROP",
+   "seg": "f2",
+   "color": "danger"
+  },
+  {
+   "n": "03",
+   "name": "WHERE THE RAIN WENT",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "violet"
+  }
+ ],
+ "upload": {
+  "title": "Record Heat Drained the World's Rivers and Lakes #shorts",
+  "description": "A new international study in the journal Science, led by the Chinese Academy of Sciences, finds that in 2023 and 2024, the two hottest years on record, global river flows ran about 5.7% below normal and water stored in lakes and reservoirs fell 9.5% (vs. the 1991–2020 average), the largest synchronized drop since at least 1991. South America was hit hardest, with river flows down 17.8% and lake and reservoir storage down 16.5%. The authors point to higher evaporation in hotter air and to extra rainfall falling largely over the oceans.\n\nSources: The Guardian, Nature World News, teleSUR, NewsBytes, Courthouse News, Science (journal); background: WMO State of Global Water Resources.\n\n#science #water #climate #rivers #drought #heat",
+  "tags": [
+   "science",
+   "news",
+   "water",
+   "rivers",
+   "lakes",
+   "reservoirs",
+   "drought",
+   "heat",
+   "climate",
+   "hydrology",
+   "South America",
+   "Amazon",
+   "Chinese Academy of Sciences",
+   "Science journal"
+  ],
+  "cover": "f2:South"
+ },
+ "thumbnail": {
+  "at": "f2:hardest.",
+  "focus": [
+   -60,
+   -8
+  ],
+  "zoom": 1.3,
+  "number": "−17.8%",
+  "numberColor": "danger",
+  "lines": [
+   [
+    "SOUTH AMERICA'S",
+    "text"
+   ],
+   [
+    "RIVERS",
+    "accent"
+   ]
+  ],
+  "source": "RIVER FLOW 2023–24 VS NORMAL · STUDY IN SCIENCE"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "f1 -0.1",
+   "view": [
+    {
+     "at": 0,
+     "lon": -20,
+     "lat": 10,
+     "R": 380
+    },
+    {
+     "at": 4.5,
+     "lon": -60,
+     "lat": -10,
+     "R": 620
+    }
+   ],
+   "chip": {
+    "text": "STUDY IN SCIENCE · NOV 2026",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "highlights": [
+    {
+     "iso": "BRA",
+     "color": "info",
+     "at": "hook:rivers",
+     "alpha": 0.5
+    }
+   ],
+   "headline": {
+    "at": "hook:the",
+    "lines": [
+     [
+      "RECORD HEAT",
+      "text",
+      96
+     ],
+     [
+      "RIVERS SHRANK",
+      "accent",
+      92
+     ]
+    ]
+   }
+  },
+  {
+   "type": "facts",
+   "from": "f1 -0.1",
+   "to": "f1:twenty -0.2",
+   "color": "accent",
+   "items": [
+    {
+     "icon": "flag",
+     "big": "CHINESE ACADEMY OF SCIENCES",
+     "text": "INTERNATIONAL TEAM · JOURNAL SCIENCE",
+     "color": "accent",
+     "at": "f1 +0.3"
+    },
+    {
+     "icon": "drop",
+     "big": "150 RIVER BASINS",
+     "text": "MAJOR BASINS WORLDWIDE",
+     "color": "info",
+     "at": "f1:hundred"
+    },
+    {
+     "icon": "eye",
+     "big": "1.2 MILLION+ LAKES",
+     "text": "LAKES & RESERVOIRS · BY SATELLITE · 1991–2025",
+     "color": "ok",
+     "at": "f1:million"
+    }
+   ],
+   "source": "SOURCE: STUDY IN SCIENCE VIA THE GUARDIAN, NATURE WORLD NEWS"
+  },
+  {
+   "type": "counter",
+   "from": "f1:twenty -0.2",
+   "to": "f2 -0.1",
+   "label": "GLOBAL RIVER FLOW",
+   "sublabel": "2023–24 · VS 1991–2020 NORMAL",
+   "icon": "drop",
+   "color": "danger",
+   "value": 5.7,
+   "start": 0,
+   "prefix": "−",
+   "suffix": "%",
+   "decimals": 1,
+   "at": "f1:twenty +0.3",
+   "doneAt": "f1:percent +0.3",
+   "note": "THE TWO HOTTEST YEARS ON RECORD",
+   "source": "SOURCE: STUDY IN SCIENCE VIA THE GUARDIAN, TELESUR"
+  },
+  {
+   "type": "bars",
+   "from": "f2 -0.1",
+   "to": "f2:South -0.2",
+   "label": "GLOBAL SURFACE WATER, 2023–24",
+   "sublabel": "VS 1991–2020 · BIGGEST JOINT DROP SINCE ≥1991",
+   "bars": [
+    {
+     "label": "RIVER FLOW",
+     "value": 5.7,
+     "display": "−5.7%",
+     "color": "info",
+     "at": "f2 +0.1",
+     "dur": 0.8
+    },
+    {
+     "label": "LAKES & RESERVOIRS",
+     "value": 9.5,
+     "display": "−9.5%",
+     "color": "danger",
+     "at": "f2:nine",
+     "dur": 0.8
+    }
+   ],
+   "source": "SOURCE: STUDY IN SCIENCE VIA THE GUARDIAN, NEWSBYTES"
+  },
+  {
+   "type": "map",
+   "from": "f2:South -0.2",
+   "to": "f3 -0.1",
+   "center": [
+    -60,
+    -15
+   ],
+   "camera": [
+    {
+     "at": "f2:South -0.2",
+     "lon": -60,
+     "lat": -15,
+     "dist": 95,
+     "pitch": 15,
+     "yaw": 0,
+     "oy": 170
+    },
+    {
+     "at": "f2:flows",
+     "lon": -60,
+     "lat": -10,
+     "dist": 80,
+     "pitch": 35,
+     "yaw": 5,
+     "oy": 200
+    },
+    {
+     "at": "f3 -0.1",
+     "lon": -58,
+     "lat": -8,
+     "dist": 72,
+     "pitch": 45,
+     "yaw": 8,
+     "oy": 210
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "BRA",
+     "color": "danger",
+     "alpha": 0.8,
+     "fill": 0.3,
+     "glow": 10,
+     "at": "f2:South"
+    },
+    {
+     "kind": "tint",
+     "iso": "PER",
+     "color": "danger",
+     "alpha": 0.6,
+     "fill": 0.2,
+     "at": "f2:South +0.2"
+    },
+    {
+     "kind": "tint",
+     "iso": "BOL",
+     "color": "danger",
+     "alpha": 0.6,
+     "fill": 0.2,
+     "at": "f2:South +0.3"
+    },
+    {
+     "kind": "tint",
+     "iso": "COL",
+     "color": "danger",
+     "alpha": 0.6,
+     "fill": 0.2,
+     "at": "f2:South +0.4"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -60.0,
+      -3.1
+     ],
+     "style": "pulse",
+     "color": "info",
+     "at": "f2:flows",
+     "label": {
+      "text": "AMAZON BASIN",
+      "sub": "RECORD LOW 2023 · PER WMO",
+      "dx": 60,
+      "dy": -90
+     }
+    },
+    {
+     "kind": "card",
+     "screen": [
+      60,
+      290,
+      620
+     ],
+     "title": "SOUTH AMERICA, 2023–24",
+     "badge": "HIT HARDEST",
+     "color": "danger",
+     "at": "f2:hardest.",
+     "rows": [
+      {
+       "icon": "drop",
+       "text": "RIVER FLOW −17.8%",
+       "at": "f2:seventeen"
+      },
+      {
+       "icon": "x",
+       "text": "LAKES & RESERVOIRS −16.5%",
+       "at": "f2:seventeen +0.8"
+      },
+      {
+       "icon": "rain",
+       "text": "YET PARTS OF IT FLOODED",
+       "at": "f2:floods"
+      }
+     ]
+    },
+    {
+     "kind": "note",
+     "text": "SOURCE: STUDY IN SCIENCE VIA THE GUARDIAN, TELESUR · WMO (AMAZON LOW)",
+     "y": 1180
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "from": "f3 -0.1",
+   "to": "cta -0.1",
+   "label": "WHERE THE WATER WENT",
+   "color": "violet",
+   "steps": [
+    {
+     "icon": "thermo",
+     "title": "HOTTER AIR",
+     "sub": "MORE EVAPORATION FROM SOIL, RIVERS, LAKES",
+     "color": "heat",
+     "at": "f3:Hotter"
+    },
+    {
+     "icon": "rain",
+     "title": "MORE RAIN · OVER OCEANS",
+     "sub": "GLOBAL RAINFALL ROSE",
+     "color": "info",
+     "at": "f3:oceans"
+    },
+    {
+     "icon": "drop",
+     "title": "LESS WATER ON LAND",
+     "sub": "\"A PARADOX\" · SULAGNA MISHRA, CO-AUTHOR",
+     "color": "danger",
+     "at": "f3:paradox"
+    }
+   ],
+   "source": "SOURCES: STUDY AUTHORS VIA THE GUARDIAN, TELESUR, NEWSBYTES"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -60,
+     "lat": -10,
+     "R": 800
+    },
+    {
+     "at": "cta +1",
+     "lon": -40,
+     "lat": 0,
+     "R": 560
+    },
+    {
+     "at": "end",
+     "lon": -30,
+     "lat": 5,
+     "R": 520
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -60.0,
+      -3.1
+     ],
+     "color": "info"
+    }
+   ],
+   "lines": [
+    [
+     "RIVERS BACK",
+     "text"
+    ],
+    [
+     "IN A COOLER YEAR?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "STUDY IN SCIENCE (CHINESE ACADEMY OF SCIENCES-LED) · THE GUARDIAN",
+    "NATURE WORLD NEWS · TELESUR · NEWSBYTES · COURTHOUSE NEWS · WMO",
+    "FIGURES VS 1991–2020 AVERAGE · AS REPORTED, PAPER NOT ACCESSED"
+   ]
+  }
+ ]
+}
