@@ -4,7 +4,7 @@ Evergreen questions behind the news. Pick one that ties to this week's headlines
 
 ## Open
 - Bab al-Mandab and Suez: the Red Sea route explained
-- Iran's network of allies: how the "axis of resistance" works
+- Iran's network of allies: how the "axis of resistance" works (teased in the 2026-11-29 recap for Wed Dec 2)
 - How sanctions on oil actually work (price caps, shadow fleets, who pays)
 - Taiwan Strait: why the world's chips depend on 130 kilometres of water
 - The South China Sea: islands, reefs and the fight over who owns the sea
