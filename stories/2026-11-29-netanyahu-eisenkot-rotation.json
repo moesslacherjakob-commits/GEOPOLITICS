@@ -1,0 +1,446 @@
+{
+ "id": "2026-11-29-netanyahu-eisenkot-rotation",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Netanyahu just offered his rival the prime minister's job first. Why now?"
+  },
+  {
+   "id": "f1",
+   "text": "Israel's caretaker prime minister made the offer on X on Saturday. Opposition leader Gadi Eisenkot would lead a rotating unity government first, with Netanyahu as alternate. Netanyahu said his Likud, as the bigger party, should naturally lead, but he would drop that this time."
+  },
+  {
+   "id": "f2",
+   "text": "Here is the math. Likud won twenty-seven seats, Eisenkot's Yashar twenty-one. Neither bloc reached sixty-one of one hundred twenty. President Isaac Herzog gave Eisenkot the mandate, and his deadline to form a government is December sixth."
+  },
+  {
+   "id": "f3",
+   "text": "Eisenkot said he would test over the next twenty-four hours whether Likud is serious. Likud says the two meet on Sunday. Avigdor Liberman, an Eisenkot ally, warned the offer could be a ploy to derail a government without Likud."
+  },
+  {
+   "id": "cta",
+   "text": "Will Israel have a new government by December sixth? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE OFFER",
+   "seg": "f1",
+   "color": "accent"
+  },
+  {
+   "n": "02",
+   "name": "THE MATH",
+   "seg": "f2",
+   "color": "info"
+  },
+  {
+   "n": "03",
+   "name": "24 HOURS",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "danger"
+  }
+ ],
+ "upload": {
+  "title": "Netanyahu Offers Eisenkot the Top Job First. Why? #shorts",
+  "description": "On Saturday, November 28, 2026, Israel's caretaker Prime Minister Benjamin Netanyahu said in a post on X that he was willing to let opposition leader Gadi Eisenkot serve first as prime minister in a rotating national unity government, with Netanyahu as alternate prime minister at the start of the term (France 24/AFP, Times of Israel, Al Jazeera). Netanyahu wrote that because Likud has more seats than Eisenkot's Yashar it should \"naturally\" lead, but that he was willing to give up that principle this time. Reports differ on the length of each turn. In the October 27 election Likud won 27 seats and Yashar 21 (final results certified Nov 4, per JTA/Jerusalem Post); parties in Netanyahu's bloc won 53 seats, Eisenkot's bloc 48 and Arab-led parties 19 — none reached the 61 needed in the 120-seat Knesset. President Isaac Herzog tasked Eisenkot with forming a government; his deadline is December 6. Eisenkot said: \"If Likud is ready for genuine unity, I am prepared to see how serious it is over the next 24 hours\" and invited Netanyahu to immediate talks. Likud said the two would meet on Sunday. Yisrael Beytenu leader Avigdor Liberman, who has a coalition deal with Yashar, warned the offer could be a ploy to derail a government without Likud; Democrats leader Yair Golan rejected it. No agreement had been reached at the time of production.\n\nSources:\nFrance 24 / AFP, Nov 28, 2026: Israel's Netanyahu proposes rival Eisenkot serve as first PM in rotating premiership\nFrance 24 / AFP, Nov 28, 2026: Eisenkot invites Netanyahu to immediate coalition talks after rotating PM offer\nThe Times of Israel, Nov 28, 2026: Fearing he'll lose power, Netanyahu offers Eisenkot first turn as PM in unity government\nAl Jazeera, Nov 28, 2026: Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot\nAl Jazeera, Nov 28, 2026: Israel unity government talks stall: What happens now?\nThe Business Standard (TBS), Nov 28, 2026: Netanyahu offers to join unity government led by opposition rival Eisenkot\nJTA: Israel Election Results 2026\nThe Jerusalem Post, Oct 29, 2026: Likud is Israel's biggest party with 27 seats\n\n#geopolitics #Israel #Netanyahu #Eisenkot #Knesset #unitygovernment",
+  "tags": [
+   "geopolitics",
+   "Israel",
+   "Netanyahu",
+   "Eisenkot",
+   "unity government",
+   "rotation",
+   "Knesset",
+   "Likud",
+   "Yashar",
+   "world news"
+  ],
+  "cover": "f1 +2"
+ },
+ "thumbnail": {
+  "at": "f3:test",
+  "focus": "Jerusalem",
+  "zoom": 1.5,
+  "number": "24H",
+  "numberColor": "danger",
+  "lines": [
+   [
+    "TO TEST IT",
+    "text"
+   ],
+   [
+    "REAL OFFER?",
+    "accent"
+   ]
+  ],
+  "source": "EISENKOT · NOV 28 · DEADLINE DEC 6"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": 28,
+     "lat": 30,
+     "R": 380
+    },
+    {
+     "at": 3.4,
+     "lon": 35,
+     "lat": 31.6,
+     "R": 640
+    }
+   ],
+   "chip": {
+    "text": "ISRAEL · NOV 28, 2026",
+    "at": 0.25
+   },
+   "highlights": [
+    {
+     "iso": "ISR",
+     "color": "accent",
+     "at": "hook:Netanyahu",
+     "alpha": 0.6
+    }
+   ],
+   "markers": [
+    {
+     "loc": "Jerusalem",
+     "color": "accent",
+     "at": "hook:offered",
+     "label": "KNESSET",
+     "sub": "61 OF 120 NEEDED",
+     "dx": -130,
+     "dy": -80,
+     "big": true
+    }
+   ],
+   "headline": {
+    "at": "hook:offered",
+    "lines": [
+     [
+      "RIVAL GOES",
+      "text",
+      104
+     ],
+     [
+      "FIRST?",
+      "accent",
+      120
+     ]
+    ]
+   },
+   "card": {
+    "at": "hook:Why",
+    "icon": "flag",
+    "iconColor": "info",
+    "color": "info",
+    "kicker": "ROTATION OFFER",
+    "title": "WHY NOW?",
+    "reticle": false
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "cta -0.1",
+   "center": [
+    35,
+    31.6
+   ],
+   "detail": [
+    "ISR"
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": 35,
+     "lat": 31.6,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0
+    },
+    {
+     "at": "f1 +0.5",
+     "lon": 35.0,
+     "lat": 31.8,
+     "dist": 6.3,
+     "pitch": 50,
+     "yaw": 8,
+     "oy": 190
+    },
+    {
+     "at": "f1:Netanyahu -0.3",
+     "lon": 34.95,
+     "lat": 31.9,
+     "dist": 4.9,
+     "pitch": 54,
+     "yaw": -6,
+     "oy": 200
+    },
+    {
+     "at": "f2 +0.2",
+     "lon": 35.1,
+     "lat": 31.7,
+     "dist": 7.0,
+     "pitch": 46,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "f2:President -0.3",
+     "lon": 35.2,
+     "lat": 31.78,
+     "dist": 4.2,
+     "pitch": 52,
+     "yaw": 10,
+     "oy": 200
+    },
+    {
+     "at": "f3 +0.2",
+     "lon": 35.0,
+     "lat": 31.9,
+     "dist": 5.6,
+     "pitch": 50,
+     "yaw": -8,
+     "oy": 190
+    },
+    {
+     "at": "cta +0.4",
+     "lon": 35.0,
+     "lat": 31.6,
+     "dist": 9.8,
+     "pitch": 40,
+     "yaw": 0,
+     "oy": 200
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "ISR",
+     "color": "accent",
+     "alpha": 0.5,
+     "fill": 0.08,
+     "at": "f1"
+    },
+    {
+     "kind": "marker",
+     "loc": "Jerusalem",
+     "style": "pulse",
+     "color": "accent",
+     "at": "f1",
+     "until": "cta -0.2",
+     "label": {
+      "text": "JERUSALEM",
+      "sub": "KNESSET · 120 SEATS",
+      "dx": 150,
+      "dy": 120,
+      "until": "f2:President -0.2"
+     }
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      620
+     ],
+     "kicker": "NETANYAHU ON X · NOV 28 · PARAPHRASED",
+     "text": "EISENKOT FIRST, ME AS ALTERNATE",
+     "color": "accent",
+     "at": "f1:Opposition",
+     "until": "f1:Netanyahu -0.2"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      620
+     ],
+     "kicker": "NETANYAHU · PARAPHRASED",
+     "text": "LIKUD WOULD \"NATURALLY\" LEAD — HE'LL DROP THAT",
+     "color": "danger",
+     "at": "f1:Netanyahu",
+     "until": "f2 -0.2"
+    },
+    {
+     "kind": "tag",
+     "loc": "Jerusalem",
+     "text": "PRESIDENT HERZOG",
+     "sub": "MANDATE TO EISENKOT",
+     "color": "info",
+     "dx": -170,
+     "dy": -170,
+     "at": "f2:President",
+     "until": "f2$ -0.1"
+    },
+    {
+     "kind": "stamp",
+     "text": "DEADLINE DEC 6",
+     "icon": "flag",
+     "color": "danger",
+     "screen": [
+      540,
+      1080
+     ],
+     "at": "f2:December",
+     "until": "f3 -0.2",
+     "note": "TO FORM A GOVERNMENT"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      620
+     ],
+     "kicker": "GADI EISENKOT · YASHAR",
+     "text": "\"SEE HOW SERIOUS IT IS OVER THE NEXT 24 HOURS\"",
+     "color": "info",
+     "at": "f3",
+     "until": "f3:Likud#1 -0.2"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      620
+     ],
+     "kicker": "AVIGDOR LIBERMAN · EISENKOT ALLY",
+     "text": "COULD BE A PLOY",
+     "color": "violet",
+     "at": "f3:warned",
+     "until": "cta -0.2"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "from": "f2 -0.1",
+   "to": "f2:President -0.15",
+   "label": "KNESSET SEATS · OCT 27 ELECTION",
+   "sublabel": "FINAL RESULTS · 61 OF 120 NEEDED",
+   "color": "info",
+   "bars": [
+    {
+     "label": "LIKUD",
+     "value": 27,
+     "display": "27",
+     "color": "danger",
+     "at": "f2:Likud",
+     "dur": 1.0
+    },
+    {
+     "label": "YASHAR",
+     "value": 21,
+     "display": "21",
+     "color": "info",
+     "at": "f2:Yashar",
+     "dur": 1.0
+    }
+   ],
+   "source": "CENTRAL ELECTIONS COMMITTEE VIA JTA · JPOST"
+  },
+  {
+   "type": "timeline",
+   "from": "f3:Likud#1 -0.15",
+   "to": "f3:warned -0.15",
+   "label": "THE CLOCK",
+   "color": "accent",
+   "items": [
+    {
+     "date": "OCT 27",
+     "title": "ELECTION",
+     "sub": "NO MAJORITY",
+     "at": "f3:Likud#1"
+    },
+    {
+     "date": "NOV 28",
+     "title": "ROTATION OFFER",
+     "sub": "NETANYAHU ON X",
+     "color": "accent",
+     "at": "f3:Likud#1 +0.4"
+    },
+    {
+     "date": "NOV 29",
+     "title": "TALKS",
+     "sub": "PER LIKUD",
+     "color": "info",
+     "at": "f3:meet"
+    },
+    {
+     "date": "DEC 6",
+     "title": "MANDATE ENDS",
+     "sub": "EISENKOT'S DEADLINE",
+     "color": "danger",
+     "big": true,
+     "at": "f3:Sunday"
+    }
+   ],
+   "source": "FRANCE 24 · TIMES OF ISRAEL · AL JAZEERA"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.4",
+     "lon": 35,
+     "lat": 31.6,
+     "R": 900
+    },
+    {
+     "at": "cta +1",
+     "lon": 35,
+     "lat": 31.6,
+     "R": 620
+    },
+    {
+     "at": "end",
+     "lon": 35,
+     "lat": 31.7,
+     "R": 620
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "ISR",
+     "color": "accent",
+     "alpha": 0.7
+    }
+   ],
+   "markers": [
+    {
+     "loc": "Jerusalem",
+     "color": "accent"
+    }
+   ],
+   "lines": [
+    [
+     "NEW GOVERNMENT",
+     "text"
+    ],
+    [
+     "BY DECEMBER 6?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "FRANCE 24/AFP, TIMES OF ISRAEL, AL JAZEERA, TBS,",
+    "JTA, JERUSALEM POST · NOV 28, 2026"
+   ]
+  }
+ ]
+}
