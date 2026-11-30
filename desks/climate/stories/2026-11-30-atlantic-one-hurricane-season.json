@@ -1,0 +1,736 @@
+{
+ "id": "2026-11-30-atlantic-one-hurricane-season",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "One hurricane all season, the fewest since nineteen twenty-five. So where did they go?"
+  },
+  {
+   "id": "f1",
+   "text": "The Atlantic hurricane season ended today. Ten named storms formed, but only one became a hurricane. Isaias peaked at a hundred and twenty miles per hour and came ashore near Destin, Florida, on October ninth. Reports call it the fewest Atlantic hurricanes in a season since nineteen twenty-five."
+  },
+  {
+   "id": "f2",
+   "text": "The reason, according to Colorado State University, is a very strong El Niño. It brought record wind shear over the Caribbean and the western Atlantic, winds that tear storms apart. Colorado State says total storm energy was the lowest since nineteen eighty-three."
+  },
+  {
+   "id": "f3",
+   "text": "The Pacific got the opposite. The Eastern Pacific saw twenty named storms and ten hurricanes, according to figures based on NOAA data. AccuWeather says total storm energy broke the Pacific record set in twenty eighteen."
+  },
+  {
+   "id": "cta",
+   "text": "Will the Atlantic stay this quiet next season? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE SEASON",
+   "seg": "f1",
+   "color": "info"
+  },
+  {
+   "n": "02",
+   "name": "THE REASON",
+   "seg": "f2",
+   "color": "accent"
+  },
+  {
+   "n": "03",
+   "name": "THE CONTRAST",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "danger"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": -55,
+     "lat": 20,
+     "R": 420
+    },
+    {
+     "at": 3.8,
+     "lon": -80,
+     "lat": 25,
+     "R": 600
+    }
+   ],
+   "chip": {
+    "text": "ATLANTIC · 2026 SEASON",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "headline": {
+    "at": "hook:all",
+    "lines": [
+     [
+      "ONE HURRICANE",
+      "text",
+      120
+     ],
+     [
+      "ALL SEASON",
+      "accent",
+      110
+     ]
+    ]
+   },
+   "markers": [
+    {
+     "loc": "Destin, US",
+     "color": "storm",
+     "at": "hook:fewest",
+     "label": "ISAIAS",
+     "dx": 60,
+     "dy": -80
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "f3",
+   "center": [
+    -82,
+    20
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": -80,
+     "lat": 25,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0,
+     "oy": 0
+    },
+    {
+     "at": "f1 +1.2",
+     "lon": -70,
+     "lat": 22,
+     "dist": 75,
+     "pitch": 28,
+     "yaw": 0,
+     "oy": 140
+    },
+    {
+     "at": "f1:Isaias -0.3",
+     "lon": -90,
+     "lat": 26,
+     "dist": 30,
+     "pitch": 38,
+     "yaw": -6,
+     "oy": 160
+    },
+    {
+     "at": "f1:ashore",
+     "lon": -87.5,
+     "lat": 28.5,
+     "dist": 20,
+     "pitch": 42,
+     "yaw": 0,
+     "oy": 170
+    },
+    {
+     "at": "f2",
+     "lon": -105,
+     "lat": 8,
+     "dist": 150,
+     "pitch": 18,
+     "yaw": 0,
+     "oy": 120
+    },
+    {
+     "at": "f2:It -0.4",
+     "lon": -105,
+     "lat": 8,
+     "dist": 150,
+     "pitch": 18,
+     "yaw": 0,
+     "oy": 120
+    },
+    {
+     "at": "f2:shear -0.4",
+     "lon": -72,
+     "lat": 18,
+     "dist": 70,
+     "pitch": 32,
+     "yaw": 4,
+     "oy": 150
+    },
+    {
+     "at": "f2:Colorado#1",
+     "lon": -68,
+     "lat": 20,
+     "dist": 80,
+     "pitch": 30,
+     "yaw": 0,
+     "oy": 140
+    }
+   ],
+   "layers": [
+    {
+     "kind": "marker",
+     "loc": [
+      -76,
+      26
+     ],
+     "style": "dot",
+     "color": "storm",
+     "at": "f1:Ten",
+     "until": "f1:Isaias -0.3"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -64,
+      19
+     ],
+     "style": "dot",
+     "color": "storm",
+     "at": "f1:Ten +0.1",
+     "until": "f1:Isaias -0.3"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -77,
+      29
+     ],
+     "style": "dot",
+     "color": "storm",
+     "at": "f1:Ten +0.2",
+     "until": "f1:Isaias -0.3"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -54,
+      24
+     ],
+     "style": "dot",
+     "color": "storm",
+     "at": "f1:Ten +0.3",
+     "until": "f1:Isaias -0.3"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -86,
+      25.5
+     ],
+     "text": "10 NAMED STORMS",
+     "sub": "ONLY 1 HURRICANE · PER REPORTS",
+     "color": "info",
+     "dx": -60,
+     "dy": -280,
+     "at": "f1:named",
+     "until": "f1:Isaias -0.3"
+    },
+    {
+     "kind": "track",
+     "at": "f1:Isaias -0.4",
+     "until": "f2",
+     "color": "storm",
+     "name": "ISAIAS",
+     "sub": "PEAK 120 MPH · OCT 9 · NHC",
+     "now": 4,
+     "cone": false,
+     "points": [
+      {
+       "loc": [
+        -94.6,
+        21.6
+       ],
+       "cat": "TS",
+       "label": "FORMS · OCT 7",
+       "dx": 18,
+       "dy": 30,
+       "until": "f1:ashore"
+      },
+      {
+       "loc": [
+        -92.6,
+        23.3
+       ],
+       "cat": 1
+      },
+      {
+       "loc": [
+        -89.8,
+        25.3
+       ],
+       "cat": 2
+      },
+      {
+       "loc": [
+        -87.3,
+        26.9
+       ],
+       "cat": 3,
+       "label": "PEAK 120 MPH",
+       "dx": 22,
+       "dy": 8,
+       "big": true
+      },
+      {
+       "loc": [
+        -86.5,
+        30.4
+       ],
+       "cat": 2
+      }
+     ],
+     "steps": [
+      {
+       "at": "f1:Isaias",
+       "to": 3,
+       "dur": 2.4
+      },
+      {
+       "at": "f1:ashore",
+       "to": 4,
+       "dur": 1.2
+      }
+     ],
+     "nameDx": -60,
+     "nameDy": -100,
+     "nameUntil": "f1:Destin -0.2"
+    },
+    {
+     "kind": "marker",
+     "loc": "Destin, US",
+     "style": "pulse",
+     "color": "accent",
+     "at": "f1:Destin",
+     "until": "f2",
+     "label": {
+      "text": "DESTIN, FLORIDA",
+      "sub": "LANDFALL · OCT 9",
+      "dx": 60,
+      "dy": -220
+     }
+    },
+    {
+     "kind": "note",
+     "text": "STORM POSITIONS APPROXIMATE",
+     "y": 1170,
+     "at": "f1 +0.5",
+     "until": "f2"
+    },
+    {
+     "kind": "field",
+     "at": "f2 +0.2",
+     "until": "f2:It +0.3",
+     "palette": "heat",
+     "alpha": 0.65,
+     "grow": 1.4,
+     "pulse": true,
+     "blobs": [
+      {
+       "loc": [
+        -110,
+        0
+       ],
+       "r": 14,
+       "v": 0.9
+      },
+      {
+       "loc": [
+        -135,
+        0
+       ],
+       "r": 13,
+       "v": 0.8
+      },
+      {
+       "loc": [
+        -88,
+        -3
+       ],
+       "r": 7,
+       "v": 0.7
+      }
+     ]
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -115,
+      0
+     ],
+     "text": "VERY STRONG EL NIÑO",
+     "sub": "WARM PACIFIC WATER · PER CSU",
+     "color": "accent",
+     "dx": 40,
+     "dy": -280,
+     "at": "f2:El",
+     "until": "f2:It"
+    },
+    {
+     "kind": "field",
+     "at": "f2:shear -0.3",
+     "until": "f3",
+     "palette": [
+      "#1b3a5c",
+      "#4fa3d9",
+      "#d9f2ff"
+     ],
+     "alpha": 0.6,
+     "grow": 1.4,
+     "pulse": true,
+     "blobs": [
+      {
+       "loc": [
+        -75,
+        16
+       ],
+       "r": 7,
+       "v": 0.9
+      },
+      {
+       "loc": [
+        -62,
+        15
+       ],
+       "r": 7,
+       "v": 0.85
+      },
+      {
+       "loc": [
+        -58,
+        24
+       ],
+       "r": 6,
+       "v": 0.7
+      },
+      {
+       "loc": [
+        -82,
+        22
+       ],
+       "r": 5,
+       "v": 0.7
+      }
+     ]
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -70,
+      17
+     ],
+     "text": "RECORD WIND SHEAR",
+     "sub": "CARIBBEAN · W. ATLANTIC · PER CSU",
+     "color": "info",
+     "dx": -200,
+     "dy": -270,
+     "at": "f2:shear",
+     "until": "f2:Colorado#1"
+    },
+    {
+     "kind": "stamp",
+     "text": "LOWEST SINCE 1983",
+     "icon": "storm",
+     "color": "accent",
+     "screen": [
+      540,
+      520
+     ],
+     "note": "TOTAL STORM ENERGY · PER COLORADO STATE UNIV.",
+     "at": "f2:lowest",
+     "until": "f3"
+    },
+    {
+     "kind": "note",
+     "text": "WARM-WATER AND SHEAR AREAS ILLUSTRATIVE",
+     "y": 1170,
+     "at": "f2 +0.2",
+     "until": "f3"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "from": "f3",
+   "to": "cta -0.1",
+   "center": [
+    -110,
+    15
+   ],
+   "camera": [
+    {
+     "at": "f3",
+     "lon": -80,
+     "lat": 20,
+     "dist": 90,
+     "pitch": 28,
+     "yaw": 0,
+     "oy": 140
+    },
+    {
+     "at": "f3:Eastern",
+     "lon": -112,
+     "lat": 16,
+     "dist": 70,
+     "pitch": 34,
+     "yaw": -4,
+     "oy": 150
+    },
+    {
+     "at": "cta -0.1",
+     "lon": -108,
+     "lat": 17,
+     "dist": 80,
+     "pitch": 30,
+     "yaw": 0,
+     "oy": 140
+    }
+   ],
+   "layers": [
+    {
+     "kind": "marker",
+     "loc": [
+      -105,
+      14
+     ],
+     "style": "dot",
+     "color": "danger",
+     "at": "f3:Pacific",
+     "until": "cta -0.1"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -112,
+      17
+     ],
+     "style": "dot",
+     "color": "danger",
+     "at": "f3:Pacific +0.1",
+     "until": "cta -0.1"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -120,
+      13
+     ],
+     "style": "dot",
+     "color": "danger",
+     "at": "f3:Pacific +0.2",
+     "until": "cta -0.1"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -98,
+      12
+     ],
+     "style": "dot",
+     "color": "danger",
+     "at": "f3:Pacific +0.3",
+     "until": "cta -0.1"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -128,
+      16
+     ],
+     "style": "dot",
+     "color": "danger",
+     "at": "f3:Pacific +0.4",
+     "until": "cta -0.1"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -109,
+      20
+     ],
+     "style": "dot",
+     "color": "danger",
+     "at": "f3:Pacific +0.5",
+     "until": "cta -0.1"
+    },
+    {
+     "kind": "marker",
+     "loc": "Destin, US",
+     "style": "dot",
+     "color": "storm",
+     "at": "f3",
+     "until": "cta -0.1",
+     "label": {
+      "text": "ATLANTIC: 1",
+      "sub": "ISAIAS",
+      "dx": -220,
+      "dy": -160
+     }
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -112,
+      15
+     ],
+     "text": "EASTERN PACIFIC",
+     "sub": "RECORD-BREAKING SEASON · PER ACCUWEATHER",
+     "color": "danger",
+     "dx": -80,
+     "dy": -300,
+     "at": "f3:AccuWeather",
+     "until": "cta -0.1"
+    },
+    {
+     "kind": "note",
+     "text": "STORM DOTS ILLUSTRATIVE",
+     "y": 1170,
+     "at": "f3:Pacific",
+     "until": "cta -0.1"
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "from": "f1:Reports -0.1",
+   "to": "f1$ +0.3",
+   "items": [
+    {
+     "icon": "storm",
+     "big": "10",
+     "text": "NAMED STORMS",
+     "color": "info",
+     "at": "f1:Reports"
+    },
+    {
+     "icon": "storm",
+     "big": "1",
+     "text": "HURRICANE · ISAIAS",
+     "color": "accent",
+     "at": "f1:fewest"
+    },
+    {
+     "icon": "flag",
+     "big": "1925",
+     "text": "LAST SEASON WITH SO FEW",
+     "color": "danger",
+     "at": "f1:nineteen"
+    }
+   ],
+   "source": "SOURCE: SEASON TALLIES PER KNOE, CBS12, WEATHER.COM, KXAN"
+  },
+  {
+   "type": "counter",
+   "from": "f3:twenty -0.2",
+   "to": "f3:AccuWeather -0.2",
+   "label": "NAMED STORMS",
+   "sublabel": "EASTERN PACIFIC · 2026",
+   "icon": "storm",
+   "color": "danger",
+   "value": 20,
+   "start": 0,
+   "prefix": "",
+   "suffix": "",
+   "decimals": 0,
+   "at": "f3:twenty",
+   "doneAt": "f3:storms",
+   "note": "10 BECAME HURRICANES · ATLANTIC: 1",
+   "source": "SOURCE: NOAA DATA VIA PHYS.ORG"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "lines": [
+    [
+     "ONE ATLANTIC HURRICANE.",
+     "text"
+    ],
+    [
+     "AS QUIET NEXT SEASON?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "COLORADO STATE UNIV. · NOAA / NHC · ACCUWEATHER · WEATHER.COM · KXAN · CBS12",
+    "NOV 30, 2026 · STORM POSITIONS AND AREAS APPROXIMATE"
+   ],
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -95,
+     "lat": 18,
+     "R": 560
+    },
+    {
+     "at": "cta +1",
+     "lon": -90,
+     "lat": 20,
+     "R": 520
+    },
+    {
+     "at": "end",
+     "lon": -90,
+     "lat": 20,
+     "R": 520
+    }
+   ],
+   "markers": [
+    {
+     "loc": "Destin, US",
+     "color": "storm"
+    }
+   ]
+  }
+ ],
+ "upload": {
+  "title": "El Niño Left the Atlantic With Just One Hurricane #shorts",
+  "description": "The 2026 Atlantic hurricane season ended on November 30 with ten named storms and only one hurricane, Isaias, which peaked at 120 mph and came ashore near Destin, Florida, on October 9. Reports call it the fewest Atlantic hurricanes in a season since 1925. Colorado State University points to a very strong El Niño that brought record wind shear over the Caribbean and western Atlantic; total storm energy was the lowest since 1983. The Eastern Pacific saw the opposite: 20 named storms and ten hurricanes, and AccuWeather says Pacific storm energy broke the 2018 record.\n\nSources: Colorado State University seasonal verification; NOAA / National Hurricane Center (via Reuters, phys.org); AccuWeather; The Weather Channel (weather.com); KXAN; KNOE; CBS12 (based on search-result excerpts). Storm positions and shaded areas on the map are approximate and illustrative.\n\n#climate #weather #hurricane #elnino #hurricaneseason #atlantic",
+  "tags": [
+   "climate",
+   "weather",
+   "extreme weather",
+   "news",
+   "hurricane season",
+   "Atlantic hurricane season 2026",
+   "Isaias",
+   "El Niño",
+   "wind shear",
+   "Eastern Pacific",
+   "NOAA",
+   "Colorado State University"
+  ],
+  "cover": "f1:ashore +1"
+ },
+ "thumbnail": {
+  "at": "f1:ashore +1.2",
+  "number": "1 HURRICANE",
+  "numberColor": "storm",
+  "source": "2026 ATLANTIC SEASON · PER REPORTS",
+  "focus": [
+   -88,
+   27.5
+  ],
+  "zoom": 1.3,
+  "lines": [
+   [
+    "FEWEST SINCE 1925",
+    "accent"
+   ],
+   [
+    "PACIFIC: A RECORD",
+    "text"
+   ]
+  ]
+ }
+}
