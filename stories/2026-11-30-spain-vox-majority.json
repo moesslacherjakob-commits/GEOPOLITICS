@@ -1,0 +1,457 @@
+{
+ "id": "2026-11-30-spain-vox-majority",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Spain just voted out its Socialist government. Will the far right now share power?"
+  },
+  {
+   "id": "f1",
+   "text": "The conservative People's Party won the most seats. Together with the far-right Vox, it holds at least one hundred eighty-four of three hundred fifty, per Interior Ministry figures. A majority needs one hundred seventy-six. Prime Minister Pedro Sánchez's Socialists fell to about one hundred sixteen."
+  },
+  {
+   "id": "f2",
+   "text": "Sánchez conceded, calling it a sad night, and phoned the winner, Alberto Núñez Feijóo. He had called the snap election in October, reports say, after parliament rejected his housing decrees. His party will now lead the opposition."
+  },
+  {
+   "id": "f3",
+   "text": "Vox jumped from thirty-three seats to fifty-two. Feijóo gave its leader, Santiago Abascal, special congratulations, but no coalition deal is agreed yet. A deal would put the far right in Spain's national government for the first time since the Franco dictatorship."
+  },
+  {
+   "id": "cta",
+   "text": "Will Vox sit in Spain's next cabinet? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE COUNT",
+   "seg": "f1",
+   "color": "info"
+  },
+  {
+   "n": "02",
+   "name": "SÁNCHEZ OUT",
+   "seg": "f2",
+   "color": "danger"
+  },
+  {
+   "n": "03",
+   "name": "THE VOX QUESTION",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "accent"
+  }
+ ],
+ "upload": {
+  "title": "Spain Ousts Sánchez. Will Vox Join the Government? #shorts",
+  "description": "In Spain's snap general election on Sunday, November 29, 2026, the conservative People's Party (PP) of Alberto Núñez Feijóo won the most seats in the 350-seat Congress of Deputies. With nearly all votes counted, Interior Ministry figures reported by the media give the PP 132 to 134 seats (reported totals differ; Al Jazeera's 134 includes 2 seats of the allied UPN), the far-right Vox 52 (up from 33 in 2023) and Prime Minister Pedro Sánchez's Socialists (PSOE) about 116. Together the PP and Vox hold 184 to 186 seats; a majority is 176. Sánchez conceded in a speech at Socialist headquarters in Madrid, calling it \"a sad night\", said he had called Feijóo to congratulate him and that his party would lead the opposition. He had called the early election in October after Congress rejected his housing decrees (per reports). Feijóo gave \"special congratulations\" to Vox leader Santiago Abascal, with whom he would have to negotiate; no coalition agreement had been announced at the time of production. Several outlets note that Vox joining a coalition would bring the far right into Spain's national government for the first time since the Franco dictatorship. Trump, Italy's Giorgia Meloni and EU Commission President Ursula von der Leyen congratulated Feijóo. Seat figures are preliminary and may still change slightly.\n\nSources:\nAl Jazeera, Nov 29, 2026: Spanish PM Sanchez concedes defeat as right-wing parties win election\nCNN, Nov 29, 2026: Conservatives win Spain's election but need far right to govern, ending 8 years of PM Sánchez\nCNBC, Nov 30, 2026: Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election\nNBC News, Nov 29, 2026: Conservative and far-right parties win Spain's national elections\nUPI, Nov 29, 2026: Conservatives win absolute majority in Spain, PM Sanchez ousted\nRTÉ, Nov 30, 2026: Spain's People's Party secure victory in general election\nLBC, Nov 29, 2026: Spain's conservatives win snap election - with far right set to enter government for first time since Franco dictatorship\nEurasia Review, Nov 30, 2026: Spain: Conservatives And Far-Right Vox Win Parliamentary Majority In Elections\n\n#geopolitics #Spain #election #Feijoo #Vox #Sanchez #Europe",
+  "tags": [
+   "geopolitics",
+   "Spain",
+   "Spain election",
+   "Feijoo",
+   "Vox",
+   "Sanchez",
+   "Abascal",
+   "People's Party",
+   "Europe",
+   "far right",
+   "world news"
+  ],
+  "cover": "f1 +2"
+ },
+ "thumbnail": {
+  "at": "f3:jumped",
+  "focus": "Madrid",
+  "zoom": 1.4,
+  "number": "184+",
+  "numberColor": "accent",
+  "lines": [
+   [
+    "RIGHT-WING SEATS",
+    "text"
+   ],
+   [
+    "FAR RIGHT IN?",
+    "accent"
+   ]
+  ],
+  "source": "PP + VOX OF 350 · INTERIOR MINISTRY VIA MEDIA · NOV 29"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": 5,
+     "lat": 44,
+     "R": 380
+    },
+    {
+     "at": 3.4,
+     "lon": -3.7,
+     "lat": 40.2,
+     "R": 640
+    }
+   ],
+   "chip": {
+    "text": "SPAIN · NOV 29, 2026",
+    "at": 0.25
+   },
+   "highlights": [
+    {
+     "iso": "ESP",
+     "color": "accent",
+     "at": "hook:Spain",
+     "alpha": 0.6
+    }
+   ],
+   "markers": [
+    {
+     "loc": "Madrid",
+     "color": "accent",
+     "at": "hook:voted",
+     "label": "MADRID",
+     "sub": "SNAP ELECTION",
+     "dx": -150,
+     "dy": -90,
+     "big": true
+    }
+   ],
+   "headline": {
+    "at": "hook:voted",
+    "lines": [
+     [
+      "SÁNCHEZ",
+      "text",
+      104
+     ],
+     [
+      "OUT",
+      "danger",
+      120
+     ]
+    ]
+   },
+   "card": {
+    "at": "hook:Will",
+    "icon": "flag",
+    "iconColor": "accent",
+    "color": "accent",
+    "kicker": "VOX IN POWER?",
+    "title": "FAR RIGHT NEXT?",
+    "reticle": false
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "cta -0.1",
+   "center": [
+    -3.7,
+    40.2
+   ],
+   "detail": [
+    "ESP"
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": -3.7,
+     "lat": 40.2,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0
+    },
+    {
+     "at": "f1 +0.5",
+     "lon": -3.7,
+     "lat": 40.0,
+     "dist": 30,
+     "pitch": 45,
+     "yaw": 6,
+     "oy": 190
+    },
+    {
+     "at": "f1:Prime -0.3",
+     "lon": -3.7,
+     "lat": 40.4,
+     "dist": 14,
+     "pitch": 52,
+     "yaw": -6,
+     "oy": 200
+    },
+    {
+     "at": "f2 +0.2",
+     "lon": -3.69,
+     "lat": 40.4,
+     "dist": 9,
+     "pitch": 54,
+     "yaw": 8,
+     "oy": 200
+    },
+    {
+     "at": "f3 +0.2",
+     "lon": -3.7,
+     "lat": 40.1,
+     "dist": 26,
+     "pitch": 46,
+     "yaw": -8,
+     "oy": 190
+    },
+    {
+     "at": "cta +0.4",
+     "lon": -3.7,
+     "lat": 40.2,
+     "dist": 36,
+     "pitch": 38,
+     "yaw": 0,
+     "oy": 200
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "ESP",
+     "color": "accent",
+     "alpha": 0.5,
+     "fill": 0.1,
+     "at": "f1"
+    },
+    {
+     "kind": "marker",
+     "loc": "Madrid",
+     "style": "pulse",
+     "color": "accent",
+     "at": "f1",
+     "until": "cta -0.2",
+     "label": {
+      "text": "MADRID",
+      "sub": "CONGRESS · 350 SEATS",
+      "dx": 150,
+      "dy": 120,
+      "until": "f2 -0.2"
+     }
+    },
+    {
+     "kind": "tag",
+     "loc": "Madrid",
+     "text": "PSOE ≈ 116",
+     "sub": "SÁNCHEZ'S SOCIALISTS",
+     "color": "danger",
+     "dx": -200,
+     "dy": -170,
+     "at": "f1:Socialists",
+     "until": "f2 -0.2"
+    },
+    {
+     "kind": "tag",
+     "loc": "Madrid",
+     "text": "PSOE HQ",
+     "sub": "SÁNCHEZ CONCEDES",
+     "color": "danger",
+     "dx": -190,
+     "dy": -160,
+     "at": "f2",
+     "until": "f2:snap -0.2"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      620
+     ],
+     "kicker": "PEDRO SÁNCHEZ · NOV 29",
+     "text": "\"A SAD NIGHT\"",
+     "color": "danger",
+     "at": "f2:calling",
+     "until": "f2:snap -0.2"
+    },
+    {
+     "kind": "stamp",
+     "text": "SNAP VOTE",
+     "icon": "flag",
+     "color": "info",
+     "screen": [
+      540,
+      1060
+     ],
+     "at": "f2:snap",
+     "until": "f2:party -0.2",
+     "note": "CALLED IN OCT · HOUSING DECREES REJECTED (REPORTS)"
+    },
+    {
+     "kind": "card",
+     "screen": [
+      90,
+      330,
+      640
+     ],
+     "title": "NEXT",
+     "color": "violet",
+     "at": "f2:party",
+     "until": "f3 -0.2",
+     "rows": [
+      {
+       "icon": "people",
+       "text": "PSOE LEADS OPPOSITION",
+       "at": "f2:party"
+      }
+     ]
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      640
+     ],
+     "kicker": "FEIJÓO TO ABASCAL",
+     "text": "\"SPECIAL CONGRATULATIONS\"",
+     "color": "accent",
+     "at": "f3:Feijóo",
+     "until": "f3:deal#1 -0.1"
+    },
+    {
+     "kind": "stamp",
+     "text": "NO DEAL YET",
+     "icon": "x",
+     "color": "danger",
+     "screen": [
+      540,
+      1060
+     ],
+     "at": "f3:deal#1",
+     "until": "f3:first -0.2",
+     "note": "PP–VOX COALITION TALKS AHEAD"
+    },
+    {
+     "kind": "stamp",
+     "text": "FIRST SINCE FRANCO?",
+     "icon": "flag",
+     "color": "accent",
+     "screen": [
+      540,
+      1060
+     ],
+     "at": "f3:first",
+     "until": "cta -0.2",
+     "note": "FAR RIGHT IN NATIONAL GOVERNMENT · PER LBC, RTÉ"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "from": "f1 -0.1",
+   "to": "f1:Prime -0.15",
+   "label": "CONGRESS SEATS · NOV 29",
+   "sublabel": "NEARLY ALL VOTES COUNTED · 176 FOR MAJORITY",
+   "color": "info",
+   "bars": [
+    {
+     "label": "PP",
+     "value": 133,
+     "display": "132–134",
+     "color": "info",
+     "at": "f1:People's",
+     "dur": 1.0
+    },
+    {
+     "label": "VOX",
+     "value": 52,
+     "display": "52",
+     "color": "accent",
+     "at": "f1:Vox",
+     "dur": 1.0
+    },
+    {
+     "label": "PP + VOX",
+     "value": 185,
+     "display": "184–186",
+     "color": "ok",
+     "at": "f1:eighty-four",
+     "dur": 1.0
+    }
+   ],
+   "source": "INTERIOR MINISTRY VIA AL JAZEERA · CNBC · EURASIA REVIEW"
+  },
+  {
+   "type": "counter",
+   "from": "f3 -0.1",
+   "to": "f3:Feijóo -0.15",
+   "at": "f3 +0.2",
+   "doneAt": "f3:fifty-two.",
+   "label": "VOX SEATS",
+   "sublabel": "2023 → 2026",
+   "icon": "flag",
+   "value": 52,
+   "start": 33,
+   "prefix": "",
+   "decimals": 0,
+   "suffix": "",
+   "doneSuffix": "  +19",
+   "note": "THIRD-LARGEST PARTY",
+   "source": "INTERIOR MINISTRY VIA AL JAZEERA · CNN",
+   "color": "accent"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.4",
+     "lon": -3.7,
+     "lat": 40.2,
+     "R": 900
+    },
+    {
+     "at": "cta +1",
+     "lon": -3.7,
+     "lat": 40.2,
+     "R": 620
+    },
+    {
+     "at": "end",
+     "lon": -3.7,
+     "lat": 40.3,
+     "R": 620
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "ESP",
+     "color": "accent",
+     "alpha": 0.7
+    }
+   ],
+   "markers": [
+    {
+     "loc": "Madrid",
+     "color": "accent"
+    }
+   ],
+   "lines": [
+    [
+     "VOX IN THE",
+     "text"
+    ],
+    [
+     "NEXT CABINET?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "AL JAZEERA, CNN, CNBC, NBC, UPI, RTÉ,",
+    "LBC, EURASIA REVIEW · NOV 29–30, 2026"
+   ]
+  }
+ ]
+}
