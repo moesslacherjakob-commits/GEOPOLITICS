@@ -1,0 +1,408 @@
+{
+ "id": "2026-11-30-ai-rsa-rumor-cryptographers",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Rumors say AI cracked the code that guards online banking. Is it true?"
+  },
+  {
+   "id": "f1",
+   "text": "On November twenty-sixth, a post on X claimed a leading AI lab had broken RSA twenty forty-eight, a standard encryption behind banking and the web. Elon Musk replied he had heard this from a few people."
+  },
+  {
+   "id": "f2",
+   "text": "Twenty-one cryptographers, including Stanford's Dan Boneh and Johns Hopkins' Matthew Green, formed an independent review group. Its job: vet code-breaking advances and warn affected organizations. As of November twenty-ninth, it had named no broken system."
+  },
+  {
+   "id": "f3",
+   "text": "No one has publicly shown a break so far. MIT's Vinod Vaikuntanathan called some claims exaggerated or wrong. The known threat is quantum. Google estimates about a million noisy qubits could crack it in about a week. NIST's draft plan phases RSA out by twenty thirty-five."
+  },
+  {
+   "id": "cta",
+   "text": "Will RSA be retired before anyone breaks it? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE RUMOR",
+   "seg": "f1",
+   "color": "danger"
+  },
+  {
+   "n": "02",
+   "name": "THE CHECK",
+   "seg": "f2",
+   "color": "accent"
+  },
+  {
+   "n": "03",
+   "name": "THE REAL CLOCK",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "violet"
+  }
+ ],
+ "upload": {
+  "title": "21 Cryptographers Respond to AI Code-Breaking Rumors #shorts",
+  "description": "Since November 26, 2026, unverified social-media rumors have claimed that a leading AI lab broke RSA-2048, a widely used encryption standard; Elon Musk replied on X that he had heard this from a few people but gave no evidence, and no lab has confirmed it. Twenty-one cryptographers, including Dan Boneh (Stanford) and Matthew Green (Johns Hopkins), formed the independent Cryptography Incident Review Group to review code-breaking advances and advise on warning affected organizations; as of November 29 it had named no broken system. No one has publicly demonstrated a break of RSA-2048; MIT's Vinod Vaikuntanathan called some claims exaggerated or wrong. Google has estimated that a quantum computer with about a million noisy qubits could break RSA-2048 in about a week, and NIST's draft transition plan disallows RSA-2048 after 2035.\n\nSources: CoinDesk, Financial Times (via reports), Cybernews, CyberInsider, IBTimes, Business Standard, Tech Times, Google Security Blog, NIST IR 8547 (draft).\n\n#tech #encryption #cybersecurity #AI #RSA #quantumcomputing",
+  "tags": [
+   "technology",
+   "news",
+   "encryption",
+   "RSA-2048",
+   "cryptography",
+   "cybersecurity",
+   "AI",
+   "quantum computing",
+   "NIST",
+   "Elon Musk",
+   "Stanford",
+   "Johns Hopkins",
+   "MIT",
+   "post-quantum"
+  ],
+  "cover": "f2:formed"
+ },
+ "thumbnail": {
+  "at": "f2:Matthew",
+  "focus": [
+   -98,
+   39
+  ],
+  "zoom": 1.15,
+  "number": "2048",
+  "numberColor": "danger",
+  "lines": [
+   [
+    "CRACKED BY A.I.?",
+    "text"
+   ],
+   [
+    "NO PROOF YET",
+    "accent"
+   ]
+  ],
+  "source": "RSA-2048 · RUMOR UNVERIFIED · PER COINDESK, NOV 29"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "f1 -0.1",
+   "view": [
+    {
+     "at": 0,
+     "lon": -60,
+     "lat": 30,
+     "R": 380
+    },
+    {
+     "at": 4.5,
+     "lon": -95,
+     "lat": 38,
+     "R": 620
+    }
+   ],
+   "chip": {
+    "text": "RUMOR · UNVERIFIED · NOV 26–29",
+    "at": 0.25,
+    "color": "danger"
+   },
+   "highlights": [
+    {
+     "iso": "USA",
+     "color": "accent",
+     "at": "hook:banking",
+     "alpha": 0.5
+    }
+   ],
+   "headline": {
+    "at": "hook:cracked",
+    "lines": [
+     [
+      "BANKING CODE",
+      "text",
+      92
+     ],
+     [
+      "CRACKED?",
+      "danger",
+      100
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "from": "f1 -0.1",
+   "to": "f1:Musk -0.2",
+   "label": "HOW THE RUMOR SPREAD",
+   "color": "danger",
+   "items": [
+    {
+     "date": "NOV 24",
+     "title": "AARONSON: \"MANY RUMORS\"",
+     "sub": "BLOG · NO DETAILS GIVEN",
+     "color": "info",
+     "at": "f1 +0.2"
+    },
+    {
+     "date": "NOV 26",
+     "title": "POST ON X: RSA-2048 BROKEN",
+     "sub": "CLAIM · NO LAB NAMED",
+     "color": "danger",
+     "big": true,
+     "at": "f1:claimed"
+    },
+    {
+     "date": "RSA-2048",
+     "title": "GUARDS BANKING + WEB",
+     "sub": "WIDELY USED ENCRYPTION STANDARD",
+     "color": "accent",
+     "at": "f1:standard"
+    }
+   ],
+   "source": "SOURCES: COINDESK · CYBERNEWS · IBTIMES"
+  },
+  {
+   "type": "quote",
+   "from": "f1:Musk -0.2",
+   "to": "f2 -0.1",
+   "at": "f1:replied -0.2",
+   "color": "danger",
+   "lines": [
+    [
+     "\"HEARD THIS FROM",
+     "text"
+    ],
+    [
+     "A FEW PEOPLE\"",
+     "danger"
+    ]
+   ],
+   "by": "ELON MUSK ON X · NO EVIDENCE GIVEN · VIA COINDESK"
+  },
+  {
+   "type": "map",
+   "from": "f2 -0.1",
+   "to": "f3 -0.1",
+   "center": [
+    -96,
+    39
+   ],
+   "camera": [
+    {
+     "at": "f2 -0.1",
+     "lon": -96,
+     "lat": 37,
+     "dist": 90,
+     "pitch": 20,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "f2:Stanford's",
+     "lon": -100,
+     "lat": 38,
+     "dist": 78,
+     "pitch": 36,
+     "yaw": 4,
+     "oy": 220
+    },
+    {
+     "at": "f3 -0.1",
+     "lon": -96,
+     "lat": 38,
+     "dist": 82,
+     "pitch": 46,
+     "yaw": 8,
+     "oy": 230
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "USA",
+     "color": "accent",
+     "alpha": 0.5,
+     "fill": 0.12,
+     "at": "f2 -0.1"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -122.17,
+      37.43
+     ],
+     "style": "pulse",
+     "color": "accent",
+     "at": "f2:Stanford's"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -76.62,
+      39.33
+     ],
+     "style": "pulse",
+     "color": "accent",
+     "at": "f2:Hopkins'"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -122.17,
+      37.43
+     ],
+     "text": "STANFORD",
+     "sub": "DAN BONEH",
+     "color": "accent",
+     "dx": 60,
+     "dy": 120,
+     "at": "f2:formed"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -76.62,
+      39.33
+     ],
+     "text": "JOHNS HOPKINS",
+     "sub": "MATTHEW GREEN",
+     "color": "accent",
+     "dx": -150,
+     "dy": 130,
+     "at": "f2:formed"
+    },
+    {
+     "kind": "card",
+     "screen": [
+      60,
+      290,
+      700
+     ],
+     "title": "CRYPTOGRAPHY INCIDENT REVIEW GROUP",
+     "badge": "21 MEMBERS",
+     "color": "accent",
+     "at": "f2:formed",
+     "rows": [
+      {
+       "icon": "eye",
+       "text": "VETS CODE-BREAKING ADVANCES",
+       "at": "f2:vet"
+      },
+      {
+       "icon": "bolt",
+       "text": "ADVISES ON WARNING ORGANIZATIONS",
+       "at": "f2:warn"
+      },
+      {
+       "icon": "check",
+       "text": "NOV 29: NO BROKEN SYSTEM NAMED",
+       "at": "f2:named"
+      }
+     ]
+    },
+    {
+     "kind": "note",
+     "text": "INDEPENDENT GROUP · PER COINDESK, CYBERINSIDER",
+     "y": 1150,
+     "at": "f2:independent"
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "from": "f3 -0.1",
+   "to": "f3:The -0.2",
+   "color": "violet",
+   "items": [
+    {
+     "icon": "x",
+     "big": "NO PUBLIC BREAK",
+     "text": "OF RSA-2048 SO FAR · PER REPORTS",
+     "color": "ok",
+     "at": "f3 +0.2"
+    },
+    {
+     "icon": "eye",
+     "big": "EXAGGERATED OR WRONG",
+     "text": "SOME CLAIMS · PER MIT'S V. VAIKUNTANATHAN",
+     "color": "accent",
+     "at": "f3:Vaikuntanathan"
+    }
+   ],
+   "source": "SOURCES: COINDESK · CYBERINSIDER · BUSINESS STANDARD"
+  },
+  {
+   "type": "counter",
+   "from": "f3:The -0.2",
+   "to": "cta -0.1",
+   "label": "QUBITS TO BREAK RSA-2048",
+   "sublabel": "QUANTUM THREAT · GOOGLE ESTIMATE · ABOUT ONE WEEK",
+   "icon": "chip",
+   "color": "violet",
+   "value": 1000000,
+   "start": 0,
+   "prefix": "≈",
+   "suffix": "",
+   "doneSuffix": "",
+   "decimals": 0,
+   "at": "f3:The",
+   "doneAt": "f3:week",
+   "note": "NIST DRAFT PLAN: RSA-2048 DISALLOWED AFTER 2035",
+   "source": "GOOGLE SECURITY BLOG · NIST IR 8547 (DRAFT)"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -95,
+     "lat": 38,
+     "R": 760
+    },
+    {
+     "at": "cta +1",
+     "lon": -80,
+     "lat": 35,
+     "R": 560
+    },
+    {
+     "at": "end",
+     "lon": -70,
+     "lat": 35,
+     "R": 520
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -71.09,
+      42.36
+     ],
+     "color": "accent"
+    }
+   ],
+   "lines": [
+    [
+     "RETIRED BEFORE",
+     "text"
+    ],
+    [
+     "IT BREAKS?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "COINDESK · FINANCIAL TIMES (VIA REPORTS) · CYBERNEWS · CYBERINSIDER",
+    "IBTIMES · BUSINESS STANDARD · TECH TIMES · GOOGLE · NIST",
+    "AI RSA-2048 BREAK IS AN UNVERIFIED RUMOR · NO LAB HAS CONFIRMED IT"
+   ]
+  }
+ ]
+}
