@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-01-anthropic-pace-frontier-delay",
+ "lang": "en",
+ "script": [
+  {"id": "hook", "text": "Anthropic just delayed building its next AI. Why slow down on purpose?"},
+  {"id": "f1", "text": "In an essay on November thirtieth, chief executive Dario Amodei said training of Anthropic's next frontier model will start in January, not November. That is a delay of at least six weeks, and it could be extended."},
+  {"id": "f2", "text": "Amodei says no incident triggered the move. The goal, he wrote, is tighter security for the model's weights and better alignment. Anthropic is moving more than one hundred extra technical staff to safety, and will wait fourteen days before a new model helps build its successor."},
+  {"id": "f3", "text": "He asked Congress for rules that cover only frontier labs. Risk assessments. Outside evaluators inside the companies. A sixty to ninety day wait before a much stronger model helps train the next. And government power to halt a model too powerful to contain."},
+  {"id": "cta", "text": "Will Congress pass rules to slow frontier AI? Yes or no?"}
+ ],
+ "sections": [
+  {"n": "01", "name": "THE DELAY", "seg": "f1", "color": "accent"},
+  {"n": "02", "name": "THE REASON", "seg": "f2", "color": "ok"},
+  {"n": "03", "name": "THE ASK", "seg": "f3", "to": "cta -0.2", "color": "violet"}
+ ],
+ "upload": {
+  "title": "Anthropic Delays Its Next AI and Asks Congress for Rules #shorts",
+  "description": "In an essay published on November 30, 2026, Anthropic CEO Dario Amodei said pretraining of the company's next frontier AI model has been pushed from November to January, a delay of at least six weeks that could be extended. He said no safety or security incident triggered the move; the aim is stronger security for model weights and better alignment. Anthropic says it is moving more than 100 additional technical staff to safety work and will wait 14 days before using a newly trained frontier model for research that improves future models. Amodei also proposed federal rules for frontier labs only, including risk assessments, embedded outside evaluators, a 60-to-90-day waiting period and government authority to halt models too powerful to contain. These are the company's own statements and proposals.\n\nSources: CNN, TechCrunch, Al Jazeera, Computerworld, CyberScoop, The Hill, The Decoder, Bloomberg and Axios (via reports), Anthropic CEO essay \"We Must Pace the Frontier, Part 2\" (via coverage).\n\n#tech #AI #Anthropic #AIsafety #AIregulation",
+  "tags": ["technology", "news", "AI", "Anthropic", "Dario Amodei", "AI safety", "AI regulation", "Congress", "frontier AI", "Claude", "alignment"],
+  "cover": "f2:staff"
+ },
+ "thumbnail": {
+  "at": "f3:Congress -0.1",
+  "focus": [-98, 39],
+  "zoom": 1.15,
+  "number": "6+",
+  "numberColor": "accent",
+  "lines": [["WEEKS ON HOLD", "text"], ["WHY BRAKE?", "accent"]],
+  "source": "TRAINING DELAY · PER ANTHROPIC CEO, NOV 30"
+ },
+ "scenes": [
+  {
+   "type": "globe", "from": 0, "to": "f1 -0.1",
+   "view": [{"at": 0, "lon": -150, "lat": 25, "R": 380}, {"at": 4.5, "lon": -118, "lat": 36, "R": 640}],
+   "chip": {"text": "SAN FRANCISCO · NOV 30", "at": 0.25, "color": "accent"},
+   "highlights": [{"iso": "USA", "color": "accent", "at": "hook:delayed", "alpha": 0.45}],
+   "markers": [{"loc": [-122.42, 37.77], "color": "accent", "at": "hook:delayed", "label": "ANTHROPIC", "sub": "SAN FRANCISCO"}],
+   "headline": {"at": "hook:delayed", "lines": [["NEXT AI", "text", 96], ["ON HOLD", "accent", 104]]}
+  },
+  {
+   "type": "timeline", "from": "f1 -0.1", "to": "f2 -0.1",
+   "label": "NEXT FRONTIER MODEL · TRAINING START",
+   "color": "accent",
+   "items": [
+    {"date": "NOV 30", "title": "AMODEI ESSAY", "sub": "\"WE MUST PACE THE FRONTIER, PART 2\"", "color": "info", "at": "f1 +0.2"},
+    {"date": "NOVEMBER", "title": "ORIGINAL PLAN", "sub": "PRETRAINING START · PER ANTHROPIC", "color": "neutral", "at": "f1:start"},
+    {"date": "JANUARY", "title": "NEW START: 6+ WEEKS LATER", "sub": "MAY BE EXTENDED · PER AMODEI", "color": "accent", "big": true, "at": "f1:January"}
+   ],
+   "source": "SOURCES: CNN · TECHCRUNCH · COMPUTERWORLD · AL JAZEERA"
+  },
+  {
+   "type": "facts", "from": "f2 -0.1", "to": "f3 -0.1",
+   "color": "ok",
+   "items": [
+    {"icon": "shield", "big": "NO INCIDENT", "text": "GOAL: SECURE WEIGHTS + ALIGNMENT · PER AMODEI", "color": "ok", "at": "f2 +0.2"},
+    {"icon": "people", "big": "100+ STAFF", "text": "EXTRA TECHNICAL STAFF MOVED TO SAFETY", "color": "accent", "at": "f2:hundred"},
+    {"icon": "eye", "big": "14-DAY WAIT", "text": "BEFORE A NEW MODEL HELPS BUILD THE NEXT", "color": "violet", "at": "f2:fourteen"}
+   ],
+   "source": "COMPANY STATEMENTS · VIA CNN · THE DECODER · CYBERSCOOP"
+  },
+  {
+   "type": "map", "from": "f3 -0.1", "to": "cta -0.1",
+   "center": [-96, 39],
+   "camera": [
+    {"at": "f3 -0.1", "lon": -100, "lat": 37, "dist": 92, "pitch": 18, "yaw": 0, "oy": 210},
+    {"at": "f3:Outside", "lon": -98, "lat": 38, "dist": 80, "pitch": 34, "yaw": -4, "oy": 230},
+    {"at": "cta -0.1", "lon": -94, "lat": 38, "dist": 84, "pitch": 44, "yaw": -8, "oy": 240}
+   ],
+   "layers": [
+    {"kind": "tint", "iso": "USA", "color": "violet", "alpha": 0.45, "fill": 0.1, "at": "f3 -0.1"},
+    {"kind": "marker", "loc": [-122.42, 37.77], "style": "pulse", "color": "accent", "at": "f3 -0.1"},
+    {"kind": "marker", "loc": [-77.04, 38.9], "style": "pulse", "color": "violet", "at": "f3:Congress"},
+    {"kind": "arc", "from": [-122.42, 37.77], "to": [-77.04, 38.9], "color": "violet", "height": 0.35, "at": "f3:asked"},
+    {"kind": "tag", "loc": [-77.04, 38.9], "text": "CONGRESS", "sub": "WASHINGTON", "color": "violet", "dx": -170, "dy": 140, "at": "f3:Congress"},
+    {"kind": "tag", "loc": [-122.42, 37.77], "text": "ANTHROPIC", "sub": "SAN FRANCISCO", "color": "accent", "dx": 70, "dy": 140, "at": "f3 +0.2"},
+    {"kind": "card", "screen": [60, 290, 760], "title": "AMODEI'S PROPOSED RULES", "badge": "FRONTIER LABS ONLY", "color": "violet", "at": "f3:frontier",
+     "rows": [
+      {"icon": "check", "text": "RISK ASSESSMENTS", "at": "f3:Risk"},
+      {"icon": "eye", "text": "OUTSIDE EVALUATORS INSIDE LABS", "at": "f3:Outside"},
+      {"icon": "flag", "text": "60–90 DAY WAIT ON SELF-IMPROVEMENT", "at": "f3:sixty"},
+      {"icon": "x", "text": "POWER TO HALT A MODEL", "at": "f3:halt"}
+     ]},
+    {"kind": "note", "text": "PROPOSAL ONLY · NOT LAW · PER THE HILL, TECHCRUNCH", "y": 1150, "at": "f3:Risk"}
+   ]
+  },
+  {
+   "type": "end", "from": "cta +0.1", "to": "end",
+   "view": [{"at": "cta -0.6", "lon": -95, "lat": 38, "R": 760}, {"at": "cta +1", "lon": -85, "lat": 36, "R": 560}, {"at": "end", "lon": -78, "lat": 36, "R": 520}],
+   "markers": [{"loc": [-77.04, 38.9], "color": "violet"}],
+   "lines": [["RULES TO SLOW", "text"], ["FRONTIER AI?", "accent"]],
+   "sources": [
+    "CNN · TECHCRUNCH · AL JAZEERA · COMPUTERWORLD · CYBERSCOOP · THE HILL",
+    "THE DECODER · BLOOMBERG + AXIOS (VIA REPORTS) · AMODEI ESSAY (VIA COVERAGE)",
+    "DELAY, STAFFING AND 14-DAY WAIT ARE ANTHROPIC'S OWN STATEMENTS"
+   ]
+  }
+ ]
+}
