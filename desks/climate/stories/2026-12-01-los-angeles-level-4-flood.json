@@ -1,0 +1,680 @@
+{
+ "id": "2026-12-01-los-angeles-level-4-flood",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Los Angeles faces a rare top-level flood risk. Why are fire zones evacuating?"
+  },
+  {
+   "id": "f1",
+   "text": "Level four of four. That's the Weather Prediction Center's rare high risk for flash flooding, issued for the Los Angeles area on Tuesday. More than twenty-six million people are under a flood watch across Southern California, southern Nevada and parts of Arizona, reports say."
+  },
+  {
+   "id": "f2",
+   "text": "Forecasters warned of rain rates up to an inch an hour. Downtown L.A. could get more than its December average in one day. UCLA climate scientist Daniel Swain said it could be some of the heaviest hourly rain Southern California has ever seen."
+  },
+  {
+   "id": "f3",
+   "text": "In fresh burn scars, half an inch an hour can trigger debris flows, AP reported. Nearly five hundred homes near the Eaton and Palisades fire zones were ordered to evacuate. Mayor Karen Bass declared a local emergency."
+  },
+  {
+   "id": "cta",
+   "text": "Will Los Angeles escape major debris flows in this storm? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE ALERT",
+   "seg": "f1",
+   "color": "danger"
+  },
+  {
+   "n": "02",
+   "name": "THE RAIN",
+   "seg": "f2",
+   "color": "info"
+  },
+  {
+   "n": "03",
+   "name": "THE SCARS",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "accent"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": -105,
+     "lat": 30,
+     "R": 420
+    },
+    {
+     "at": 3.6,
+     "lon": -118.3,
+     "lat": 34.1,
+     "R": 640
+    }
+   ],
+   "chip": {
+    "text": "LOS ANGELES · CALIFORNIA",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "headline": {
+    "at": "hook:rare",
+    "lines": [
+     [
+      "LEVEL 4 OF 4",
+      "text",
+      120
+     ],
+     [
+      "FLOOD RISK",
+      "danger",
+      110
+     ]
+    ]
+   },
+   "markers": [
+    {
+     "loc": [
+      -118.244,
+      34.052
+     ],
+     "color": "danger",
+     "at": "hook:Angeles",
+     "label": "LOS ANGELES",
+     "dx": 60,
+     "dy": -80
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "f3",
+   "center": [
+    -98,
+    38
+   ],
+   "detail": [
+    "USA"
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": -118.3,
+     "lat": 34.1,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0,
+     "oy": 0
+    },
+    {
+     "at": "f1 +0.9",
+     "lon": -118.7,
+     "lat": 34.2,
+     "dist": 9,
+     "pitch": 30,
+     "yaw": 0,
+     "oy": 150
+    },
+    {
+     "at": "f1:More",
+     "lon": -116.5,
+     "lat": 34.6,
+     "dist": 22,
+     "pitch": 28,
+     "yaw": 0,
+     "oy": 140
+    },
+    {
+     "at": "f2",
+     "lon": -118.5,
+     "lat": 34.15,
+     "dist": 12,
+     "pitch": 34,
+     "yaw": -6,
+     "oy": 160
+    },
+    {
+     "at": "f2:UCLA",
+     "lon": -118.4,
+     "lat": 34.1,
+     "dist": 10,
+     "pitch": 38,
+     "yaw": 8,
+     "oy": 170
+    },
+    {
+     "at": "f3",
+     "lon": -118.4,
+     "lat": 34.1,
+     "dist": 10,
+     "pitch": 45,
+     "yaw": 4,
+     "oy": 160
+    }
+   ],
+   "layers": [
+    {
+     "kind": "zone",
+     "at": "f1:high",
+     "until": "f1:More",
+     "clip": "US-CA",
+     "color": "danger",
+     "fill": 0.35,
+     "hatch": true,
+     "pulse": true,
+     "outline": false,
+     "poly": [
+      [
+       -119.9,
+       34.35
+      ],
+      [
+       -119.6,
+       34.62
+      ],
+      [
+       -118.6,
+       34.55
+      ],
+      [
+       -117.6,
+       34.25
+      ],
+      [
+       -117.65,
+       33.75
+      ],
+      [
+       -118.2,
+       33.68
+      ],
+      [
+       -118.8,
+       33.95
+      ],
+      [
+       -119.4,
+       34.2
+      ]
+     ]
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -118.6,
+      34.45
+     ],
+     "text": "LEVEL 4 OF 4 · HIGH RISK",
+     "sub": "WEATHER PREDICTION CENTER · AREA APPROX.",
+     "color": "danger",
+     "dx": -120,
+     "dy": -300,
+     "at": "f1:Center's",
+     "until": "f1:More"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -119.698,
+      34.421
+     ],
+     "style": "dot",
+     "color": "text",
+     "at": "f1:issued",
+     "until": "f1:More",
+     "label": {
+      "text": "SANTA BARBARA",
+      "dx": -60,
+      "dy": 110
+     }
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -118.189,
+      33.767
+     ],
+     "style": "dot",
+     "color": "text",
+     "at": "f1:issued",
+     "until": "f1:More",
+     "label": {
+      "text": "LONG BEACH",
+      "dx": 40,
+      "dy": 120
+     }
+    },
+    {
+     "kind": "tint",
+     "iso": "US-CA",
+     "color": "info",
+     "alpha": 0.22,
+     "at": "f1:More",
+     "until": "f2"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-NV",
+     "color": "info",
+     "alpha": 0.18,
+     "dash": true,
+     "at": "f1:Nevada",
+     "until": "f2"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-AZ",
+     "color": "info",
+     "alpha": 0.18,
+     "dash": true,
+     "at": "f1:Arizona",
+     "until": "f2"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-CA",
+     "color": "neutral",
+     "alpha": 0.3,
+     "at": "f2 -0.3",
+     "until": "f3"
+    },
+    {
+     "kind": "field",
+     "at": "f2 -0.2",
+     "until": "f3",
+     "palette": "rain",
+     "clip": "US-CA",
+     "alpha": 0.85,
+     "grow": 1.4,
+     "pulse": true,
+     "blobs": [
+      {
+       "loc": [
+        -118.6,
+        34.2
+       ],
+       "r": 1.1,
+       "v": 1
+      },
+      {
+       "loc": [
+        -118.15,
+        34.2
+       ],
+       "r": 1.0,
+       "v": 0.95
+      },
+      {
+       "loc": [
+        -119.2,
+        34.35
+       ],
+       "r": 1.0,
+       "v": 0.85
+      },
+      {
+       "loc": [
+        -117.8,
+        34.05
+       ],
+       "r": 1.0,
+       "v": 0.75
+      }
+     ]
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -118.244,
+      34.052
+     ],
+     "style": "pulse",
+     "color": "info",
+     "at": "f2:Downtown",
+     "until": "f3",
+     "label": {
+      "text": "DOWNTOWN L.A.",
+      "sub": "MONTH'S RAIN IN A DAY? · FORECAST",
+      "dx": 60,
+      "dy": 220
+     }
+    },
+    {
+     "kind": "note",
+     "text": "RAIN AREA ILLUSTRATIVE · RISK AREA APPROXIMATE",
+     "y": 1170,
+     "at": "f1:high",
+     "until": "f3"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "from": "f3",
+   "to": "cta -0.1",
+   "center": [
+    -98,
+    38
+   ],
+   "detail": [
+    "USA"
+   ],
+   "camera": [
+    {
+     "at": "f3",
+     "lon": -118.33,
+     "lat": 34.12,
+     "dist": 7,
+     "pitch": 40,
+     "yaw": 0,
+     "oy": 150
+    },
+    {
+     "at": "f3:Nearly",
+     "lon": -118.33,
+     "lat": 34.1,
+     "dist": 6,
+     "pitch": 48,
+     "yaw": -6,
+     "oy": 160
+    },
+    {
+     "at": "f3:Mayor",
+     "lon": -118.3,
+     "lat": 34.08,
+     "dist": 7.5,
+     "pitch": 42,
+     "yaw": 4,
+     "oy": 150
+    },
+    {
+     "at": "cta -0.1",
+     "lon": -118.3,
+     "lat": 34.08,
+     "dist": 8,
+     "pitch": 40,
+     "yaw": 0,
+     "oy": 150
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "US-CA",
+     "color": "neutral",
+     "alpha": 0.3,
+     "at": "f3",
+     "until": "cta -0.1"
+    },
+    {
+     "kind": "field",
+     "at": "f3",
+     "until": "cta -0.1",
+     "palette": "fire",
+     "clip": "US-CA",
+     "alpha": 0.7,
+     "grow": 1.2,
+     "blobs": [
+      {
+       "loc": [
+        -118.58,
+        34.07
+       ],
+       "r": 0.22,
+       "v": 0.9
+      },
+      {
+       "loc": [
+        -118.5,
+        34.07
+       ],
+       "r": 0.2,
+       "v": 0.85
+      },
+      {
+       "loc": [
+        -118.12,
+        34.21
+       ],
+       "r": 0.2,
+       "v": 0.9
+      },
+      {
+       "loc": [
+        -118.07,
+        34.2
+       ],
+       "r": 0.18,
+       "v": 0.8
+      }
+     ]
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -118.526,
+      34.048
+     ],
+     "style": "x",
+     "color": "danger",
+     "at": "f3:Palisades",
+     "until": "cta -0.1",
+     "label": {
+      "text": "PALISADES FIRE ZONE",
+      "sub": "EVACUATION ORDERS",
+      "dx": -300,
+      "dy": -170
+     }
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -118.131,
+      34.19
+     ],
+     "style": "x",
+     "color": "danger",
+     "at": "f3:Eaton",
+     "until": "cta -0.1",
+     "label": {
+      "text": "EATON FIRE ZONE",
+      "sub": "EVACUATION ORDERS",
+      "dx": 40,
+      "dy": -330
+     }
+    },
+    {
+     "kind": "stamp",
+     "text": "LOCAL EMERGENCY",
+     "icon": "rain",
+     "color": "danger",
+     "screen": [
+      540,
+      1010
+     ],
+     "note": "DECLARED BY MAYOR KAREN BASS",
+     "at": "f3:declared",
+     "until": "cta -0.1"
+    },
+    {
+     "kind": "note",
+     "text": "BURN-SCAR AREAS ILLUSTRATIVE",
+     "y": 1170,
+     "at": "f3",
+     "until": "cta -0.1"
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "from": "f1:More -0.1",
+   "to": "f1$ +0.3",
+   "label": "UNDER A FLOOD WATCH",
+   "sublabel": "S. CALIFORNIA · S. NEVADA · PARTS OF ARIZONA",
+   "icon": "people",
+   "color": "info",
+   "value": 26,
+   "start": 0,
+   "prefix": "",
+   "suffix": " MILLION+",
+   "decimals": 0,
+   "at": "f1:More",
+   "doneAt": "f1:million",
+   "note": "TUESDAY, DEC 1",
+   "source": "SOURCE: NWS VIA ABC NEWS"
+  },
+  {
+   "type": "bars",
+   "from": "f2:Downtown -0.2",
+   "to": "f2:UCLA -0.1",
+   "label": "DOWNTOWN L.A. RAIN",
+   "sublabel": "INCHES",
+   "bars": [
+    {
+     "label": "DECEMBER AVERAGE",
+     "value": 2.48,
+     "display": "2.48 IN",
+     "color": "neutral",
+     "at": "f2:Downtown",
+     "dur": 0.8
+    },
+    {
+     "label": "TUESDAY FORECAST",
+     "value": 3.31,
+     "display": "3.31 IN",
+     "color": "info",
+     "at": "f2:average",
+     "dur": 0.8
+    }
+   ],
+   "badge": {
+    "text": "MORE THAN A MONTH",
+    "at": "f2:day"
+   },
+   "source": "SOURCE: FORECAST AS REPORTED BY AP, DEC 1"
+  },
+  {
+   "type": "facts",
+   "from": "f3 -0.1",
+   "to": "f3:Nearly -0.2",
+   "items": [
+    {
+     "icon": "flame",
+     "big": "BURN SCARS",
+     "text": "BURNED SOIL ABSORBS LESS WATER",
+     "color": "accent",
+     "at": "f3"
+    },
+    {
+     "icon": "rain",
+     "big": "0.5 IN / HOUR",
+     "text": "CAN TRIGGER DEBRIS FLOWS IN FRESH SCARS",
+     "color": "danger",
+     "at": "f3:half"
+    }
+   ],
+   "source": "SOURCE: AP, DEC 1"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "lines": [
+    [
+     "LEVEL 4 OF 4.",
+     "text"
+    ],
+    [
+     "ESCAPE DEBRIS FLOWS?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "WPC · NWS · AP · ABC NEWS · FOX WEATHER · CBS LA · NBC NEWS · UCLA (D. SWAIN)",
+    "DEC 1, 2026 · MAP AREAS APPROXIMATE / ILLUSTRATIVE"
+   ],
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -118.3,
+     "lat": 34.1,
+     "R": 700
+    },
+    {
+     "at": "cta +1",
+     "lon": -117,
+     "lat": 33,
+     "R": 640
+    },
+    {
+     "at": "end",
+     "lon": -117,
+     "lat": 33,
+     "R": 640
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -118.244,
+      34.052
+     ],
+     "color": "danger"
+    }
+   ]
+  }
+ ],
+ "upload": {
+  "title": "Los Angeles Gets a Rare Level 4 Flash Flood Risk #shorts",
+  "description": "The Weather Prediction Center put the Los Angeles area under a rare Level 4 of 4 high risk for flash flooding on Tuesday, and more than 26 million people across Southern California, southern Nevada and parts of Arizona were under a flood watch. Forecasters warned of rain rates up to an inch an hour, with Downtown L.A. possibly getting more than its December average in one day; UCLA climate scientist Daniel Swain said it could be some of the heaviest hourly rainfall the region has seen. Nearly 500 homes near the Eaton and Palisades burn scars were ordered to evacuate because of the debris-flow threat, and Mayor Karen Bass declared a local emergency.\n\nSources: NOAA Weather Prediction Center and National Weather Service (via news reports); AP; ABC News; Fox Weather; CBS Los Angeles; NBC News (based on search-result excerpts). Risk, rain and burn-scar areas on the map are approximate and illustrative.\n\n#climate #weather #losangeles #flashflood #california",
+  "tags": [
+   "climate",
+   "weather",
+   "extreme weather",
+   "news",
+   "Los Angeles",
+   "California",
+   "flash flood",
+   "debris flow",
+   "burn scars",
+   "Level 4",
+   
+   "Southern California"
+  ],
+  "cover": "f2:Swain"
+ },
+ "thumbnail": {
+  "at": "f2:inch",
+  "number": "LEVEL 4",
+  "numberColor": "danger",
+  "source": "OF 4 · FLASH FLOOD RISK · NOAA WPC · DEC 1",
+  "focus": [
+   -118.6,
+   34.2
+  ],
+  "zoom": 1.3,
+  "lines": [
+   [
+    "BURN SCARS",
+    "text"
+   ],
+   [
+    "ORDERED OUT",
+    "accent"
+   ]
+  ]
+ }
+}
