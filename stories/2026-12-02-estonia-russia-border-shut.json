@@ -1,0 +1,718 @@
+{
+ "id": "2026-12-02-estonia-russia-border-shut",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Every road from Estonia into Russia is now shut. Who closes next?"
+  },
+  {
+   "id": "f1",
+   "text": "Five crossings, all closed. Estonia shut its road border with Russia, including the bridge at Narva to Ivangorod, from Monday evening, Al Jazeera reports. The closure runs for at least six months. Only freight trains keep moving, under tighter customs checks."
+  },
+  {
+   "id": "f2",
+   "text": "The reason, according to Estonia: sabotage. Officials blame Russian military intelligence for an attempted arson attack in November on a drone maker near Tallinn, and for an arson attack in August on another defence company, AP reports. Eight people were detained after the November attempt."
+  },
+  {
+   "id": "f3",
+   "text": "Moscow denies any role and calls the move an anti-Russian stunt. In Narva, local leaders opposed the closure. And next door, Latvia's new government is considering shutting its own border with Russia completely, reports say."
+  },
+  {
+   "id": "cta",
+   "text": "Will Latvia close its border with Russia too? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE CLOSURE",
+   "seg": "f1",
+   "color": "danger"
+  },
+  {
+   "n": "02",
+   "name": "WHY NOW?",
+   "seg": "f2",
+   "color": "oil"
+  },
+  {
+   "n": "03",
+   "name": "WHO'S NEXT?",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "ally"
+  }
+ ],
+ "thumbnail": {
+  "at": "f1:closure +0.7",
+  "focus": [
+   27.8,
+   58.3
+  ],
+  "zoom": 1.25,
+  "number": "5",
+  "numberColor": "danger",
+  "lines": [
+   [
+    "CROSSINGS SHUT",
+    "text"
+   ],
+   [
+    "LATVIA NEXT?",
+    "accent"
+   ]
+  ],
+  "source": "NOV 30 · PER ESTONIA VIA AL JAZEERA, AP"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": 24,
+     "lat": 56,
+     "R": 380
+    },
+    {
+     "at": 3.6,
+     "lon": 26.5,
+     "lat": 58.6,
+     "R": 560
+    }
+   ],
+   "chip": {
+    "text": "ESTONIA · RUSSIA · DEC 2, 2026",
+    "at": 0.25
+   },
+   "highlights": [
+    {
+     "iso": "EST",
+     "color": "info",
+     "at": "hook:Estonia",
+     "alpha": 0.6
+    },
+    {
+     "iso": "RUS",
+     "color": "danger",
+     "at": "hook:Russia",
+     "alpha": 0.45
+    },
+    {
+     "iso": "LVA",
+     "color": "ally",
+     "at": "hook:Who",
+     "alpha": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "loc": "Narva",
+     "color": "danger",
+     "at": "hook:shut.",
+     "label": "NARVA",
+     "sub": "BORDER BRIDGE",
+     "dx": 150,
+     "dy": -110,
+     "big": true
+    }
+   ],
+   "headline": {
+    "at": "hook:Estonia",
+    "lines": [
+     [
+      "ROAD BORDER",
+      "text",
+      104
+     ],
+     [
+      "SHUT",
+      "danger",
+      124
+     ]
+    ]
+   },
+   "card": {
+    "at": "hook:Who",
+    "icon": "flag",
+    "iconColor": "ally",
+    "color": "ally",
+    "kicker": "EU'S EASTERN EDGE",
+    "title": "WHO'S NEXT?",
+    "reticle": false
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "cta -0.1",
+   "center": [
+    26.5,
+    58.6
+   ],
+   "detail": [
+    "EST"
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": 26.5,
+     "lat": 58.6,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0
+    },
+    {
+     "at": "f1 +0.4",
+     "lon": 27.4,
+     "lat": 58.55,
+     "dist": 13,
+     "pitch": 46,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f1:Narva",
+     "lon": 28.15,
+     "lat": 59.35,
+     "dist": 3.5,
+     "pitch": 50,
+     "yaw": 4,
+     "oy": 190
+    },
+    {
+     "at": "f1:closure",
+     "lon": 27.5,
+     "lat": 58.6,
+     "dist": 12,
+     "pitch": 46,
+     "yaw": -3,
+     "oy": 200
+    },
+    {
+     "at": "f1:freight",
+     "lon": 27.2,
+     "lat": 59.35,
+     "dist": 9,
+     "pitch": 48,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f2 +0.2",
+     "lon": 25.6,
+     "lat": 59.2,
+     "dist": 12,
+     "pitch": 46,
+     "yaw": -4,
+     "oy": 190
+    },
+    {
+     "at": "f2:attempted",
+     "lon": 24.85,
+     "lat": 59.4,
+     "dist": 4,
+     "pitch": 50,
+     "yaw": 2,
+     "oy": 190
+    },
+    {
+     "at": "f3 +0.2",
+     "lon": 28.5,
+     "lat": 58.6,
+     "dist": 22,
+     "pitch": 44,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "f3:Narva,",
+     "lon": 28.15,
+     "lat": 59.35,
+     "dist": 3.5,
+     "pitch": 50,
+     "yaw": -4,
+     "oy": 190
+    },
+    {
+     "at": "f3:Latvia's",
+     "lon": 27.4,
+     "lat": 57.1,
+     "dist": 12,
+     "pitch": 46,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "cta",
+     "lon": 26.5,
+     "lat": 58.0,
+     "dist": 30,
+     "pitch": 44,
+     "yaw": 0,
+     "oy": 200
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "RUS",
+     "color": "danger",
+     "alpha": 0.4,
+     "fill": 0.06,
+     "at": "f1"
+    },
+    {
+     "kind": "tint",
+     "iso": "EST",
+     "color": "info",
+     "alpha": 0.6,
+     "fill": 0.08,
+     "at": "f1"
+    },
+    {
+     "kind": "tint",
+     "iso": "LVA",
+     "color": "ally",
+     "alpha": 0.35,
+     "fill": 0.04,
+     "at": "f1",
+     "until": "f3:Latvia's"
+    },
+    {
+     "kind": "barrier",
+     "path": [
+      [
+       28.04,
+       59.47
+      ],
+      [
+       28.19,
+       59.37
+      ],
+      [
+       28.05,
+       59.22
+      ],
+      [
+       27.85,
+       59.0
+      ],
+      [
+       27.75,
+       58.6
+      ],
+      [
+       27.5,
+       58.2
+      ],
+      [
+       27.55,
+       57.95
+      ],
+      [
+       27.75,
+       57.88
+      ],
+      [
+       27.55,
+       57.8
+      ],
+      [
+       27.37,
+       57.54
+      ]
+     ],
+     "text": "BORDER CLOSED",
+     "sub": "ROAD CROSSINGS · APPROX. LINE",
+     "stampLoc": [
+      25.3,
+      58.7
+     ],
+     "stampUntil": "f1:Narva -0.2",
+     "at": "f1:closed.",
+     "until": "f2 -0.2"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      28.19,
+      59.38
+     ],
+     "style": "x",
+     "color": "danger",
+     "at": "f1:Five",
+     "until": "f1:six -0.2",
+     "label": {
+      "text": "NARVA 1 + 2",
+      "sub": "BRIDGE TO IVANGOROD",
+      "dx": 170,
+      "dy": -100
+     }
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      27.57,
+      57.83
+     ],
+     "style": "x",
+     "color": "danger",
+     "at": "f1:Five +0.3",
+     "until": "f1:six -0.2",
+     "label": {
+      "text": "KOIDULA",
+      "sub": "APPROX.",
+      "dx": 170,
+      "dy": 40
+     }
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      27.78,
+      57.91
+     ],
+     "style": "x",
+     "color": "danger",
+     "at": "f1:crossings,",
+     "until": "f1:six -0.2",
+     "label": {
+      "text": "SAATSE",
+      "sub": "APPROX.",
+      "dx": 170,
+      "dy": -60
+     }
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      27.38,
+      57.58
+     ],
+     "style": "x",
+     "color": "danger",
+     "at": "f1:crossings, +0.3",
+     "until": "f1:six -0.2",
+     "label": {
+      "text": "LUHAMAA",
+      "sub": "APPROX.",
+      "dx": -170,
+      "dy": 90
+     }
+    },
+    {
+     "kind": "stamp",
+     "text": "5 OF 5 CLOSED",
+     "icon": "x",
+     "color": "danger",
+     "screen": [
+      540,
+      430
+     ],
+     "at": "f1:all",
+     "until": "f1:Estonia -0.2",
+     "note": "ROAD CROSSINGS · PER ESTONIA"
+    },
+    {
+     "kind": "stamp",
+     "text": "6 MONTHS+",
+     "icon": "flag",
+     "color": "danger",
+     "screen": [
+      540,
+      430
+     ],
+     "at": "f1:six",
+     "until": "f1:Only -0.2",
+     "note": "AT LEAST · PER AL JAZEERA"
+    },
+    {
+     "kind": "route",
+     "path": [
+      "Tallinn",
+      [
+       26.35,
+       59.35
+      ],
+      [
+       27.4,
+       59.36
+      ],
+      [
+       28.19,
+       59.38
+      ],
+      [
+       29.5,
+       59.6
+      ],
+      "Saint Petersburg"
+     ],
+     "style": "flow",
+     "color": "oil",
+     "width": 5,
+     "at": "f1:freight",
+     "until": "f2 -0.2",
+     "label": {
+      "text": "FREIGHT RAIL STILL RUNS",
+      "sub": "TIGHTER CUSTOMS CHECKS · ILLUSTRATIVE",
+      "loc": [
+       26.6,
+       59.36
+      ],
+      "dx": 0,
+      "dy": 150,
+      "at": "f1:freight"
+     }
+    },
+    {
+     "kind": "stamp",
+     "text": "SABOTAGE",
+     "icon": "flame",
+     "color": "oil",
+     "screen": [
+      540,
+      430
+     ],
+     "at": "f2:sabotage.",
+     "until": "f2:attempted -0.2",
+     "note": "CLAIM BY ESTONIA · MOSCOW DENIES"
+    },
+    {
+     "kind": "callout",
+     "loc": "Tallinn",
+     "place": "MOSCOW",
+     "icon": "eye",
+     "screen": [
+      820,
+      960
+     ],
+     "color": "danger",
+     "at": "f2:Russian",
+     "until": "f2:attempted -0.2"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      24.95,
+      59.38
+     ],
+     "style": "pulse",
+     "color": "oil",
+     "at": "f2:attempted +0.6",
+     "until": "f2:August -0.2",
+     "label": {
+      "text": "DRONE MAKER",
+      "sub": "ATTEMPTED ARSON · NOV · NEAR TALLINN",
+      "dx": 160,
+      "dy": -120
+     }
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      620
+     ],
+     "kicker": "RUSSIAN FOREIGN MINISTRY",
+     "text": "\"ANTI-RUSSIAN STUNT\"",
+     "color": "danger",
+     "at": "f3:Moscow",
+     "until": "f3:Narva, -0.2"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      28.19,
+      59.38
+     ],
+     "style": "pulse",
+     "color": "info",
+     "at": "f3:Narva,",
+     "until": "f3:next -0.2",
+     "label": {
+      "text": "NARVA",
+      "sub": "LOCAL LEADERS OPPOSED",
+      "dx": 170,
+      "dy": -100
+     }
+    },
+    {
+     "kind": "tint",
+     "iso": "LVA",
+     "color": "ally",
+     "alpha": 0.7,
+     "fill": 0.14,
+     "pulse": true,
+     "at": "f3:Latvia's"
+    },
+    {
+     "kind": "route",
+     "path": [
+      [
+       27.37,
+       57.54
+      ],
+      [
+       27.85,
+       57.3
+      ],
+      [
+       27.85,
+       56.9
+      ],
+      [
+       28.15,
+       56.5
+      ],
+      [
+       28.2,
+       56.17
+      ]
+     ],
+     "style": "dash",
+     "color": "ally",
+     "width": 5,
+     "at": "f3:Latvia's",
+     "label": {
+      "text": "LATVIA–RUSSIA BORDER",
+      "sub": "FULL CLOSURE CONSIDERED · PER REPORTS",
+      "loc": [
+       27.9,
+       56.9
+      ],
+      "dx": -220,
+      "dy": 60,
+      "at": "f3:border"
+     }
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "from": "f2:August -0.15",
+   "to": "f3 -0.15",
+   "label": "ESTONIA'S CASE",
+   "color": "oil",
+   "items": [
+    {
+     "date": "AUG",
+     "title": "ARSON ATTACK",
+     "sub": "DEFENCE FIRM · TALLINN · PER AP",
+     "color": "oil",
+     "at": "f2:August"
+    },
+    {
+     "date": "NOV",
+     "title": "ATTEMPTED ARSON",
+     "sub": "DRONE MAKER · NEAR TALLINN",
+     "color": "oil",
+     "at": "f2:August +0.7"
+    },
+    {
+     "date": "NOV",
+     "title": "8 DETAINED",
+     "sub": "PER REPORTS",
+     "color": "info",
+     "at": "f2:Eight"
+    },
+    {
+     "date": "NOV 30",
+     "title": "BORDER SHUT",
+     "sub": "ALL ROAD CROSSINGS",
+     "color": "danger",
+     "big": true,
+     "at": "f2:attempt."
+    }
+   ],
+   "source": "ESTONIAN AUTHORITIES VIA AP · AL JAZEERA · MOSCOW DENIES"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.4",
+     "lon": 26.5,
+     "lat": 58,
+     "R": 900
+    },
+    {
+     "at": "cta +1",
+     "lon": 26.5,
+     "lat": 57.5,
+     "R": 560
+    },
+    {
+     "at": "end",
+     "lon": 26.5,
+     "lat": 57.5,
+     "R": 560
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "EST",
+     "color": "info",
+     "alpha": 0.6
+    },
+    {
+     "iso": "LVA",
+     "color": "ally",
+     "alpha": 0.6
+    },
+    {
+     "iso": "RUS",
+     "color": "danger",
+     "alpha": 0.4
+    }
+   ],
+   "markers": [
+    {
+     "loc": "Narva",
+     "color": "danger"
+    }
+   ],
+   "lines": [
+    [
+     "LATVIA",
+     "text"
+    ],
+    [
+     "CLOSES TOO?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "REPORTING: AP, AL JAZEERA, ABC NEWS, CNBC, NBC NEWS, EURONEWS, GLOBE AND MAIL, ERR",
+    "DEC 2, 2026 · CROSSING LOCATIONS APPROXIMATE"
+   ]
+  }
+ ],
+ "upload": {
+  "title": "Estonia Shuts Every Road Into Russia. Who's Next? #shorts",
+  "description": "Estonia has closed all five of its road border crossings with Russia — Narva-1 and Narva-2 on the bridge to Ivangorod, Koidula, Luhamaa and Saatse. According to Al Jazeera, the gates at Narva closed at 7pm local time on Monday, November 30, 2026; AP dates the closure to Tuesday, December 1. The closure is set for at least six months, with a government review afterwards (reports differ on whether it is open-ended). Freight rail continues under existing restrictions and tighter customs checks. Estonian officials blame Russian military intelligence for an attempted arson attack in November on a drone maker near Tallinn and for an arson attack in August on another defence company in Tallinn (AP); eight people were detained after the November attempt, according to reports. Russia denies the accusations; its foreign ministry called the move an \"anti-Russian stunt\" (AP). Narva's city government opposed the closure and asked for an exemption for local residents. Reports say Latvia's new government is considering closing its own border with Russia completely. Crossing locations and the border line on the map are approximate.\n\nSources:\nAl Jazeera, Nov 30 + Dec 1, 2026: Estonia closes border with Russia, alleging sabotage / Why is Estonia closing all border crossings with Russia?\nAP via Washington Post, Boston Globe, WTOP, Dec 1, 2026: Estonia closes its border with Russia after officials blame Moscow for sabotage and arson plots\nABC News (Australia), Dec 1, 2026: Estonia closes land borders with Russia after sabotage attack\nCNBC, Dec 1, 2026: NATO member Estonia closes road border with Russia, says other countries may follow\nNBC News, Dec 1, 2026: Estonia shuts border with Russia as Europe toughens response\nEuronews, Nov 30, 2026: Estonia shuts border crossings with Russia after alleged sabotage attempt\nThe Globe and Mail, Dec 1, 2026: Estonia closes almost the entirety of its border with Russia",
+  "tags": [
+   "Estonia",
+   "Russia",
+   "Estonia Russia border",
+   "Narva",
+   "Latvia",
+   "Baltic",
+   "NATO",
+   "sabotage",
+   "Europe",
+   "geopolitics",
+   "news",
+   "shorts"
+  ],
+  "cover": "f1:closure +0.7"
+ }
+}
