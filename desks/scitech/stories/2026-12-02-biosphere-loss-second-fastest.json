@@ -1,0 +1,362 @@
+{
+ "id": "2026-12-02-biosphere-loss-second-fastest",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Only one event in Earth's history has damaged life faster than humans. Which one?"
+  },
+  {
+   "id": "f1",
+   "text": "A study published this week in Proceedings of the Royal Society B, led by the University of Leicester, compared thirty-one episodes in the history of life. For each, the team estimated how long it lasted and how much it changed the biosphere."
+  },
+  {
+   "id": "f2",
+   "text": "Over the past one hundred seventy-five years, humans have degraded the biosphere at the second-fastest rate on record. Only the asteroid that ended the dinosaurs, sixty-six million years ago, was faster. Most past upheavals took hundreds of thousands of years."
+  },
+  {
+   "id": "f3",
+   "text": "Co-author Mark Williams says we are degrading the biosphere at an alarmingly fast rate. The authors caution ancient rates are averaged over long spans, so faster bursts could be missed. And they argue humans could still become life's biggest driver of net gain."
+  },
+  {
+   "id": "cta",
+   "text": "Will humans turn this loss into a gain? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE STUDY",
+   "seg": "f1",
+   "color": "accent"
+  },
+  {
+   "n": "02",
+   "name": "THE RANKING",
+   "seg": "f2",
+   "color": "danger"
+  },
+  {
+   "n": "03",
+   "name": "THE CAVEAT",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "ok"
+  }
+ ],
+ "upload": {
+  "title": "Humans Are Eroding Life Faster Than All but One Event #shorts",
+  "description": "A peer-reviewed study published on December 2, 2026 in Proceedings of the Royal Society B, led by researchers at the University of Leicester (lead author Thomas Wong Hearing, co-author Mark Williams), compiled published estimates for 31 episodes of large-scale biosphere change in Earth's history and compared their speed. It concludes that over the past 175 years humans have degraded the biosphere at the second-fastest rate on record, behind only the asteroid impact that ended the non-avian dinosaurs 66 million years ago. The authors note that ancient rates are averaged over long periods, so shorter, faster episodes could be missed, and argue that humans could still become the greatest driver of biosphere net gain.\n\nSources: Live Science (also via Yahoo News), Proceedings of the Royal Society B (paper and abstract), bioRxiv preprint (April 2026), Wisevoter, News Minimalist, Split Angle.\n\n#science #biodiversity #extinction #biosphere #nature",
+  "tags": [
+   "science",
+   "news",
+   "biosphere",
+   "biodiversity",
+   "extinction",
+   "mass extinction",
+   "asteroid",
+   "dinosaurs",
+   "Chicxulub",
+   "University of Leicester",
+   "Royal Society",
+   "Anthropocene",
+   "nature"
+  ],
+  "cover": "f2:asteroid"
+ },
+ "thumbnail": {
+  "at": "f2:asteroid +0.6",
+  "focus": [
+   -89.5,
+   21.3
+  ],
+  "zoom": 1.25,
+  "number": "#2",
+  "numberColor": "danger",
+  "lines": [
+   [
+    "FASTEST LOSS",
+    "text"
+   ],
+   [
+    "AFTER THE ASTEROID",
+    "accent"
+   ]
+  ],
+  "source": "RATE OF BIOSPHERE LOSS · STUDY IN PROC. R. SOC. B"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "f1 -0.1",
+   "view": [
+    {
+     "at": 0,
+     "lon": -40,
+     "lat": 10,
+     "R": 380
+    },
+    {
+     "at": 4.5,
+     "lon": -60,
+     "lat": 30,
+     "R": 600
+    }
+   ],
+   "chip": {
+    "text": "STUDY · PROC. R. SOC. B · DEC 2",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "markers": [
+    {
+     "loc": [
+      -1.13,
+      52.64
+     ],
+     "color": "accent",
+     "at": "hook:history"
+    }
+   ],
+   "headline": {
+    "at": "hook:event",
+    "lines": [
+     [
+      "LIFE ON EARTH",
+      "text",
+      92
+     ],
+     [
+      "ONLY 1 WAS FASTER",
+      "accent",
+      92
+     ]
+    ]
+   }
+  },
+  {
+   "type": "flow",
+   "from": "f1 -0.1",
+   "to": "f2 -0.1",
+   "label": "HOW THE STUDY RANKED THEM",
+   "color": "accent",
+   "steps": [
+    {
+     "icon": "eye",
+     "title": "31 EPISODES",
+     "sub": "BIG CHANGES IN THE HISTORY OF LIFE",
+     "color": "accent",
+     "at": "f1:thirty-one"
+    },
+    {
+     "icon": "thermo",
+     "title": "HOW LONG · HOW MUCH",
+     "sub": "DURATION AND SIZE OF BIOSPHERE CHANGE",
+     "color": "info",
+     "at": "f1:long"
+    },
+    {
+     "icon": "bolt",
+     "title": "= SPEED OF CHANGE",
+     "sub": "EPISODES COMPARED BY RATE",
+     "color": "danger",
+     "at": "f1:biosphere."
+    }
+   ],
+   "source": "SOURCE: STUDY IN PROC. R. SOC. B · VIA LIVE SCIENCE"
+  },
+  {
+   "type": "map",
+   "from": "f2 -0.1",
+   "to": "f3 -0.1",
+   "center": [
+    -80,
+    25
+   ],
+   "camera": [
+    {
+     "at": "f2 -0.1",
+     "lon": -75,
+     "lat": 28,
+     "dist": 95,
+     "pitch": 15,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "f2:asteroid",
+     "lon": -88,
+     "lat": 22,
+     "dist": 45,
+     "pitch": 40,
+     "yaw": 6,
+     "oy": 220
+    },
+    {
+     "at": "f3 -0.1",
+     "lon": -89,
+     "lat": 21,
+     "dist": 38,
+     "pitch": 50,
+     "yaw": 12,
+     "oy": 230
+    }
+   ],
+   "layers": [
+    {
+     "kind": "card",
+     "screen": [
+      60,
+      290,
+      760
+     ],
+     "title": "FASTEST BIOSPHERE LOSS",
+     "badge": "31 EPISODES RANKED",
+     "color": "danger",
+     "at": "f2 +0.2",
+     "rows": [
+      {
+       "icon": "flame",
+       "text": "#1 ASTEROID · 66 MILLION YEARS AGO",
+       "at": "f2:asteroid"
+      },
+      {
+       "icon": "people",
+       "text": "#2 HUMANS · LAST 175 YEARS",
+       "at": "f2:second-fastest"
+      },
+      {
+       "icon": "eye",
+       "text": "MOST OTHERS: 100,000S OF YEARS",
+       "at": "f2:upheavals"
+      }
+     ]
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -89.5,
+      21.3
+     ],
+     "style": "pulse",
+     "color": "danger",
+     "at": "f2:asteroid",
+     "label": {
+      "text": "CHICXULUB IMPACT",
+      "sub": "END OF THE DINOSAURS",
+      "dx": 90,
+      "dy": -130
+     }
+    },
+    {
+     "kind": "note",
+     "text": "IMPACT SITE: BACKGROUND · RANKING PER STUDY IN PROC. R. SOC. B",
+     "y": 1180,
+     "at": "f2:asteroid"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "from": "f3 -0.1",
+   "to": "f3:caution -0.2",
+   "at": "f3 +0.2",
+   "color": "ok",
+   "lines": [
+    [
+     "\"DEGRADING THE BIOSPHERE",
+     "text"
+    ],
+    [
+     "AT AN ALARMINGLY",
+     "text"
+    ],
+    [
+     "FAST RATE\"",
+     "ok"
+    ]
+   ],
+   "by": "MARK WILLIAMS · UNIVERSITY OF LEICESTER · CO-AUTHOR (VIA LIVE SCIENCE)"
+  },
+  {
+   "type": "facts",
+   "from": "f3:caution -0.2",
+   "to": "cta -0.1",
+   "color": "ok",
+   "items": [
+    {
+     "icon": "eye",
+     "big": "COARSE RESOLUTION",
+     "text": "ANCIENT RATES AVERAGED OVER LONG SPANS",
+     "color": "info",
+     "at": "f3:caution"
+    },
+    {
+     "icon": "x",
+     "big": "SHORT BURSTS MISSED?",
+     "text": "FASTER PAST SPELLS MAY NOT SHOW UP",
+     "color": "neutral",
+     "at": "f3:faster"
+    },
+    {
+     "icon": "check",
+     "big": "NET GAIN POSSIBLE",
+     "text": "HUMANS COULD BECOME LIFE'S BIGGEST BOOST",
+     "color": "ok",
+     "at": "f3:argue"
+    }
+   ],
+   "source": "SOURCE: STUDY AUTHORS · PROC. R. SOC. B · VIA LIVE SCIENCE"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -89,
+     "lat": 21,
+     "R": 760
+    },
+    {
+     "at": "cta +1",
+     "lon": -60,
+     "lat": 20,
+     "R": 560
+    },
+    {
+     "at": "end",
+     "lon": -40,
+     "lat": 20,
+     "R": 520
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -89.5,
+      21.3
+     ],
+     "color": "danger"
+    }
+   ],
+   "lines": [
+    [
+     "LOSS INTO",
+     "text"
+    ],
+    [
+     "A GAIN?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "WONG HEARING, WILLIAMS ET AL. · PROC. R. SOC. B · DEC 2, 2026",
+    "LIVE SCIENCE (VIA YAHOO NEWS) · BIORXIV PREPRINT · WISEVOTER",
+    "PEER-REVIEWED · AS REPORTED, FULL PAPER NOT ACCESSED"
+   ]
+  }
+ ]
+}
