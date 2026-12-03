@@ -1,0 +1,535 @@
+{
+ "id": "2026-12-03-november-above-2c",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "A whole month at two degrees of global warming. Has the worst arrived?"
+  },
+  {
+   "id": "f1",
+   "text": "November was the first month on record to average more than two degrees Celsius above pre-industrial levels, CNN reported, citing preliminary data from Europe's Copernicus climate service. The figure was about two point zero five degrees."
+  },
+  {
+   "id": "f2",
+   "text": "That beat the previous warmest month by more than a quarter of a degree, climate scientist Zeke Hausfather calculated. On November twenty-eighth, a single day reached about two point three degrees, the highest daily value in the record, preliminary figures show."
+  },
+  {
+   "id": "f3",
+   "text": "Has the worst arrived? Maybe not, Hausfather says. Global temperatures lag the tropical Pacific by about three months, and El Niño is strong there. Scientists stress one month does not breach the Paris goal, which counts long-term averages. Climate scientist Andrew King says most of the record comes from emissions."
+  },
+  {
+   "id": "cta",
+   "text": "Will December also top two degrees? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE RECORD",
+   "seg": "f1",
+   "color": "danger"
+  },
+  {
+   "n": "02",
+   "name": "THE MARGIN",
+   "seg": "f2",
+   "color": "accent"
+  },
+  {
+   "n": "03",
+   "name": "WHAT'S NEXT",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "heat"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": 60,
+     "lat": 10,
+     "R": 400
+    },
+    {
+     "at": 3.8,
+     "lon": 20,
+     "lat": 25,
+     "R": 480
+    }
+   ],
+   "chip": {
+    "text": "NOVEMBER 2026 · GLOBAL",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "headline": {
+    "at": "hook:month",
+    "lines": [
+     [
+      "A MONTH ABOVE 2°C",
+      "text",
+      106
+     ],
+     [
+      "A FIRST",
+      "danger",
+      130
+     ]
+    ]
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "f2 -0.05",
+   "center": [
+    20,
+    25
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": 20,
+     "lat": 25,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0,
+     "oy": 0
+    },
+    {
+     "at": "f1 +1.4",
+     "lon": 20,
+     "lat": 25,
+     "dist": 145,
+     "pitch": 18,
+     "yaw": 4,
+     "oy": 130
+    },
+    {
+     "at": "f1:CNN",
+     "lon": 0,
+     "lat": 20,
+     "dist": 150,
+     "pitch": 26,
+     "yaw": -6,
+     "oy": 130
+    },
+    {
+     "at": "f2 -0.05",
+     "lon": -10,
+     "lat": 20,
+     "dist": 160,
+     "pitch": 20,
+     "yaw": 0,
+     "oy": 130
+    }
+   ],
+   "layers": [
+    {
+     "kind": "field",
+     "at": "f1 +0.3",
+     "until": "f2 -0.05",
+     "palette": "heat",
+     "alpha": 0.85,
+     "grow": 1.8,
+     "pulse": true,
+     "blobs": [
+      {
+       "loc": [
+        30,
+        55
+       ],
+       "r": 18,
+       "v": 0.85
+      },
+      {
+       "loc": [
+        -30,
+        25
+       ],
+       "r": 20,
+       "v": 0.7
+      },
+      {
+       "loc": [
+        75,
+        35
+       ],
+       "r": 18,
+       "v": 0.9
+      },
+      {
+       "loc": [
+        10,
+        5
+       ],
+       "r": 16,
+       "v": 0.7
+      },
+      {
+       "loc": [
+        -95,
+        50
+       ],
+       "r": 16,
+       "v": 0.8
+      },
+      {
+       "loc": [
+        110,
+        62
+       ],
+       "r": 16,
+       "v": 0.9
+      },
+      {
+       "loc": [
+        -55,
+        -10
+       ],
+       "r": 15,
+       "v": 0.65
+      },
+      {
+       "loc": [
+        135,
+        -25
+       ],
+       "r": 14,
+       "v": 0.7
+      }
+     ]
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      25,
+      48
+     ],
+     "text": "NOVEMBER 2026",
+     "sub": "FIRST MONTH > 2°C · ON RECORD",
+     "color": "danger",
+     "dx": -40,
+     "dy": -240,
+     "at": "f1:first",
+     "until": "f1:figure -0.2"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -20,
+      15
+     ],
+     "text": "VS. 1850–1900",
+     "sub": "PRE-INDUSTRIAL BASELINE",
+     "color": "accent",
+     "dx": 40,
+     "dy": 230,
+     "at": "f1:pre-industrial",
+     "until": "f1:figure -0.2"
+    },
+    {
+     "kind": "note",
+     "text": "HEAT AREAS ILLUSTRATIVE · NOT A DATA MAP",
+     "y": 1170,
+     "at": "f1 +0.3",
+     "until": "f2 -0.05"
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "from": "f1:figure -0.15",
+   "to": "f1$ +0.3",
+   "label": "NOVEMBER 2026",
+   "sublabel": "GLOBAL AVERAGE ABOVE PRE-INDUSTRIAL",
+   "icon": "thermo",
+   "color": "danger",
+   "value": 2.05,
+   "start": 1.5,
+   "prefix": "+",
+   "suffix": "°C",
+   "decimals": 2,
+   "at": "f1:figure",
+   "doneAt": "f1:degrees.#1",
+   "note": "PRELIMINARY · ERA5 DATA SINCE 1940",
+   "source": "SOURCE: COPERNICUS VIA CNN"
+  },
+  {
+   "type": "facts",
+   "from": "f2 -0.05",
+   "to": "f2$ +0.25",
+   "items": [
+    {
+     "icon": "thermo",
+     "big": "+0.27°C",
+     "text": "ABOVE THE PREVIOUS WARMEST MONTH · Z. HAUSFATHER",
+     "color": "accent",
+     "at": "f2 +0.3"
+    },
+    {
+     "icon": "flame",
+     "big": "≈2.3°C",
+     "text": "NOV 28 · HIGHEST DAILY VALUE · PRELIMINARY",
+     "color": "danger",
+     "at": "f2:twenty-eighth"
+    }
+   ],
+   "source": "SOURCE: HAUSFATHER · COPERNICUS DATA · PRELIMINARY"
+  },
+  {
+   "type": "map",
+   "from": "f2$ +0.25",
+   "to": "cta -0.1",
+   "center": [
+    -140,
+    5
+   ],
+   "camera": [
+    {
+     "at": "f2$ +0.25",
+     "lon": -150,
+     "lat": 15,
+     "dist": 160,
+     "pitch": 14,
+     "yaw": 0,
+     "oy": 130
+    },
+    {
+     "at": "f3:tropical",
+     "lon": -135,
+     "lat": 3,
+     "dist": 120,
+     "pitch": 30,
+     "yaw": -6,
+     "oy": 140
+    },
+    {
+     "at": "f3:Scientists",
+     "lon": -125,
+     "lat": 5,
+     "dist": 140,
+     "pitch": 24,
+     "yaw": 5,
+     "oy": 130
+    },
+    {
+     "at": "cta -0.1",
+     "lon": -120,
+     "lat": 5,
+     "dist": 150,
+     "pitch": 20,
+     "yaw": 0,
+     "oy": 130
+    }
+   ],
+   "layers": [
+    {
+     "kind": "field",
+     "at": "f2$ +0.3",
+     "until": "cta -0.1",
+     "palette": "heat",
+     "alpha": 0.85,
+     "grow": 1.4,
+     "pulse": true,
+     "blobs": [
+      {
+       "loc": [
+        -120,
+        -2
+       ],
+       "r": 16,
+       "v": 0.95
+      },
+      {
+       "loc": [
+        -145,
+        0
+       ],
+       "r": 14,
+       "v": 0.85
+      },
+      {
+       "loc": [
+        -170,
+        0
+       ],
+       "r": 12,
+       "v": 0.7
+      },
+      {
+       "loc": [
+        -95,
+        -4
+       ],
+       "r": 9,
+       "v": 0.85
+      }
+     ]
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -140,
+      0
+     ],
+     "text": "TROPICAL PACIFIC",
+     "sub": "STRONG EL NIÑO",
+     "color": "accent",
+     "dx": -180,
+     "dy": -250,
+     "at": "f3:Maybe",
+     "until": "f3:Scientists -0.2"
+    },
+    {
+     "kind": "stamp",
+     "text": "NOT A PARIS BREACH",
+     "icon": "check",
+     "color": "ok",
+     "screen": [
+      540,
+      520
+     ],
+     "note": "PARIS COUNTS LONG-TERM AVERAGES · SCIENTISTS",
+     "at": "f3:Scientists",
+     "until": "f3:King -0.4"
+    },
+    {
+     "kind": "stamp",
+     "text": "MOSTLY EMISSIONS",
+     "icon": "factory",
+     "color": "danger",
+     "screen": [
+      540,
+      520
+     ],
+     "note": "SMALL PART EL NIÑO · ANDREW KING",
+     "at": "f3:King",
+     "until": "cta -0.1"
+    },
+    {
+     "kind": "note",
+     "text": "EL NIÑO AREA ILLUSTRATIVE · APPROXIMATE",
+     "y": 1170,
+     "at": "f2$ +0.3",
+     "until": "cta -0.1"
+    }
+   ]
+  },
+  {
+   "type": "chain",
+   "from": "f3:Global -0.15",
+   "to": "f3:El -0.1",
+   "label": "WHY THE PEAK MAY LAG",
+   "color": "accent",
+   "steps": [
+    {
+     "icon": "drop",
+     "title": "TROPICAL PACIFIC WARMS",
+     "sub": "EL NIÑO",
+     "at": "f3:Global"
+    },
+    {
+     "icon": "storm",
+     "title": "≈ 3 MONTHS LATER",
+     "sub": "HEAT SPREADS",
+     "at": "f3:lag"
+    },
+    {
+     "icon": "thermo",
+     "title": "GLOBAL TEMPERATURE PEAKS",
+     "sub": "PER HAUSFATHER",
+     "at": "f3:three"
+    }
+   ],
+   "source": "SOURCE: ZEKE HAUSFATHER, THE CLIMATE BRINK"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "lines": [
+    [
+     "A MONTH ABOVE 2°C. A FIRST.",
+     "text"
+    ],
+    [
+     "DECEMBER TOO?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "COPERNICUS · CNN · SCIENTIFIC AMERICAN · NEW SCIENTIST · THE CLIMATE BRINK",
+    "NOV 2026 · DATA PRELIMINARY · MAP AREAS ILLUSTRATIVE"
+   ],
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -140,
+     "lat": 5,
+     "R": 640
+    },
+    {
+     "at": "cta +1",
+     "lon": 10,
+     "lat": 20,
+     "R": 600
+    },
+    {
+     "at": "end",
+     "lon": 10,
+     "lat": 20,
+     "R": 600
+    }
+   ]
+  }
+ ],
+ "upload": {
+  "title": "November Was the First Month Above 2°C of Warming #shorts",
+  "description": "November 2026 was the first month on record to average more than 2°C above pre-industrial (1850–1900) levels — about 2.05°C, according to preliminary data from the Copernicus Climate Change Service (ERA5, records since 1940), as reported by CNN. Climate scientist Zeke Hausfather calculated that it beat the previous warmest month by 0.27°C; a single day, November 28, reached about 2.3°C, the highest daily value in the record (preliminary). Hausfather notes global temperatures lag the tropical Pacific by about three months, so the peak may still be ahead. Scientists stress one month is not a breach of the Paris Agreement's long-term goal; Andrew King says most of the record is due to greenhouse gas emissions, only a small part to El Niño.\n\nSources: Copernicus Climate Change Service; CNN; Scientific American; New Scientist; The Climate Brink (Zeke Hausfather) — based on search-result excerpts and syndicated copies. The official Copernicus monthly bulletin was not yet published; figures may change. Map heat areas are illustrative, not data maps.\n\n#climate #weather #globalwarming #copernicus #elnino",
+  "tags": [
+   "climate",
+   "weather",
+   "extreme weather",
+   "news",
+   "global warming",
+   "2 degrees",
+   "Copernicus",
+   "Paris Agreement",
+   "El Niño",
+   "global temperature",
+   "climate record",
+   "November 2026",
+   "hottest month"
+  ],
+  "cover": "f1:November"
+ },
+ "thumbnail": {
+  "at": "f1:above",
+  "number": "+2.05°C",
+  "numberColor": "danger",
+  "source": "NOV 2026 · PRELIMINARY · PER COPERNICUS",
+  "focus": [
+   25,
+   40
+  ],
+  "lines": [
+   [
+    "A WHOLE MONTH",
+    "text"
+   ],
+   [
+    "WORST AHEAD?",
+    "accent"
+   ]
+  ],
+  "zoom": 1.3
+ }
+}
