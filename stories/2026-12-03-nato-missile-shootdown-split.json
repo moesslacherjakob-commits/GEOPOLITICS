@@ -311,7 +311,7 @@
      "style": "pulse",
      "color": "accent",
      "at": "f1:Brussels",
-     "until": "f1:plan -0.2",
+     "until": "f1:Sikorski -0.3",
      "label": {
       "text": "NATO FOREIGN MINISTERS",
       "sub": "BRUSSELS · DEC 2",
