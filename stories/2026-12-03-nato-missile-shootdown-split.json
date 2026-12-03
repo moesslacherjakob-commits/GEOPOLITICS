@@ -1,0 +1,905 @@
+{
+ "id": "2026-12-03-nato-missile-shootdown-split",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Russian missiles have already landed in Poland. Should NATO shoot them down over Ukraine?"
+  },
+  {
+   "id": "f1",
+   "text": "Poland pushed the idea at a NATO meeting in Brussels on Wednesday. Foreign Minister Radosław Sikorski calls it a Ukrainian proposal. The plan: intercept Russian missiles and drones over Ukraine, before they reach alliance airspace. NATO should not just wait for threats, he says."
+  },
+  {
+   "id": "f2",
+   "text": "Washington sounded open. Secretary of State Marco Rubio warned the war could spread to other countries, and said he didn't see why Poland's idea would be controversial. Germany pushed back. Foreign Minister Johann Wadephul says NATO should focus on defending its own territory."
+  },
+  {
+   "id": "f3",
+   "text": "So will it happen? Not for now. NATO chief Mark Rutte says there is no consensus among the thirty-two allies. Sweden calls it legally complicated. Ukraine's foreign minister says more air defence for Kyiv would work best."
+  },
+  {
+   "id": "cta",
+   "text": "Will NATO ever shoot down Russian missiles over Ukraine? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "POLAND'S PLAN",
+   "seg": "f1",
+   "color": "info"
+  },
+  {
+   "n": "02",
+   "name": "WASHINGTON VS BERLIN",
+   "seg": "f2",
+   "color": "accent"
+  },
+  {
+   "n": "03",
+   "name": "NATO'S ANSWER",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "danger"
+  }
+ ],
+ "upload": {
+  "title": "Poland Wants NATO to Shoot Down Missiles Over Ukraine #shorts",
+  "description": "At a meeting of NATO foreign ministers in Brussels on Wednesday, December 2, 2026, Poland asked allies to consider intercepting Russian missiles and drones over Ukrainian territory before they reach NATO airspace. Polish Foreign Minister Radosław Sikorski called it a Ukrainian proposal that should be analysed for its practicality and said NATO should anticipate how to neutralise threats, not just wait for them; he said many ministers found the idea interesting. U.S. Secretary of State Marco Rubio called the signs that the war could spread to other countries \"alarming\" and said he did not see why Poland's idea would be controversial, adding that Warsaw would likely need to coordinate with Kyiv (as reported by Euronews and the Kyiv Independent). German Foreign Minister Johann Wadephul said NATO should stay focused on defending its own territory. Swedish Foreign Minister Maria Malmer Stenergard said shooting down missiles in the war zone would be legally complicated. NATO Secretary General Mark Rutte said there was no consensus among the 32 allies. Ukraine's Foreign Minister Andrii Sybiha said the most effective step would be more air-defence systems for Ukraine. The push follows Russian missiles coming down in eastern Poland during a Russian attack on Ukraine on November 20, 2026, according to Polish authorities; Russia rejected Polish allegations as groundless. No decision was taken. The intercept zone shown on the map is illustrative.\n\nSources:\nAl Jazeera, Dec 2, 2026: Rubio warns of growing Russia-Ukraine war spillover threats\nEuronews, Dec 2, 2026: Rubio says not 'controversial' if Poland wants to shoot down Russian missiles over Ukraine\nEuronews, Dec 2, 2026: Rubio meets NATO ministers amid deepening divisions over Russia\nAP via CTV News / The Korea Times, Dec 2, 2026: Poland urges NATO to consider destroying Russian missiles and drones before they land in Europe\nABC News (Australia), Dec 3, 2026: Marco Rubio warns Russia's war on Ukraine risks 'metastasising' into NATO\nKyiv Independent, Dec 2, 2026: 'I don't see why that would be controversial' — Rubio signals openness to Poland's proposal\nKyiv Post, Dec 2, 2026: NATO Allies Split Over Poland's Push to Down Russian Missiles\nTaipei Times / The Korea Times, Dec 3, 2026: Rubio warns of Ukraine war spillover\n\n#geopolitics #NATO #Poland #Ukraine #Russia",
+  "tags": [
+   "geopolitics",
+   "NATO",
+   "Poland",
+   "Ukraine",
+   "Russia",
+   "Sikorski",
+   "Rubio",
+   "Rutte",
+   "Wadephul",
+   "missiles",
+   "air defence",
+   "world news"
+  ],
+  "cover": "f1:airspace +0.5"
+ },
+ "thumbnail": {
+  "at": "f1:airspace +0.5",
+  "focus": [
+   24.0,
+   50.0
+  ],
+  "zoom": 1.2,
+  "number": "32",
+  "numberColor": "accent",
+  "lines": [
+   [
+    "ALLIES SPLIT",
+    "text"
+   ],
+   [
+    "NOT FOR NOW?",
+    "danger"
+   ]
+  ],
+  "source": "NO CONSENSUS · PER NATO CHIEF RUTTE · DEC 2"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": 22,
+     "lat": 50,
+     "R": 380
+    },
+    {
+     "at": 3.6,
+     "lon": 23,
+     "lat": 50.5,
+     "R": 540
+    }
+   ],
+   "chip": {
+    "text": "NATO · DEC 3, 2026",
+    "at": 0.25
+   },
+   "highlights": [
+    {
+     "iso": "POL",
+     "color": "info",
+     "alpha": 0.6,
+     "at": "hook:Poland."
+    },
+    {
+     "iso": "UKR",
+     "color": "oil",
+     "alpha": 0.45,
+     "at": "hook:Ukraine?"
+    },
+    {
+     "iso": "RUS",
+     "color": "danger",
+     "alpha": 0.4,
+     "at": "hook:Russian"
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      22.6,
+      50.3
+     ],
+     "color": "danger",
+     "at": "hook:landed",
+     "label": "EASTERN POLAND",
+     "sub": "MISSILES LANDED NOV 20 · PER POLAND",
+     "dx": -340,
+     "dy": -140,
+     "big": true
+    }
+   ],
+   "headline": {
+    "at": "hook:already",
+    "lines": [
+     [
+      "MISSILES IN POLAND",
+      "text",
+      80
+     ],
+     [
+      "STOP THEM SOONER?",
+      "accent",
+      88
+     ]
+    ]
+   },
+   "card": {
+    "at": "hook:Should",
+    "icon": "shield",
+    "iconColor": "accent",
+    "color": "accent",
+    "kicker": "NATO",
+    "title": "SHOOT DOWN?",
+    "reticle": false
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "cta -0.1",
+   "center": [
+    20,
+    51
+   ],
+   "detail": [
+    "UKR",
+    "POL"
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": 23,
+     "lat": 50.5,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0
+    },
+    {
+     "at": "f1 +0.5",
+     "lon": 12,
+     "lat": 51,
+     "dist": 68,
+     "pitch": 40,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f1:Sikorski -0.3",
+     "lon": 19,
+     "lat": 51.8,
+     "dist": 40,
+     "pitch": 44,
+     "yaw": -2,
+     "oy": 190
+    },
+    {
+     "at": "f1:plan -0.3",
+     "lon": 28,
+     "lat": 50,
+     "dist": 46,
+     "pitch": 46,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f1:airspace -0.6",
+     "lon": 24.6,
+     "lat": 49.8,
+     "dist": 22,
+     "pitch": 50,
+     "yaw": -3,
+     "oy": 190
+    },
+    {
+     "at": "f1:wait -0.2",
+     "lon": 23.5,
+     "lat": 50.8,
+     "dist": 34,
+     "pitch": 46,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f2 +0.3",
+     "lon": 12,
+     "lat": 51,
+     "dist": 72,
+     "pitch": 40,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f2:Germany -0.3",
+     "lon": 10.5,
+     "lat": 51.2,
+     "dist": 34,
+     "pitch": 46,
+     "yaw": 2,
+     "oy": 190
+    },
+    {
+     "at": "f2$",
+     "lon": 11,
+     "lat": 51.3,
+     "dist": 40,
+     "pitch": 46,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f3 +0.3",
+     "lon": 20,
+     "lat": 51,
+     "dist": 62,
+     "pitch": 42,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "cta",
+     "lon": 20,
+     "lat": 51,
+     "dist": 66,
+     "pitch": 42,
+     "yaw": 0,
+     "oy": 190
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "POL",
+     "color": "info",
+     "alpha": 0.6,
+     "fill": 0.14,
+     "at": "f1"
+    },
+    {
+     "kind": "tint",
+     "iso": "UKR",
+     "color": "oil",
+     "alpha": 0.45,
+     "fill": 0.08,
+     "at": "f1"
+    },
+    {
+     "kind": "tint",
+     "iso": "RUS",
+     "color": "danger",
+     "alpha": 0.4,
+     "fill": 0.06,
+     "at": "f1"
+    },
+    {
+     "kind": "marker",
+     "loc": "Brussels",
+     "style": "pulse",
+     "color": "accent",
+     "at": "f1:Brussels",
+     "until": "f1:plan -0.2",
+     "label": {
+      "text": "NATO FOREIGN MINISTERS",
+      "sub": "BRUSSELS · DEC 2",
+      "dx": -80,
+      "dy": -210
+     }
+    },
+    {
+     "kind": "tag",
+     "loc": "Warsaw",
+     "text": "POLAND",
+     "sub": "FM RADOSŁAW SIKORSKI",
+     "color": "info",
+     "dx": -60,
+     "dy": -170,
+     "at": "f1:Sikorski",
+     "until": "f1:plan -0.2"
+    },
+    {
+     "kind": "arc",
+     "from": [
+      36.5,
+      51.0
+     ],
+     "to": [
+      23.0,
+      50.4
+     ],
+     "color": "danger",
+     "height": 0.25,
+     "at": "f1:missiles",
+     "until": "f2 -0.2"
+    },
+    {
+     "kind": "arc",
+     "from": [
+      37.5,
+      49.0
+     ],
+     "to": [
+      23.8,
+      49.6
+     ],
+     "color": "danger",
+     "height": 0.22,
+     "at": "f1:drones",
+     "until": "f2 -0.2"
+    },
+    {
+     "kind": "zone",
+     "clip": "UKR",
+     "poly": [
+      [
+       22.04,
+       49.072
+      ],
+      [
+       22.061,
+       49.086
+      ],
+      [
+       22.143,
+       49.043
+      ],
+      [
+       22.255,
+       49.045
+      ],
+      [
+       22.355,
+       48.994
+      ],
+      [
+       22.367,
+       49.01
+      ],
+      [
+       22.341,
+       49.095
+      ],
+      [
+       22.206,
+       49.169
+      ],
+      [
+       22.182,
+       49.161
+      ],
+      [
+       22.238,
+       49.275
+      ],
+      [
+       22.22,
+       49.383
+      ],
+      [
+       22.18,
+       49.419
+      ],
+      [
+       22.141,
+       49.529
+      ],
+      [
+       22.166,
+       49.567
+      ],
+      [
+       22.601,
+       49.957
+      ],
+      [
+       23.144,
+       50.313
+      ],
+      [
+       23.182,
+       50.368
+      ],
+      [
+       23.481,
+       50.405
+      ],
+      [
+       23.511,
+       50.493
+      ],
+      [
+       23.608,
+       50.541
+      ],
+      [
+       23.581,
+       50.713
+      ],
+      [
+       23.527,
+       50.728
+      ],
+      [
+       23.526,
+       50.767
+      ],
+      [
+       23.474,
+       50.776
+      ],
+      [
+       23.458,
+       50.808
+      ],
+      [
+       23.493,
+       50.836
+      ],
+      [
+       23.631,
+       50.839
+      ],
+      [
+       23.643,
+       50.856
+      ],
+      [
+       23.479,
+       50.938
+      ],
+      [
+       23.412,
+       51.007
+      ],
+      [
+       23.404,
+       51.063
+      ],
+      [
+       23.354,
+       51.122
+      ],
+      [
+       23.364,
+       51.148
+      ],
+      [
+       23.243,
+       51.216
+      ],
+      [
+       23.187,
+       51.292
+      ],
+      [
+       23.135,
+       51.305
+      ],
+      [
+       23.134,
+       51.339
+      ],
+      [
+       23.198,
+       51.404
+      ],
+      [
+       23.149,
+       51.454
+      ],
+      [
+       23.163,
+       51.48
+      ],
+      [
+       23.108,
+       51.511
+      ],
+      [
+       23.129,
+       51.531
+      ],
+      [
+       25.251,
+       51.531
+      ],
+      [
+       25.23,
+       51.511
+      ],
+      [
+       25.285,
+       51.48
+      ],
+      [
+       25.271,
+       51.454
+      ],
+      [
+       25.32,
+       51.404
+      ],
+      [
+       25.256,
+       51.339
+      ],
+      [
+       25.257,
+       51.305
+      ],
+      [
+       25.309,
+       51.292
+      ],
+      [
+       25.365,
+       51.216
+      ],
+      [
+       25.486,
+       51.148
+      ],
+      [
+       25.476,
+       51.122
+      ],
+      [
+       25.526,
+       51.063
+      ],
+      [
+       25.534,
+       51.007
+      ],
+      [
+       25.601,
+       50.938
+      ],
+      [
+       25.765,
+       50.856
+      ],
+      [
+       25.753,
+       50.839
+      ],
+      [
+       25.615,
+       50.836
+      ],
+      [
+       25.58,
+       50.808
+      ],
+      [
+       25.596,
+       50.776
+      ],
+      [
+       25.648,
+       50.767
+      ],
+      [
+       25.649,
+       50.728
+      ],
+      [
+       25.703,
+       50.713
+      ],
+      [
+       25.73,
+       50.541
+      ],
+      [
+       25.633,
+       50.493
+      ],
+      [
+       25.603,
+       50.405
+      ],
+      [
+       25.304,
+       50.368
+      ],
+      [
+       25.266,
+       50.313
+      ],
+      [
+       24.723,
+       49.957
+      ],
+      [
+       24.288,
+       49.567
+      ],
+      [
+       24.263,
+       49.529
+      ],
+      [
+       24.302,
+       49.419
+      ],
+      [
+       24.342,
+       49.383
+      ],
+      [
+       24.36,
+       49.275
+      ],
+      [
+       24.304,
+       49.161
+      ],
+      [
+       24.328,
+       49.169
+      ],
+      [
+       24.463,
+       49.095
+      ],
+      [
+       24.489,
+       49.01
+      ],
+      [
+       24.477,
+       48.994
+      ],
+      [
+       24.377,
+       49.045
+      ],
+      [
+       24.265,
+       49.043
+      ],
+      [
+       24.183,
+       49.086
+      ],
+      [
+       24.162,
+       49.072
+      ]
+     ],
+     "color": "info",
+     "fill": 0.45,
+     "hatch": true,
+     "pulse": true,
+     "at": "f1:intercept",
+     "until": "f2 -0.2"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      25.4,
+      49.3
+     ],
+     "text": "PROPOSED INTERCEPT AREA",
+     "sub": "ILLUSTRATIVE · POLISH PROPOSAL",
+     "color": "info",
+     "dx": 40,
+     "dy": 150,
+     "at": "f1:intercept +0.3",
+     "until": "f1:airspace -0.8"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      640
+     ],
+     "kicker": "RADOSŁAW SIKORSKI · POLAND",
+     "text": "\"... NOT JUST WAIT FOR THEM\"",
+     "color": "info",
+     "at": "f1:wait",
+     "until": "f2 -0.2"
+    },
+    {
+     "kind": "callout",
+     "loc": "Brussels",
+     "place": "WASHINGTON",
+     "icon": "flag",
+     "screen": [
+      160,
+      700
+     ],
+     "color": "accent",
+     "at": "f2:Washington",
+     "until": "f2:Germany -0.2"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      700
+     ],
+     "kicker": "MARCO RUBIO · U.S. SECRETARY OF STATE",
+     "text": "\"I DON'T SEE WHY THAT WOULD BE CONTROVERSIAL\"",
+     "color": "accent",
+     "at": "f2:didn't",
+     "until": "f2:Germany -0.2"
+    },
+    {
+     "kind": "note",
+     "text": "WARNS WAR COULD SPREAD TO OTHER COUNTRIES",
+     "sub": "PER AL JAZEERA, ABC · DEC 2",
+     "y": 1110,
+     "at": "f2:warned",
+     "until": "f2:didn't -0.1"
+    },
+    {
+     "kind": "tint",
+     "iso": "DEU",
+     "color": "violet",
+     "alpha": 0.65,
+     "fill": 0.16,
+     "pulse": true,
+     "at": "f2:Germany",
+     "until": "f3 -0.2"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      660
+     ],
+     "kicker": "JOHANN WADEPHUL · GERMANY",
+     "text": "FOCUS ON DEFENDING NATO'S OWN TERRITORY",
+     "color": "violet",
+     "at": "f2:Wadephul",
+     "until": "f3 -0.2"
+    },
+    {
+     "kind": "stamp",
+     "text": "NOT FOR NOW",
+     "icon": "x",
+     "color": "danger",
+     "screen": [
+      540,
+      1000
+     ],
+     "at": "f3:Not",
+     "until": "f3:Rutte -0.4",
+     "note": "NO DECISION TAKEN · DEC 2"
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "from": "f3:Rutte -0.3",
+   "to": "f3$ +0.1",
+   "items": [
+    {
+     "icon": "people",
+     "big": "32",
+     "text": "ALLIES · \"NO CONSENSUS\" · PER RUTTE",
+     "color": "danger",
+     "at": "f3:Rutte"
+    },
+    {
+     "icon": "flag",
+     "big": "SWEDEN",
+     "text": "\"LEGALLY COMPLICATED\" · PER FM",
+     "color": "oil",
+     "at": "f3:Sweden"
+    },
+    {
+     "icon": "shield",
+     "big": "UKRAINE",
+     "text": "WANTS MORE AIR DEFENCE · PER FM SYBIHA",
+     "color": "info",
+     "at": "f3:Ukraine's"
+    }
+   ],
+   "source": "AL JAZEERA · EURONEWS · AP · KYIV POST · DEC 2, 2026"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.4",
+     "lon": 24,
+     "lat": 51,
+     "R": 900
+    },
+    {
+     "at": "cta +1",
+     "lon": 24,
+     "lat": 50.5,
+     "R": 520
+    },
+    {
+     "at": "end",
+     "lon": 24.5,
+     "lat": 50.5,
+     "R": 520
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "POL",
+     "color": "info",
+     "alpha": 0.7
+    },
+    {
+     "iso": "UKR",
+     "color": "oil",
+     "alpha": 0.45
+    },
+    {
+     "iso": "RUS",
+     "color": "danger",
+     "alpha": 0.4
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      22.6,
+      50.3
+     ],
+     "color": "danger"
+    }
+   ],
+   "lines": [
+    [
+     "SHOOT DOWN OVER UKRAINE?",
+     "text"
+    ],
+    [
+     "YES OR NO?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "REPORTING: AL JAZEERA, EURONEWS, AP, ABC (AUS),",
+    "KYIV INDEPENDENT, KYIV POST · DEC 2–3, 2026"
+   ]
+  }
+ ]
+}
