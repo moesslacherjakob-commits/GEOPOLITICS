@@ -1,0 +1,111 @@
+{
+ "id": "2026-12-03-europa-clipper-earth-flyby",
+ "lang": "en",
+ "script": [
+  {"id": "hook", "text": "NASA's largest planetary spacecraft skims past Earth today. Why would it come back?"},
+  {"id": "f1", "text": "Europa Clipper launched from Florida in October twenty twenty-four, headed for Jupiter's icy moon Europa. NASA expects closest approach at three fourteen p.m. Eastern time, a little over three thousand kilometers above the ocean west of Africa."},
+  {"id": "f2", "text": "The answer is gravity. Its fuel is limited, so it borrows momentum from planets. In March twenty twenty-five, Mars bent its path. Today, Earth adds speed relative to the Sun, its second and final gravity assist. NASA has not published the exact gain."},
+  {"id": "f3", "text": "It is also a dress rehearsal. NASA says all nine science instruments will collect data. The magnetometer gets a known field to calibrate against, and the ice-penetrating radar can be tested. Arrival at Jupiter is planned for April twenty thirty."},
+  {"id": "cta", "text": "Will Europa Clipper show that Europa's hidden ocean could support life? Yes or no?"}
+ ],
+ "sections": [
+  {"n": "01", "name": "THE FLYBY", "seg": "f1", "color": "accent"},
+  {"n": "02", "name": "THE SLINGSHOT", "seg": "f2", "color": "violet"},
+  {"n": "03", "name": "THE REHEARSAL", "seg": "f3", "to": "cta -0.2", "color": "ok"}
+ ],
+ "upload": {
+  "title": "NASA's Europa Clipper Skims Earth on Its Way to Jupiter #shorts",
+  "description": "On December 3, 2026, NASA's Europa Clipper is scheduled to fly past Earth for a gravity assist, with closest approach expected around 3:14 p.m. EST (20:14 UTC) about 3,140 to 3,450 kilometers (1,950 to 2,133 miles) above the ocean west of Africa, according to NASA. Launched in October 2024, the spacecraft already used a Mars flyby in March 2025; the Earth pass adds speed relative to the Sun and is its second and final gravity assist. NASA says all nine science instruments will collect data for calibration. Jupiter arrival is planned for April 2030. This video was published before closest approach.\n\nSources: NASA / JPL (Europa Clipper mission pages), ScienceDaily (NASA release), Tech Times, SciTechDaily, Starlust, Telescope Advisor, Cosmic Herald.\n\n#science #space #NASA #EuropaClipper #Jupiter #Europa",
+  "tags": ["science", "news", "space", "NASA", "Europa Clipper", "JPL", "Jupiter", "Europa", "gravity assist", "flyby", "ocean world", "astrobiology", "magnetometer"],
+  "cover": "f1:closest"
+ },
+ "thumbnail": {
+  "at": "f1:Africa.",
+  "focus": [-25, 5],
+  "zoom": 1.2,
+  "number": "3,140 KM",
+  "numberColor": "accent",
+  "lines": [["ABOVE EARTH", "text"], ["WHY COME BACK?", "accent"]],
+  "source": "MIN. EXPECTED ALTITUDE · DEC 3 · PER NASA"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "f1 -0.1",
+   "view": [
+    {"at": 0, "lon": -20, "lat": 10, "R": 380},
+    {"at": 4.5, "lon": -30, "lat": 8, "R": 600}
+   ],
+   "chip": {"text": "EUROPA CLIPPER · EARTH FLYBY · DEC 3", "at": 0.25, "color": "accent"},
+   "markers": [
+    {"loc": [-25, 5], "color": "accent", "at": "hook:skims", "label": "FLYBY", "sub": "WEST OF AFRICA · APPROX.", "dx": -60, "dy": 100, "big": true}
+   ],
+   "headline": {
+    "at": "hook:planetary",
+    "lines": [["NASA'S BIGGEST PROBE", "text", 84], ["BACK AT EARTH?", "accent", 92]]
+   }
+  },
+  {
+   "type": "map",
+   "from": "f1 -0.1",
+   "to": "f2 -0.1",
+   "center": [-40, 15],
+   "camera": [
+    {"at": "f1 -0.1", "lon": -70, "lat": 25, "dist": 70, "pitch": 30, "yaw": 0, "oy": 180},
+    {"at": "f1:closest", "lon": -40, "lat": 12, "dist": 90, "pitch": 42, "yaw": 6, "oy": 200},
+    {"at": "f2 -0.1", "lon": -28, "lat": 8, "dist": 75, "pitch": 48, "yaw": 10, "oy": 210}
+   ],
+   "layers": [
+    {"kind": "marker", "loc": [-80.6, 28.6], "style": "dot", "color": "info", "at": "f1:Florida",
+     "label": {"text": "LAUNCH · OCT 2024", "sub": "KENNEDY SPACE CENTER", "dx": -40, "dy": -110, "until": "f1:closest"}},
+    {"kind": "route", "path": [[-5, -30], [-18, -8], [-25, 5], [-35, 20], [-50, 38]], "style": "flow", "color": "accent", "at": "f1:closest"},
+    {"kind": "marker", "loc": [-25, 5], "style": "pulse", "color": "accent", "at": "f1:closest",
+     "label": {"text": "CLOSEST APPROACH", "sub": "≈3,140–3,450 KM UP · 20:14 UTC", "dx": 80, "dy": -150}},
+    {"kind": "note", "text": "PATH ILLUSTRATIVE · TIME AND ALTITUDE PER NASA", "y": 1170, "at": "f1:closest"}
+   ]
+  },
+  {
+   "type": "timeline",
+   "from": "f2 -0.1",
+   "to": "f3 -0.1",
+   "label": "THE ROUTE TO JUPITER",
+   "color": "violet",
+   "items": [
+    {"date": "OCT 2024", "title": "LAUNCH", "sub": "FLORIDA", "at": "f2 +0.2"},
+    {"date": "MAR 2025", "title": "MARS FLYBY", "sub": "GRAVITY ASSIST 1 · BENDS PATH", "color": "danger", "at": "f2:Mars"},
+    {"date": "DEC 3, 2026", "title": "EARTH FLYBY", "sub": "GRAVITY ASSIST 2 · ADDS SPEED VS SUN", "color": "accent", "big": true, "at": "f2:Earth"},
+    {"date": "APR 2030", "title": "JUPITER", "sub": "PLANNED ARRIVAL", "color": "oil", "at": "f2:published"}
+   ],
+   "source": "SOURCE: NASA / JPL · SPEED GAIN NOT PUBLISHED"
+  },
+  {
+   "type": "facts",
+   "from": "f3 -0.1",
+   "to": "cta -0.1",
+   "color": "ok",
+   "items": [
+    {"icon": "eye", "big": "9 OF 9", "text": "SCIENCE INSTRUMENTS COLLECT DATA", "color": "ok", "at": "f3:nine"},
+    {"icon": "bolt", "big": "CALIBRATION", "text": "MAGNETOMETER + ICE-PENETRATING RADAR", "color": "info", "at": "f3:magnetometer"},
+    {"icon": "flag", "big": "APR 2030", "text": "PLANNED ARRIVAL AT JUPITER", "color": "oil", "at": "f3:Arrival"}
+   ],
+   "source": "SOURCES: NASA / JPL · TECH TIMES"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {"at": "cta -0.6", "lon": -10, "lat": 5, "R": 800},
+    {"at": "cta +1", "lon": -25, "lat": 5, "R": 520},
+    {"at": "end", "lon": -28, "lat": 6, "R": 500}
+   ],
+   "markers": [{"loc": [-25, 5], "color": "accent"}],
+   "lines": [["AN OCEAN UNDER ICE", "text"], ["COULD IT HOST LIFE?", "accent"]],
+   "sources": [
+    "NASA / JPL · SCIENCEDAILY (NASA RELEASE) · TECH TIMES · SCITECHDAILY",
+    "STARLUST · TELESCOPE ADVISOR · PATH ILLUSTRATIVE · MADE BEFORE CLOSEST APPROACH"
+   ]
+  }
+ ]
+}
