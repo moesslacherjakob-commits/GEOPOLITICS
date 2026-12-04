@@ -1,0 +1,442 @@
+{
+ "id": "2026-12-04-nvidia-huang-senate-smuggling",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "U.S. rules bar top A.I. chips from China. So how are they getting in?"
+  },
+  {
+   "id": "f1",
+   "text": "Nvidia CEO Jensen Huang testified Thursday before the Senate Banking Committee. For the first time in public, he acknowledged that computers with Nvidia chips are being smuggled into China. Nvidia says it follows export laws and is adding new safeguards."
+  },
+  {
+   "id": "f2",
+   "text": "His answer: a very complicated supply chain. Server makers sell machines to data centers further down the line, where chips can leak. In March, prosecutors charged three people tied to Super Micro over about two and a half billion dollars in servers allegedly sent to China."
+  },
+  {
+   "id": "f3",
+   "text": "Senators pushed back. Democrat Elizabeth Warren said: you lied to the public and you lied to your investors. Huang said his earlier statements were true in context. Warren and Republican Jim Banks want export licenses paused. Nvidia has not been charged."
+  },
+  {
+   "id": "cta",
+   "text": "Will Washington pause Nvidia's export licenses? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE HEARING",
+   "seg": "f1",
+   "color": "accent"
+  },
+  {
+   "n": "02",
+   "name": "THE LEAK",
+   "seg": "f2",
+   "color": "oil"
+  },
+  {
+   "n": "03",
+   "name": "THE PUSHBACK",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "danger"
+  }
+ ],
+ "upload": {
+  "title": "Nvidia's CEO Concedes AI Chips Are Smuggled Into China #shorts",
+  "description": "Nvidia CEO Jensen Huang testified before the U.S. Senate Banking Committee on December 3, 2026, and publicly acknowledged for the first time that computers containing Nvidia chips are being smuggled into China, blaming a very complicated supply chain further downstream; Nvidia says it complies with export control laws and is strengthening its safeguards. Sen. Elizabeth Warren accused him of lying to the public and investors, which Huang disputed, and Warren and Sen. Jim Banks have asked the Commerce Department to pause Nvidia export licenses for China and parts of Southeast Asia. Separately, U.S. prosecutors charged three people tied to Super Micro in March 2026 over about $2.5 billion in AI servers allegedly diverted to China; neither Nvidia nor Super Micro has been charged.\n\nSources: CBS News, NPR, PBS NewsHour, NBC News, CNBC, Fortune, The Spokesman-Review, Tom's Hardware, Barchart, CNN, Bloomberg, Al Jazeera (Super Micro case, March 2026) — U.S. Senate Banking Committee hearing, Dec 3, 2026.\n\n#tech #Nvidia #AI #chips #exportcontrols #China",
+  "tags": [
+   "technology",
+   "news",
+   "Nvidia",
+   "Jensen Huang",
+   "Senate Banking Committee",
+   "AI chips",
+   "export controls",
+   "chip smuggling",
+   "China",
+   "Super Micro",
+   "Elizabeth Warren",
+   "semiconductors"
+  ],
+  "cover": "f1:smuggled"
+ },
+ "thumbnail": {
+  "at": "f1:China. +0.6",
+  "focus": [
+   110,
+   20
+  ],
+  "zoom": 1.15,
+  "lines": [
+   [
+    "SENATE GRILLING",
+    "text"
+   ],
+   [
+    "WHERE'S THE LEAK?",
+    "accent"
+   ]
+  ],
+  "source": "NVIDIA CEO · SENATE BANKING · DEC 3"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "f1 -0.1",
+   "view": [
+    {
+     "at": 0,
+     "lon": -60,
+     "lat": 35,
+     "R": 400
+    },
+    {
+     "at": 4.2,
+     "lon": -77,
+     "lat": 38,
+     "R": 620
+    }
+   ],
+   "chip": {
+    "text": "U.S. SENATE · DEC 3",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "highlights": [
+    {
+     "iso": "USA",
+     "color": "accent",
+     "at": "hook:rules",
+     "alpha": 0.6
+    },
+    {
+     "iso": "CHN",
+     "color": "danger",
+     "at": "hook:China.",
+     "alpha": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -77.04,
+      38.9
+     ],
+     "color": "accent",
+     "at": "hook:rules",
+     "label": "WASHINGTON"
+    }
+   ],
+   "headline": {
+    "at": "hook:top",
+    "lines": [
+     [
+      "TOP A.I. CHIPS",
+      "text",
+      88
+     ],
+     [
+      "BARRED FROM CHINA",
+      "accent",
+      80
+     ]
+    ]
+   }
+  },
+  {
+   "type": "map",
+   "from": "f1 -0.1",
+   "to": "f2 -0.1",
+   "center": [
+    112,
+    20
+   ],
+   "camera": [
+    {
+     "at": "f1 -0.1",
+     "lon": 112,
+     "lat": 22,
+     "dist": 95,
+     "pitch": 15,
+     "yaw": 0,
+     "oy": 170
+    },
+    {
+     "at": "f1:smuggled",
+     "lon": 110,
+     "lat": 18,
+     "dist": 78,
+     "pitch": 40,
+     "yaw": -6,
+     "oy": 200
+    },
+    {
+     "at": "f2 -0.1",
+     "lon": 110,
+     "lat": 20,
+     "dist": 82,
+     "pitch": 48,
+     "yaw": -10,
+     "oy": 210
+    }
+   ],
+   "layers": [
+    {
+     "kind": "card",
+     "screen": [
+      60,
+      290,
+      640
+     ],
+     "title": "SENATE BANKING HEARING",
+     "badge": "DEC 3",
+     "color": "accent",
+     "at": "f1 +0.3",
+     "rows": [
+      {
+       "icon": "people",
+       "text": "NVIDIA CEO JENSEN HUANG TESTIFIES",
+       "at": "f1:Huang"
+      },
+      {
+       "icon": "eye",
+       "text": "FIRST PUBLIC ADMISSION: SMUGGLING",
+       "at": "f1:acknowledged"
+      },
+      {
+       "icon": "shield",
+       "text": "NVIDIA: WE FOLLOW EXPORT LAWS",
+       "at": "f1:follows"
+      }
+     ]
+    },
+    {
+     "kind": "tint",
+     "iso": "CHN",
+     "color": "danger",
+     "alpha": 0.9,
+     "fill": 0.35,
+     "glow": 12,
+     "at": "f1:China.",
+     "pulse": true
+    },
+    {
+     "kind": "tint",
+     "iso": "SGP",
+     "color": "accent",
+     "alpha": 0.9,
+     "fill": 0.4,
+     "glow": 10,
+     "at": "f1:smuggled"
+    },
+    {
+     "kind": "tint",
+     "iso": "MYS",
+     "color": "accent",
+     "alpha": 0.9,
+     "fill": 0.4,
+     "glow": 10,
+     "at": "f1:smuggled"
+    },
+    {
+     "kind": "arc",
+     "from": [
+      103.82,
+      1.35
+     ],
+     "to": [
+      113,
+      32
+     ],
+     "color": "danger",
+     "height": 0.35,
+     "at": "f1:smuggled"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      104,
+      33
+     ],
+     "text": "CHINA",
+     "color": "danger",
+     "dx": 120,
+     "dy": -40,
+     "at": "f1:China."
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      103.82,
+      1.35
+     ],
+     "text": "SOUTHEAST ASIA",
+     "sub": "TRANSIT · ILLUSTRATIVE",
+     "color": "accent",
+     "dx": -150,
+     "dy": 60,
+     "at": "f1:China. +1.4"
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "from": "f2 -0.1",
+   "to": "f2:March -0.2",
+   "label": "WHERE HUANG SAYS CHIPS LEAK",
+   "color": "oil",
+   "steps": [
+    {
+     "icon": "chip",
+     "title": "NVIDIA CHIPS",
+     "sub": "SOLD TO SERVER MAKERS",
+     "color": "accent",
+     "at": "f2:Server"
+    },
+    {
+     "icon": "factory",
+     "title": "SERVER MAKERS",
+     "sub": "BUILD AND SELL MACHINES",
+     "color": "info",
+     "at": "f2:machines"
+    },
+    {
+     "icon": "bolt",
+     "title": "DATA CENTERS",
+     "sub": "FURTHER DOWN THE LINE",
+     "color": "oil",
+     "at": "f2:data"
+    },
+    {
+     "icon": "x",
+     "title": "LEAK TO CHINA",
+     "sub": "PER HUANG'S TESTIMONY",
+     "color": "danger",
+     "at": "f2:leak."
+    }
+   ],
+   "source": "SOURCE: HUANG TESTIMONY VIA CBS NEWS · NPR · CNBC"
+  },
+  {
+   "type": "counter",
+   "from": "f2:March -0.2",
+   "to": "f3 -0.1",
+   "label": "SUPER MICRO CASE · MARCH 2026",
+   "sublabel": "A.I. SERVERS ALLEGEDLY SENT TO CHINA",
+   "icon": "money",
+   "value": 2.5,
+   "start": 0,
+   "prefix": "≈$",
+   "suffix": "B",
+   "decimals": 1,
+   "at": "f2:charged",
+   "doneAt": "f2:billion",
+   "note": "3 PEOPLE CHARGED · COMPANY NOT CHARGED",
+   "source": "SOURCE: U.S. JUSTICE DEPT. VIA CNN · BLOOMBERG · AL JAZEERA"
+  },
+  {
+   "type": "quote",
+   "from": "f3 -0.1",
+   "to": "f3:Huang -0.2",
+   "at": "f3:Warren",
+   "lines": [
+    [
+     "\"YOU LIED TO THE PUBLIC",
+     "text"
+    ],
+    [
+     "AND YOU LIED TO",
+     "text"
+    ],
+    [
+     "YOUR INVESTORS.\"",
+     "danger"
+    ]
+   ],
+   "by": "SEN. ELIZABETH WARREN (D) · DEC 3 · VIA NBC, CBS"
+  },
+  {
+   "type": "facts",
+   "from": "f3:Huang -0.2",
+   "to": "cta -0.1",
+   "color": "danger",
+   "items": [
+    {
+     "icon": "people",
+     "big": "HUANG DISPUTES IT",
+     "text": "EARLIER STATEMENTS \"TRUE IN CONTEXT\"",
+     "color": "accent",
+     "at": "f3:Huang"
+    },
+    {
+     "icon": "flag",
+     "big": "PAUSE LICENSES?",
+     "text": "ASK SENS. WARREN (D) + BANKS (R)",
+     "color": "oil",
+     "at": "f3:Banks"
+    },
+    {
+     "icon": "check",
+     "big": "NOT CHARGED",
+     "text": "NO CHARGES AGAINST NVIDIA",
+     "color": "ok",
+     "at": "f3:charged."
+    }
+   ],
+   "source": "SOURCES: CBS NEWS · BARCHART · TOM'S HARDWARE"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -77,
+     "lat": 38,
+     "R": 760
+    },
+    {
+     "at": "cta +1",
+     "lon": -40,
+     "lat": 35,
+     "R": 560
+    },
+    {
+     "at": "end",
+     "lon": -20,
+     "lat": 35,
+     "R": 500
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -77.04,
+      38.9
+     ],
+     "color": "accent"
+    }
+   ],
+   "lines": [
+    [
+     "LICENSES PAUSED",
+     "text"
+    ],
+    [
+     "YES OR NO?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "CBS NEWS · NPR · PBS · NBC NEWS · CNBC · FORTUNE · SPOKESMAN-REVIEW",
+    "TOM'S HARDWARE · BARCHART · CNN · BLOOMBERG · AL JAZEERA",
+    "SUPER MICRO CASE: ALLEGATIONS · NVIDIA NOT CHARGED"
+   ]
+  }
+ ]
+}
