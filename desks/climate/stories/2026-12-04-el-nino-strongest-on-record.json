@@ -1,0 +1,473 @@
+{
+ "id": "2026-12-04-el-nino-strongest-on-record",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "The Pacific just broke the El Niño scale. How long will it last?"
+  },
+  {
+   "id": "f1",
+   "text": "This El Niño is the strongest since modern records began in nineteen fifty, the World Meteorological Organization said Thursday. Its chief, Celeste Saulo, called it literally off the agency's monitoring charts. She said the agency is running out of superlatives."
+  },
+  {
+   "id": "f2",
+   "text": "Three point eight degrees. That is how far above normal the W.M.O. expects central and eastern Pacific waters to run in January. The El Niño of twenty fifteen and twenty sixteen peaked at two point six."
+  },
+  {
+   "id": "f3",
+   "text": "How long will it last? The peak should come in December or January, the agency says, with El Niño nearly certain to last through March, and eighty percent likely through May. U.N. food agencies estimate some forty-nine million more people could face acute hunger by the end of twenty twenty-seven."
+  },
+  {
+   "id": "cta",
+   "text": "Will El Niño still be here next June? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE RECORD",
+   "seg": "f1",
+   "color": "danger"
+  },
+  {
+   "n": "02",
+   "name": "THE NUMBERS",
+   "seg": "f2",
+   "color": "accent"
+  },
+  {
+   "n": "03",
+   "name": "HOW LONG",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "heat"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": 160,
+     "lat": 10,
+     "R": 400
+    },
+    {
+     "at": 3.6,
+     "lon": -130,
+     "lat": 0,
+     "R": 480
+    }
+   ],
+   "chip": {
+    "text": "WMO · DEC 3, 2026",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "headline": {
+    "at": "hook:broke",
+    "lines": [
+     [
+      "EL NIÑO",
+      "text",
+      120
+     ],
+     [
+      "OFF THE CHARTS",
+      "danger",
+      110
+     ]
+    ]
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "f2 -0.05",
+   "center": [
+    -130,
+    0
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": -130,
+     "lat": 0,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0,
+     "oy": 0
+    },
+    {
+     "at": "f1 +1.4",
+     "lon": -125,
+     "lat": 0,
+     "dist": 110,
+     "pitch": 35,
+     "yaw": -8,
+     "oy": 150
+    },
+    {
+     "at": "f1:Saulo",
+     "lon": -115,
+     "lat": -2,
+     "dist": 95,
+     "pitch": 45,
+     "yaw": 6,
+     "oy": 160
+    },
+    {
+     "at": "f2 -0.05",
+     "lon": -120,
+     "lat": 0,
+     "dist": 120,
+     "pitch": 30,
+     "yaw": 0,
+     "oy": 140
+    }
+   ],
+   "layers": [
+    {
+     "kind": "field",
+     "at": "f1 +0.2",
+     "until": "f2 -0.05",
+     "palette": "heat",
+     "alpha": 0.9,
+     "grow": 2.2,
+     "pulse": true,
+     "blobs": [
+      {
+       "loc": [
+        -110,
+        -1
+       ],
+       "r": 14,
+       "v": 1
+      },
+      {
+       "loc": [
+        -135,
+        0
+       ],
+       "r": 13,
+       "v": 0.9
+      },
+      {
+       "loc": [
+        -160,
+        0
+       ],
+       "r": 11,
+       "v": 0.7
+      },
+      {
+       "loc": [
+        -88,
+        -4
+       ],
+       "r": 8,
+       "v": 0.8
+      }
+     ]
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -125,
+      0
+     ],
+     "text": "STRONGEST SINCE 1950",
+     "sub": "MODERN RECORDS · PER WMO",
+     "color": "danger",
+     "dx": -60,
+     "dy": -260,
+     "at": "f1:strongest",
+     "until": "f1:Saulo -0.2"
+    },
+    {
+     "kind": "stamp",
+     "text": "OFF THE CHARTS",
+     "icon": "thermo",
+     "color": "danger",
+     "screen": [
+      540,
+      560
+     ],
+     "note": "\"LITERALLY OFF OUR MONITORING CHARTS\" · C. SAULO, WMO",
+     "at": "f1:literally",
+     "until": "f1:superlatives"
+    },
+    {
+     "kind": "note",
+     "text": "WARM AREA ILLUSTRATIVE · NOT A DATA MAP",
+     "y": 1170,
+     "at": "f1 +0.2",
+     "until": "f2 -0.05"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "from": "f2 -0.05",
+   "to": "f2$ +0.25",
+   "label": "PACIFIC SEA SURFACE",
+   "sublabel": "°C ABOVE NORMAL · CENTRAL & EASTERN PACIFIC",
+   "bars": [
+    {
+     "label": "2015–16 PEAK",
+     "value": 2.6,
+     "display": "+2.6°C",
+     "color": "neutral",
+     "at": "f2:twenty",
+     "dur": 0.8
+    },
+    {
+     "label": "DEC '26 PROJ.",
+     "value": 3.7,
+     "display": "+3.7°C",
+     "color": "heat",
+     "at": "f2:January",
+     "dur": 0.8
+    },
+    {
+     "label": "JAN '27 PROJ.",
+     "value": 3.8,
+     "display": "+3.8°C",
+     "color": "danger",
+     "at": "f2 +0.2",
+     "dur": 1
+    }
+   ],
+   "badge": {
+    "text": "ABOVE THE 2015–16 PEAK",
+    "at": "f2:peaked"
+   },
+   "source": "SOURCE: WMO VIA AFP · DEC 3, 2026 · PROJECTIONS"
+  },
+  {
+   "type": "map",
+   "from": "f2$ +0.25",
+   "to": "cta -0.1",
+   "center": [
+    -130,
+    0
+   ],
+   "camera": [
+    {
+     "at": "f2$ +0.25",
+     "lon": -140,
+     "lat": 5,
+     "dist": 150,
+     "pitch": 15,
+     "yaw": 0,
+     "oy": 130
+    },
+    {
+     "at": "f3:nearly",
+     "lon": -125,
+     "lat": 0,
+     "dist": 135,
+     "pitch": 25,
+     "yaw": 6,
+     "oy": 140
+    },
+    {
+     "at": "cta -0.1",
+     "lon": -110,
+     "lat": 0,
+     "dist": 150,
+     "pitch": 20,
+     "yaw": 0,
+     "oy": 130
+    }
+   ],
+   "layers": [
+    {
+     "kind": "field",
+     "at": "f2$ +0.3",
+     "until": "cta -0.1",
+     "palette": "heat",
+     "alpha": 0.8,
+     "grow": 1.4,
+     "blobs": [
+      {
+       "loc": [
+        -110,
+        -1
+       ],
+       "r": 14,
+       "v": 0.95
+      },
+      {
+       "loc": [
+        -140,
+        0
+       ],
+       "r": 13,
+       "v": 0.85
+      },
+      {
+       "loc": [
+        -165,
+        0
+       ],
+       "r": 10,
+       "v": 0.6
+      }
+     ]
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -125,
+      0
+     ],
+     "text": "PEAK: DEC OR JAN",
+     "sub": "PER WMO",
+     "color": "accent",
+     "dx": -40,
+     "dy": -250,
+     "at": "f3:peak",
+     "until": "f3:nearly -0.2"
+    },
+    {
+     "kind": "note",
+     "text": "WARM AREA ILLUSTRATIVE · NOT A DATA MAP",
+     "y": 1170,
+     "at": "f2$ +0.3",
+     "until": "cta -0.1"
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "from": "f3:nearly -0.15",
+   "to": "f3:food -0.1",
+   "items": [
+    {
+     "icon": "check",
+     "big": "≈100%",
+     "text": "EL NIÑO THROUGH MARCH 2027",
+     "color": "danger",
+     "at": "f3:nearly"
+    },
+    {
+     "icon": "check",
+     "big": "90%",
+     "text": "THROUGH APRIL",
+     "color": "heat",
+     "at": "f3:March +0.4"
+    },
+    {
+     "icon": "check",
+     "big": "80%",
+     "text": "THROUGH MAY",
+     "color": "accent",
+     "at": "f3:eighty"
+    }
+   ],
+   "source": "SOURCE: WMO EL NIÑO UPDATE · DEC 3, 2026"
+  },
+  {
+   "type": "counter",
+   "from": "f3:food -0.1",
+   "to": "f3$ +0.3",
+   "label": "MORE PEOPLE IN ACUTE HUNGER",
+   "sublabel": "POSSIBLE BY END OF 2027",
+   "icon": "wheat",
+   "color": "danger",
+   "value": 49,
+   "start": 0,
+   "suffix": "M",
+   "decimals": 0,
+   "at": "f3:forty-nine",
+   "doneAt": "f3:hunger",
+   "note": "ESTIMATE · UN FOOD AGENCIES",
+   "source": "SOURCE: UN FOOD AGENCIES VIA AFP"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "lines": [
+    [
+     "STRONGEST EL NIÑO SINCE 1950",
+     "text"
+    ],
+    [
+     "STILL HERE IN JUNE?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "WMO · AFP · ABC NEWS · UN",
+    "DEC 3, 2026 · SST FIGURES ARE PROJECTIONS · MAP AREAS ILLUSTRATIVE"
+   ],
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -120,
+     "lat": 0,
+     "R": 640
+    },
+    {
+     "at": "cta +1",
+     "lon": -140,
+     "lat": 5,
+     "R": 600
+    },
+    {
+     "at": "end",
+     "lon": -140,
+     "lat": 5,
+     "R": 600
+    }
+   ]
+  }
+ ],
+ "upload": {
+  "title": "WMO: This El Niño Is the Strongest Since 1950 #shorts",
+  "description": "The World Meteorological Organization said on December 3, 2026 that the current El Niño is the strongest since modern records began in 1950. WMO Secretary-General Celeste Saulo called it \"literally off our monitoring charts\". The WMO projects central and eastern Pacific sea surface temperatures about 3.7°C above normal in December and 3.8°C in January, above the 2.6°C peak of the 2015–16 El Niño. It expects the peak in December or January and puts the chance of El Niño conditions persisting at nearly 100% through March, 90% through April and 80% through May 2027. UN food agencies estimate some 49 million more people could be pushed into acute food insecurity by the end of 2027.\n\nSources: World Meteorological Organization (WMO) El Niño update; AFP via Dawn, South China Morning Post, Jiji Press, Kuwait Times; ABC News — based on search-result excerpts (page fetch blocked). Sea surface figures are WMO projections. Map warm areas are illustrative, not data maps.\n\n#climate #weather #elnino #wmo #pacific",
+  "tags": [
+   "climate",
+   "weather",
+   "extreme weather",
+   "news",
+   "El Niño",
+   "WMO",
+   "Pacific Ocean",
+   "record El Niño",
+   "ocean temperature",
+   "Celeste Saulo",
+   "food insecurity",
+   "2027"
+  ],
+  "cover": "f1:strongest"
+ },
+ "thumbnail": {
+  "at": "f1:Saulo",
+  "number": "+3.8°C",
+  "numberColor": "danger",
+  "source": "JAN 2027 PROJECTION · PER WMO",
+  "focus": [
+   -115,
+   -1
+  ],
+  "lines": [
+   [
+    "RECORD EL NIÑO",
+    "text"
+   ],
+   [
+    "HOW LONG?",
+    "accent"
+   ]
+  ],
+  "zoom": 1.3
+ }
+}
