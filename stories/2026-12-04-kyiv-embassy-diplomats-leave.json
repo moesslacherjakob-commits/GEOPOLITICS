@@ -1,0 +1,614 @@
+{
+ "id": "2026-12-04-kyiv-embassy-diplomats-leave",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Germany's embassy in Kyiv was damaged during strikes. Now Moscow tells diplomats to leave."
+  },
+  {
+   "id": "f1",
+   "text": "Twenty-four dead in one day, Ukraine's interior minister says, after Wednesday's strikes. In Kyiv, Ukraine says drones damaged the German embassy and the national opera. The opera says an orchestra member was killed."
+  },
+  {
+   "id": "f2",
+   "text": "Moscow disputes that. Russia's embassy in Berlin says there is no proof a Russian drone did it, not Ukrainian air defence. Berlin summoned Russia's ambassador. Foreign Minister Johann Wadephul called it unacceptable. Germany pledged more IRIS-T air defence."
+  },
+  {
+   "id": "f3",
+   "text": "So will diplomats leave? Russian spokeswoman Maria Zakharova urged them to. Germany's ambassador says the embassy stays open. Britain says shrapnel hit its envoy's residence, and it won't be intimidated. On Thursday, a Kyiv shopping centre strike killed at least four, the mayor says."
+  },
+  {
+   "id": "cta",
+   "text": "Will Western embassies stay in Kyiv this winter? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "A DEADLY DAY",
+   "seg": "f1",
+   "color": "danger"
+  },
+  {
+   "n": "02",
+   "name": "BERLIN'S RESPONSE",
+   "seg": "f2",
+   "color": "violet"
+  },
+  {
+   "n": "03",
+   "name": "STAY OR LEAVE?",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "accent"
+  }
+ ],
+ "upload": {
+  "title": "Moscow Tells Diplomats to Leave Kyiv. Will They Go? #shorts",
+  "description": "Russian drone and missile strikes on Wednesday, December 2, 2026 killed at least 24 people and injured 90 across Ukraine, according to Ukraine's Interior Minister Ivan Vyhivskyi (some later reports give 25). In Kyiv, Ukrainian officials said drones hit the Shevchenkivskyi district, damaging the German embassy and the National Opera; the opera's artistic director said a member of its orchestra was killed. German Ambassador Boris Ruge said embassy staff were sheltering in the basement and nobody was hurt. How the embassy was damaged is disputed: Ukraine's Defence Ministry says a Russian drone struck outside the entrance, other reports say debris or the blast of a downed drone broke windows. Russia's embassy in Berlin said there was no proof the damage was caused by a Russian drone rather than by Ukrainian air defence. On Thursday, December 3, Germany summoned Russian Ambassador Sergey Nechayev; Foreign Minister Johann Wadephul called it \"unacceptable behaviour from Russia\". Defence Minister Boris Pistorius ordered short-term transfers of additional IRIS-T air-defence missiles from Bundeswehr stocks to Ukraine (no number given). Russian Foreign Ministry spokeswoman Maria Zakharova again urged foreign governments to withdraw their diplomats from Kyiv, citing their safety; Russia denies targeting civilian objects or diplomatic missions. Ambassador Ruge said there was no point responding and the embassy would keep working. Britain, which says shrapnel from an earlier Russian attack damaged its ambassador's residence in Kyiv, says its diplomats will not submit to intimidation; Russia says no evidence of that damage was provided. On Thursday, a strike hit a shopping centre in Kyiv's Obolon district; Mayor Vitali Klitschko said at least four people were killed (the city military administration later reported five). The weapon is disputed (missile per the mayor, Shahed drone per President Zelensky). Arcs on the map are illustrative.\n\nSources:\nCNBC, Dec 3, 2026: Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence\nEuronews, Dec 3, 2026: Berlin summons Russian envoy and pledges more missiles to Ukraine\nEuronews, Dec 3, 2026: At least 24 killed in Russian strikes across Ukraine, with four more dead in Kyiv shopping centre attack\nAl Jazeera, Dec 3, 2026: Four killed in Russian attack on Kyiv shopping centre\nRTÉ, Dec 3–4, 2026: Kyiv shopping centre hit after days of deadly strikes\nKyiv Post, Dec 3, 2026: Berlin Summons Russian Envoy After Kyiv Embassy Strike as Russian Attacks Kill 24 Across Ukraine\nBangkok Post (AFP), Dec 3, 2026: Berlin summons Russian envoy after strike damages Kyiv embassy\nHromadske, Dec 3, 2026: German ambassador rejects Russian calls for diplomats to leave Kyiv\nDeccan Herald, Dec 3, 2026: Russian strike on Kyiv shopping mall kills four\n\n#geopolitics #Ukraine #Kyiv #Germany #Russia",
+  "tags": [
+   "geopolitics",
+   "Ukraine",
+   "Kyiv",
+   "Germany",
+   "Russia",
+   "embassy",
+   "Wadephul",
+   "Zakharova",
+   "IRIS-T",
+   "diplomats",
+   "Russia Ukraine war",
+   "world news"
+  ],
+  "cover": "f1:opera +0.5"
+ },
+ "thumbnail": {
+  "at": "f1:strikes. +0.4",
+  "focus": [
+   30.515,
+   50.45
+  ],
+  "zoom": 1.2,
+  "number": "24",
+  "numberColor": "danger",
+  "lines": [
+   [
+    "EMBASSY DAMAGED",
+    "text"
+   ],
+   [
+    "STAY OR GO?",
+    "accent"
+   ]
+  ],
+  "source": "KILLED ACROSS UKRAINE DEC 2 · PER INTERIOR MINISTER"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": 20,
+     "lat": 51,
+     "R": 380
+    },
+    {
+     "at": 3.8,
+     "lon": 30.5,
+     "lat": 50.45,
+     "R": 560
+    }
+   ],
+   "chip": {
+    "text": "KYIV · DEC 4, 2026",
+    "at": 0.25
+   },
+   "highlights": [
+    {
+     "iso": "UKR",
+     "color": "oil",
+     "alpha": 0.45,
+     "at": "hook:Kyiv"
+    },
+    {
+     "iso": "DEU",
+     "color": "violet",
+     "alpha": 0.55,
+     "at": "hook:Germany's"
+    },
+    {
+     "iso": "RUS",
+     "color": "danger",
+     "alpha": 0.4,
+     "at": "hook:Moscow"
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      30.515,
+      50.45
+     ],
+     "color": "danger",
+     "at": "hook:Kyiv",
+     "label": "KYIV",
+     "sub": "GERMAN EMBASSY DAMAGED · DEC 2",
+     "dx": -330,
+     "dy": -150,
+     "big": true
+    }
+   ],
+   "headline": {
+    "at": "hook:Kyiv",
+    "lines": [
+     [
+      "EMBASSY DAMAGED",
+      "text",
+      80
+     ],
+     [
+      "DIPLOMATS, LEAVE?",
+      "accent",
+      88
+     ]
+    ]
+   },
+   "card": {
+    "at": "hook:Moscow",
+    "icon": "flag",
+    "iconColor": "danger",
+    "color": "danger",
+    "kicker": "MOSCOW",
+    "title": "LEAVE KYIV",
+    "reticle": false
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "cta -0.1",
+   "center": [
+    26,
+    51
+   ],
+   "detail": [
+    "UKR"
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": 30.5,
+     "lat": 50.45,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0,
+     "oy": 0
+    },
+    {
+     "at": "f1 +0.4",
+     "lon": 33,
+     "lat": 49.5,
+     "dist": 70,
+     "pitch": 42,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f1:Kyiv, -0.3",
+     "lon": 30.6,
+     "lat": 50.6,
+     "dist": 16,
+     "pitch": 48,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f1:opera -0.3",
+     "lon": 30.52,
+     "lat": 50.47,
+     "dist": 7,
+     "pitch": 52,
+     "yaw": -3,
+     "oy": 190
+    },
+    {
+     "at": "f1:orchestra",
+     "lon": 30.52,
+     "lat": 50.47,
+     "dist": 8,
+     "pitch": 52,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f2 +0.3",
+     "lon": 31,
+     "lat": 51,
+     "dist": 34,
+     "pitch": 44,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f2:Berlin -0.3",
+     "lon": 22,
+     "lat": 52,
+     "dist": 72,
+     "pitch": 40,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f2:summoned -0.3",
+     "lon": 14.5,
+     "lat": 52.3,
+     "dist": 30,
+     "pitch": 46,
+     "yaw": 2,
+     "oy": 190
+    },
+    {
+     "at": "f2:IRIS-T -0.6",
+     "lon": 22,
+     "lat": 51.6,
+     "dist": 70,
+     "pitch": 40,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f3 +0.2",
+     "lon": 33,
+     "lat": 52.5,
+     "dist": 60,
+     "pitch": 42,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f3:Zakharova",
+     "lon": 34,
+     "lat": 53,
+     "dist": 56,
+     "pitch": 44,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "cta",
+     "lon": 30,
+     "lat": 51,
+     "dist": 70,
+     "pitch": 42,
+     "yaw": 0,
+     "oy": 190
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "UKR",
+     "color": "oil",
+     "alpha": 0.5,
+     "fill": 0.08,
+     "at": "f1"
+    },
+    {
+     "kind": "tint",
+     "iso": "RUS",
+     "color": "danger",
+     "alpha": 0.4,
+     "fill": 0.06,
+     "at": "f1"
+    },
+    {
+     "kind": "arc",
+     "from": [
+      37.5,
+      51.5
+     ],
+     "to": [
+      30.515,
+      50.45
+     ],
+     "color": "danger",
+     "height": 0.25,
+     "at": "f1:Kyiv, -0.3",
+     "until": "f1:opera -0.4"
+    },
+    {
+     "kind": "arc",
+     "from": [
+      38.5,
+      49.5
+     ],
+     "to": [
+      30.515,
+      50.45
+     ],
+     "color": "danger",
+     "height": 0.22,
+     "at": "f1:Kyiv, -0.3",
+     "until": "f1:opera -0.4"
+    },
+    {
+     "kind": "arc",
+     "from": [
+      36.5,
+      47.5
+     ],
+     "to": [
+      35.0,
+      48.5
+     ],
+     "color": "danger",
+     "height": 0.18,
+     "at": "f1:Kyiv, -0.3",
+     "until": "f1:opera -0.4"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      30.512,
+      50.447
+     ],
+     "style": "x",
+     "color": "danger",
+     "at": "f1:German",
+     "until": "f2 -0.1",
+     "label": {
+      "text": "GERMAN EMBASSY",
+      "sub": "DAMAGED · PER UKRAINE · DEC 2",
+      "dx": -230,
+      "dy": -230
+     }
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      30.513,
+      50.446
+     ],
+     "text": "NATIONAL OPERA",
+     "sub": "1 ORCHESTRA MEMBER KILLED · PER OPERA",
+     "color": "oil",
+     "dx": 60,
+     "dy": 170,
+     "at": "f1:opera",
+     "until": "f2 -0.1"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      700
+     ],
+     "kicker": "CLAIM · RUSSIAN EMBASSY IN BERLIN",
+     "text": "NO PROOF A RUSSIAN DRONE CAUSED THE DAMAGE",
+     "color": "danger",
+     "at": "f2:Russia's",
+     "until": "f2:Berlin#1 -0.2"
+    },
+    {
+     "kind": "tint",
+     "iso": "DEU",
+     "color": "violet",
+     "alpha": 0.65,
+     "fill": 0.16,
+     "pulse": true,
+     "at": "f2:Berlin#1",
+     "until": "f3 -0.2"
+    },
+    {
+     "kind": "stamp",
+     "text": "ENVOY SUMMONED",
+     "icon": "flag",
+     "color": "violet",
+     "screen": [
+      540,
+      960
+     ],
+     "at": "f2:summoned",
+     "until": "f2:Wadephul -0.2",
+     "note": "BERLIN · DEC 3"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      680
+     ],
+     "kicker": "JOHANN WADEPHUL · GERMAN FM",
+     "text": "\"UNACCEPTABLE BEHAVIOUR FROM RUSSIA\"",
+     "color": "violet",
+     "at": "f2:Wadephul",
+     "until": "f2:IRIS-T -0.7"
+    },
+    {
+     "kind": "arc",
+     "from": "Berlin",
+     "to": [
+      30.515,
+      50.45
+     ],
+     "color": "info",
+     "height": 0.3,
+     "at": "f2:pledged",
+     "until": "f3 -0.2"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      24,
+      53.6
+     ],
+     "text": "MORE IRIS-T",
+     "sub": "AIR DEFENCE · PER PISTORIUS",
+     "color": "info",
+     "dx": -40,
+     "dy": -160,
+     "at": "f2:IRIS-T",
+     "until": "f3 -0.2"
+    },
+    {
+     "kind": "marker",
+     "loc": "Moscow",
+     "style": "pulse",
+     "color": "danger",
+     "at": "f3:Russian",
+     "until": "f3:Germany's -0.2",
+     "label": {
+      "text": "RUSSIA'S FOREIGN MINISTRY",
+      "sub": "MOSCOW",
+      "dx": -120,
+      "dy": -190
+     }
+    },
+    {
+     "kind": "arc",
+     "from": "Moscow",
+     "to": [
+      30.515,
+      50.45
+     ],
+     "color": "danger",
+     "height": 0.2,
+     "at": "f3:Zakharova",
+     "until": "f3:Germany's -0.2"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      700
+     ],
+     "kicker": "MARIA ZAKHAROVA · RUSSIAN MFA",
+     "text": "URGES FOREIGN DIPLOMATS TO LEAVE KYIV",
+     "color": "danger",
+     "at": "f3:urged",
+     "until": "f3:Germany's -0.2"
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "from": "f1 +0.1",
+   "to": "f1:Kyiv, -0.15",
+   "label": "KILLED ACROSS UKRAINE",
+   "sublabel": "WEDNESDAY, DEC 2 · 90 INJURED",
+   "icon": "people",
+   "color": "danger",
+   "value": 24,
+   "start": 0,
+   "prefix": "",
+   "suffix": "",
+   "decimals": 0,
+   "at": "f1:Twenty-four",
+   "doneAt": "f1:day,",
+   "note": "AT LEAST · DRONE AND MISSILE STRIKES",
+   "source": "PER UKRAINE'S INTERIOR MINISTER · VIA EURONEWS, KYIV POST"
+  },
+  {
+   "type": "facts",
+   "from": "f3:Germany's -0.3",
+   "to": "f3$ +0.1",
+   "items": [
+    {
+     "icon": "flag",
+     "big": "GERMANY",
+     "text": "EMBASSY STAYS OPEN · PER AMBASSADOR RUGE",
+     "color": "violet",
+     "at": "f3:Germany's"
+    },
+    {
+     "icon": "shield",
+     "big": "BRITAIN",
+     "text": "\"WON'T BE INTIMIDATED\" · RESIDENCE HIT, PER UK",
+     "color": "info",
+     "at": "f3:Britain"
+    },
+    {
+     "icon": "people",
+     "big": "4+",
+     "text": "KILLED AT KYIV SHOPPING CENTRE DEC 3 · PER MAYOR",
+     "color": "danger",
+     "at": "f3:Thursday,"
+    }
+   ],
+   "source": "CNBC · EURONEWS · AL JAZEERA · HROMADSKE · DEC 3, 2026"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.4",
+     "lon": 24,
+     "lat": 51,
+     "R": 900
+    },
+    {
+     "at": "cta +1",
+     "lon": 26,
+     "lat": 51,
+     "R": 520
+    },
+    {
+     "at": "end",
+     "lon": 27,
+     "lat": 51,
+     "R": 520
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "UKR",
+     "color": "oil",
+     "alpha": 0.5
+    },
+    {
+     "iso": "DEU",
+     "color": "violet",
+     "alpha": 0.55
+    },
+    {
+     "iso": "RUS",
+     "color": "danger",
+     "alpha": 0.4
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      30.515,
+      50.45
+     ],
+     "color": "danger"
+    }
+   ],
+   "lines": [
+    [
+     "EMBASSIES STAY IN KYIV?",
+     "text"
+    ],
+    [
+     "YES OR NO?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "REPORTING: CNBC, EURONEWS, AL JAZEERA, RTÉ, AFP,",
+    "KYIV POST, HROMADSKE · DEC 3–4, 2026"
+   ]
+  }
+ ]
+}
