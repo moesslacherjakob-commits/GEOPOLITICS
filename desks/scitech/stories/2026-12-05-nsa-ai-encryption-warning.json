@@ -1,0 +1,484 @@
+{
+ "id": "2026-12-05-nsa-ai-encryption-warning",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "The NSA says AI labs found weak spots in some encryption. Should you worry?"
+  },
+  {
+   "id": "f1",
+   "text": "This week, the NSA said AI companies had disclosed recent discoveries affecting some encryption in use. It urged national security systems to switch faster to post-quantum cryptography. Eight tech firms, including Apple, Google, Microsoft and OpenAI, backed the call."
+  },
+  {
+   "id": "f2",
+   "text": "Neither named the discovery. But days earlier, Anthropic said an internal Claude model found a theoretical quantum attack on structured lattices, the math behind two new U.S. standards. Anthropic says it is far too slow for real keys. Independent cryptographers called it impractical."
+  },
+  {
+   "id": "f3",
+   "text": "So, should you worry? U.S. agencies say it is not an immediate, widespread threat. The long-term worry: data stolen now could be decrypted later. Chrome, iMessage and Signal already use post-quantum encryption, the Washington Post reports."
+  },
+  {
+   "id": "cta",
+   "text": "Will the world switch to quantum-safe encryption in time? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE WARNING",
+   "seg": "f1",
+   "color": "accent"
+  },
+  {
+   "n": "02",
+   "name": "THE FINDING",
+   "seg": "f2",
+   "color": "violet"
+  },
+  {
+   "n": "03",
+   "name": "THE RISK",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "oil"
+  }
+ ],
+ "upload": {
+  "title": "NSA: AI Found Weak Spots in Some Encryption #shorts",
+  "description": "On December 2, 2026, the U.S. National Security Agency said AI companies had disclosed recent discoveries affecting the security of some encryption in use and urged operators of national security systems to accelerate the move to post-quantum cryptography; a joint statement by the NSA, CISA and the Office of the National Cyber Director said the advances do not present an immediate and widespread threat. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the call to move to NIST's post-quantum standards as soon as possible. Neither statement named the discovery; on November 30, Anthropic published papers saying an internal Claude model found a theoretical quantum attack on structured lattices, the basis of the ML-KEM and ML-DSA standards, which Anthropic and independent cryptographers say is impractical today.\n\nSources: CNBC, NBC News, CBS News, PBS NewsHour, The Washington Post, Fortune, The Hill, CBC, Al Jazeera, Axios, The Record, CSO Online, Forbes, Council on Foreign Relations — NSA advisory and NSA/CISA/ONCD joint statement (Dec 2, 2026); Anthropic papers (Nov 30, 2026).\n\n#tech #cybersecurity #encryption #postquantum #NSA #AI",
+  "tags": [
+   "technology",
+   "news",
+   "NSA",
+   "CISA",
+   "encryption",
+   "post-quantum cryptography",
+   "quantum computing",
+   "cybersecurity",
+   "AI",
+   "Anthropic",
+   "lattice cryptography",
+   "NIST"
+  ],
+  "cover": "f1:Eight"
+ },
+ "thumbnail": {
+  "at": "f1:Microsoft +0.3",
+  "focus": [
+   -100,
+   39
+  ],
+  "zoom": 1.12,
+  "number": "8",
+  "numberColor": "accent",
+  "lines": [
+   [
+    "TECH GIANTS",
+    "text"
+   ],
+   [
+    "SWITCH NOW?",
+    "accent"
+   ]
+  ],
+  "source": "NSA ADVISORY · JOINT STATEMENT · DEC 2"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "f1 -0.1",
+   "view": [
+    {
+     "at": 0,
+     "lon": -40,
+     "lat": 30,
+     "R": 400
+    },
+    {
+     "at": 4.2,
+     "lon": -77,
+     "lat": 39,
+     "R": 640
+    }
+   ],
+   "chip": {
+    "text": "NSA ADVISORY · DEC 2",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "highlights": [
+    {
+     "iso": "USA",
+     "color": "accent",
+     "at": "hook:NSA",
+     "alpha": 0.55
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -76.77,
+      39.11
+     ],
+     "color": "accent",
+     "at": "hook:says",
+     "label": "NSA · FORT MEADE"
+    }
+   ],
+   "headline": {
+    "at": "hook:labs",
+    "lines": [
+     [
+      "A.I. FOUND",
+      "text",
+      88
+     ],
+     [
+      "WEAK SPOTS?",
+      "accent",
+      88
+     ]
+    ]
+   }
+  },
+  {
+   "type": "map",
+   "from": "f1 -0.1",
+   "to": "f2:Anthropic -0.2",
+   "center": [
+    -98,
+    39
+   ],
+   "camera": [
+    {
+     "at": "f1 -0.1",
+     "lon": -77,
+     "lat": 39,
+     "dist": 40,
+     "pitch": 10,
+     "yaw": 0,
+     "oy": 180
+    },
+    {
+     "at": "f1:urged",
+     "lon": -90,
+     "lat": 38,
+     "dist": 75,
+     "pitch": 30,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "f2:Anthropic -0.2",
+     "lon": -100,
+     "lat": 38,
+     "dist": 92,
+     "pitch": 42,
+     "yaw": -6,
+     "oy": 210
+    }
+   ],
+   "layers": [
+    {
+     "kind": "marker",
+     "loc": [
+      -76.77,
+      39.11
+     ],
+     "style": "pulse",
+     "color": "accent",
+     "at": "f1 +0.2"
+    },
+    {
+     "kind": "card",
+     "screen": [
+      60,
+      290,
+      660
+     ],
+     "title": "NSA ADVISORY",
+     "badge": "DEC 2",
+     "color": "accent",
+     "at": "f1 +0.3",
+     "until": "f1:Eight -0.2",
+     "rows": [
+      {
+       "icon": "eye",
+       "text": "AI FIRMS DISCLOSED DISCOVERIES",
+       "at": "f1:disclosed"
+      },
+      {
+       "icon": "shield",
+       "text": "AFFECTS SOME ENCRYPTION IN USE",
+       "at": "f1:affecting"
+      },
+      {
+       "icon": "bolt",
+       "text": "SPEED UP POST-QUANTUM SWITCH",
+       "at": "f1:urged"
+      }
+     ]
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -76.77,
+      39.11
+     ],
+     "text": "NSA",
+     "sub": "FORT MEADE, MD",
+     "color": "accent",
+     "dx": -40,
+     "dy": -120,
+     "at": "f1:NSA"
+    },
+    {
+     "kind": "arc",
+     "from": [
+      -122.33,
+      47.61
+     ],
+     "to": [
+      -76.77,
+      39.11
+     ],
+     "color": "info",
+     "height": 0.3,
+     "at": "f1:Eight"
+    },
+    {
+     "kind": "arc",
+     "from": [
+      -122.42,
+      37.77
+     ],
+     "to": [
+      -76.77,
+      39.11
+     ],
+     "color": "info",
+     "height": 0.35,
+     "at": "f1:Eight +0.2"
+    },
+    {
+     "kind": "arc",
+     "from": [
+      -97.74,
+      30.27
+     ],
+     "to": [
+      -76.77,
+      39.11
+     ],
+     "color": "info",
+     "height": 0.25,
+     "at": "f1:Eight +0.4"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -122.42,
+      37.77
+     ],
+     "text": "BAY AREA",
+     "sub": "APPLE · GOOGLE · OPENAI · +2",
+     "color": "info",
+     "dx": 60,
+     "dy": 150,
+     "at": "f1:Apple"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -122.33,
+      47.61
+     ],
+     "text": "SEATTLE AREA",
+     "sub": "AMAZON · MICROSOFT",
+     "color": "info",
+     "dx": 120,
+     "dy": -80,
+     "at": "f1:Microsoft"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -97.74,
+      30.27
+     ],
+     "text": "AUSTIN",
+     "sub": "ORACLE",
+     "color": "info",
+     "dx": 40,
+     "dy": 110,
+     "at": "f1:OpenAI"
+    },
+    {
+     "kind": "stamp",
+     "text": "8 FIRMS BACK IT",
+     "icon": "check",
+     "color": "ok",
+     "screen": [
+      540,
+      400
+     ],
+     "note": "JOINT STATEMENT · HQ LOCATIONS",
+     "at": "f1:backed",
+     "until": "f2 -0.1"
+    },
+    {
+     "kind": "stamp",
+     "text": "DISCOVERY NOT NAMED",
+     "icon": "eye",
+     "color": "violet",
+     "screen": [
+      540,
+      400
+     ],
+     "note": "NSA + COMPANY STATEMENTS · DEC 2",
+     "at": "f2:named"
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "from": "f2:Anthropic -0.2",
+   "to": "f3 -0.1",
+   "label": "WHAT ANTHROPIC REPORTED · NOV 30",
+   "color": "violet",
+   "steps": [
+    {
+     "icon": "chip",
+     "title": "INTERNAL CLAUDE MODEL",
+     "sub": "NOT PUBLIC",
+     "color": "violet",
+     "at": "f2:internal"
+    },
+    {
+     "icon": "bolt",
+     "title": "THEORETICAL QUANTUM ATTACK",
+     "sub": "ON STRUCTURED LATTICES",
+     "color": "accent",
+     "at": "f2:theoretical"
+    },
+    {
+     "icon": "shield",
+     "title": "ML-KEM + ML-DSA",
+     "sub": "NEW U.S. NIST STANDARDS",
+     "color": "oil",
+     "at": "f2:standards."
+    },
+    {
+     "icon": "check",
+     "title": "IMPRACTICAL TODAY",
+     "sub": "PER ANTHROPIC + INDEPENDENT PANEL",
+     "color": "ok",
+     "at": "f2:slow"
+    }
+   ],
+   "source": "SOURCE: ANTHROPIC PAPERS (COMPANY CLAIM) VIA WASHINGTON POST · FORTUNE"
+  },
+  {
+   "type": "quote",
+   "from": "f3 -0.1",
+   "to": "f3:long-term -0.2",
+   "at": "f3 +0.2",
+   "lines": [
+    [
+     "\"DO NOT PRESENT AN",
+     "text"
+    ],
+    [
+     "IMMEDIATE AND",
+     "text"
+    ],
+    [
+     "WIDESPREAD THREAT\"",
+     "ok"
+    ]
+   ],
+   "by": "NSA · CISA · ONCD JOINT STATEMENT · DEC 2"
+  },
+  {
+   "type": "facts",
+   "from": "f3:long-term -0.2",
+   "to": "cta -0.1",
+   "color": "oil",
+   "items": [
+    {
+     "icon": "eye",
+     "big": "STEAL NOW",
+     "text": "STORE ENCRYPTED DATA TODAY",
+     "color": "danger",
+     "at": "f3:stolen"
+    },
+    {
+     "icon": "bolt",
+     "big": "DECRYPT LATER",
+     "text": "ONCE MATH OR MACHINES CATCH UP",
+     "color": "oil",
+     "at": "f3:decrypted"
+    },
+    {
+     "icon": "check",
+     "big": "ALREADY UPGRADED",
+     "text": "CHROME · IMESSAGE · SIGNAL",
+     "color": "ok",
+     "at": "f3:Chrome"
+    }
+   ],
+   "source": "SOURCES: AL JAZEERA · WASHINGTON POST"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -77,
+     "lat": 39,
+     "R": 760
+    },
+    {
+     "at": "cta +1",
+     "lon": -30,
+     "lat": 30,
+     "R": 560
+    },
+    {
+     "at": "end",
+     "lon": 0,
+     "lat": 30,
+     "R": 500
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -76.77,
+      39.11
+     ],
+     "color": "accent"
+    }
+   ],
+   "lines": [
+    [
+     "QUANTUM-SAFE IN TIME?",
+     "text"
+    ],
+    [
+     "YES OR NO?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "CNBC · NBC NEWS · CBS NEWS · PBS · WASHINGTON POST · FORTUNE · THE HILL",
+    "CBC · AL JAZEERA · AXIOS · THE RECORD · CSO ONLINE · FORBES · CFR",
+    "ANTHROPIC RESULT = COMPANY CLAIM · DISCOVERY NOT NAMED BY NSA"
+   ]
+  }
+ ]
+}

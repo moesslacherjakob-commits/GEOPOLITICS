@@ -57,7 +57,10 @@
       "RSA": "R.S.A.",
       "NIST": "Nist",
       "MIT's": "M.I.T.'s",
-      "NIST's": "Nist's"
+      "NIST's": "Nist's",
+      "NSA": "N.S.A.",
+      "CISA": "Sissa",
+      "iMessage": "eye Message"
     }
   }
 }
