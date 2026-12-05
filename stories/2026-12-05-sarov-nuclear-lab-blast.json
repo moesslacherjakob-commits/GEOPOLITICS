@@ -1,0 +1,594 @@
+{
+ "id": "2026-12-05-sarov-nuclear-lab-blast",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Five dead in a blast at Russia's top nuclear weapons lab. What really exploded?"
+  },
+  {
+   "id": "f1",
+   "text": "Sarov, about four hundred kilometres east of Moscow. A closed city, where Soviet scientists built their first atomic bomb. On Thursday evening, a blast and fire hit Russia's Federal Nuclear Center there. Five employees were killed, the center says."
+  },
+  {
+   "id": "f2",
+   "text": "Its first statement spoke only of severe consequences. Hours later, it blamed a gunpowder charge that detonated in a workshop making conventional munitions. Russia's emergencies ministry says radiation is normal. The IAEA says it was told of non-nuclear explosives, and wants more information."
+  },
+  {
+   "id": "f3",
+   "text": "Around the same time, Ukraine says it struck a munitions plant in Dzerzhinsk, about a hundred and forty kilometres north. Kyiv did not claim the Sarov blast. AP notes that independent checks inside the secret city are almost impossible."
+  },
+  {
+   "id": "cta",
+   "text": "Will Russia let outside experts inspect the site? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE SECRET CITY",
+   "seg": "f1",
+   "color": "violet"
+  },
+  {
+   "n": "02",
+   "name": "WHAT RUSSIA SAYS",
+   "seg": "f2",
+   "color": "oil"
+  },
+  {
+   "n": "03",
+   "name": "THE OPEN QUESTIONS",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "info"
+  }
+ ],
+ "thumbnail": {
+  "at": "f1:Center +0.2",
+  "focus": [
+   43.315,
+   54.948
+  ],
+  "zoom": 1.25,
+  "number": "5",
+  "numberColor": "danger",
+  "lines": [
+   [
+    "DEAD IN SAROV",
+    "text"
+   ],
+   [
+    "A-BOMB CITY",
+    "accent"
+   ]
+  ],
+  "source": "DEC 3 · PER RUSSIAN FEDERAL NUCLEAR CENTER"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": 38,
+     "lat": 52,
+     "R": 380
+    },
+    {
+     "at": 3.6,
+     "lon": 41.5,
+     "lat": 55.2,
+     "R": 560
+    }
+   ],
+   "chip": {
+    "text": "SAROV · RUSSIA · DEC 5, 2026",
+    "at": 0.25
+   },
+   "highlights": [
+    {
+     "iso": "RUS",
+     "color": "violet",
+     "at": "hook:Russia's",
+     "alpha": 0.45
+    },
+    {
+     "iso": "UKR",
+     "color": "info",
+     "at": "hook:What",
+     "alpha": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      43.315,
+      54.948
+     ],
+     "color": "danger",
+     "at": "hook:blast",
+     "label": "SAROV",
+     "sub": "NUCLEAR WEAPONS CENTER",
+     "dx": 150,
+     "dy": -110,
+     "big": true
+    }
+   ],
+   "headline": {
+    "at": "hook:blast",
+    "lines": [
+     [
+      "NUCLEAR LAB",
+      "text",
+      104
+     ],
+     [
+      "BLAST",
+      "danger",
+      124
+     ]
+    ]
+   },
+   "card": {
+    "at": "hook:What",
+    "icon": "nuke",
+    "iconColor": "oil",
+    "color": "oil",
+    "kicker": "5 DEAD · PER THE CENTER",
+    "title": "WHAT EXPLODED?",
+    "reticle": true
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "cta -0.1",
+   "center": [
+    41.5,
+    55.2
+   ],
+   "detail": [
+    "RUS"
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": 41.5,
+     "lat": 55.2,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0
+    },
+    {
+     "at": "f1 +0.4",
+     "lon": 43.3,
+     "lat": 54.95,
+     "dist": 9,
+     "pitch": 48,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f1:Moscow.",
+     "lon": 40.5,
+     "lat": 55.3,
+     "dist": 22,
+     "pitch": 44,
+     "yaw": -4,
+     "oy": 200
+    },
+    {
+     "at": "f1:closed",
+     "lon": 43.3,
+     "lat": 54.95,
+     "dist": 6,
+     "pitch": 50,
+     "yaw": 3,
+     "oy": 190
+    },
+    {
+     "at": "f1:Thursday",
+     "lon": 43.32,
+     "lat": 54.95,
+     "dist": 3.5,
+     "pitch": 52,
+     "yaw": -3,
+     "oy": 190
+    },
+    {
+     "at": "f2 +0.2",
+     "lon": 43.3,
+     "lat": 55.0,
+     "dist": 8,
+     "pitch": 46,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "f3 +0.2",
+     "lon": 40.5,
+     "lat": 53.8,
+     "dist": 40,
+     "pitch": 40,
+     "yaw": 0,
+     "oy": 210
+    },
+    {
+     "at": "f3:Dzerzhinsk,",
+     "lon": 43.4,
+     "lat": 55.6,
+     "dist": 10,
+     "pitch": 48,
+     "yaw": 2,
+     "oy": 190
+    },
+    {
+     "at": "f3:AP",
+     "lon": 43.32,
+     "lat": 54.95,
+     "dist": 4.5,
+     "pitch": 52,
+     "yaw": -4,
+     "oy": 190
+    },
+    {
+     "at": "cta",
+     "lon": 42.5,
+     "lat": 55.0,
+     "dist": 26,
+     "pitch": 44,
+     "yaw": 0,
+     "oy": 200
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "RUS",
+     "color": "violet",
+     "alpha": 0.35,
+     "fill": 0.04,
+     "at": "f1"
+    },
+    {
+     "kind": "tint",
+     "iso": "RU-NIZ",
+     "color": "violet",
+     "alpha": 0.85,
+     "fill": 0.22,
+     "at": "f1 +0.3",
+     "glow": true
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      43.315,
+      54.948
+     ],
+     "style": "pulse",
+     "color": "danger",
+     "at": "f1 +0.3",
+     "until": "f1:Moscow. -0.1",
+     "label": {
+      "text": "SAROV",
+      "sub": "NIZHNY NOVGOROD REGION",
+      "dx": 170,
+      "dy": -110
+     }
+    },
+    {
+     "kind": "route",
+     "path": [
+      [
+       37.62,
+       55.75
+      ],
+      [
+       40.5,
+       55.4
+      ],
+      [
+       43.315,
+       54.948
+      ]
+     ],
+     "style": "dash",
+     "color": "text",
+     "width": 4,
+     "at": "f1:Moscow.",
+     "until": "f1:closed -0.1",
+     "label": {
+      "text": "≈400 KM",
+      "sub": "MOSCOW → SAROV · PER AP",
+      "loc": [
+       40.5,
+       55.4
+      ],
+      "dx": 0,
+      "dy": -150,
+      "at": "f1:kilometres"
+     }
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      37.62,
+      55.75
+     ],
+     "style": "dot",
+     "color": "text",
+     "at": "f1:Moscow.",
+     "until": "f1:closed -0.1",
+     "label": {
+      "text": "MOSCOW",
+      "dx": -150,
+      "dy": 90
+     }
+    },
+    {
+     "kind": "stamp",
+     "text": "CLOSED CITY",
+     "icon": "eye",
+     "color": "violet",
+     "screen": [
+      540,
+      430
+     ],
+     "at": "f1:closed",
+     "until": "f1:Thursday -0.2",
+     "note": "FIRST SOVIET ATOMIC BOMB BUILT HERE"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      43.315,
+      54.948
+     ],
+     "style": "x",
+     "color": "danger",
+     "at": "f1:blast",
+     "label": {
+      "text": "FEDERAL NUCLEAR CENTER",
+      "sub": "BLAST + FIRE · THU EVENING",
+      "dx": 170,
+      "dy": -120,
+      "until": "f2 -0.2"
+     }
+    },
+    {
+     "kind": "stamp",
+     "text": "5 KILLED",
+     "icon": "x",
+     "color": "danger",
+     "screen": [
+      540,
+      430
+     ],
+     "at": "f1:Five",
+     "until": "f2 -0.2",
+     "note": "EMPLOYEES · PER THE CENTER"
+    },
+    {
+     "kind": "tint",
+     "iso": "UKR",
+     "color": "info",
+     "alpha": 0.55,
+     "fill": 0.08,
+     "at": "f3 +0.1"
+    },
+    {
+     "kind": "arc",
+     "from": [
+      35.5,
+      50.6
+     ],
+     "to": [
+      43.455,
+      56.244
+     ],
+     "color": "info",
+     "height": 0.35,
+     "width": 5,
+     "at": "f3:Ukraine",
+     "until": "f3:AP -0.2"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      43.455,
+      56.244
+     ],
+     "style": "pulse",
+     "color": "info",
+     "at": "f3:struck",
+     "until": "f3:AP -0.2",
+     "label": {
+      "text": "DZERZHINSK",
+      "sub": "MUNITIONS PLANT · CLAIM BY UKRAINE",
+      "dx": 170,
+      "dy": -110
+     }
+    },
+    {
+     "kind": "route",
+     "path": [
+      [
+       43.455,
+       56.244
+      ],
+      [
+       43.315,
+       54.948
+      ]
+     ],
+     "style": "dash",
+     "color": "mute",
+     "width": 4,
+     "at": "f3:hundred",
+     "until": "f3:AP -0.2",
+     "label": {
+      "text": "≈140 KM",
+      "sub": "NO LINK CLAIMED",
+      "loc": [
+       43.38,
+       55.6
+      ],
+      "dx": -230,
+      "dy": 40,
+      "at": "f3:hundred"
+     }
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      43.315,
+      54.948
+     ],
+     "style": "pulse",
+     "color": "danger",
+     "at": "f3:hundred",
+     "until": "cta",
+     "label": {
+      "text": "SAROV",
+      "dx": 170,
+      "dy": 70
+     }
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      640
+     ],
+     "kicker": "AP",
+     "text": "INDEPENDENT CHECKS ALMOST IMPOSSIBLE",
+     "color": "info",
+     "at": "f3:AP",
+     "until": "cta -0.1"
+    }
+   ]
+  },
+  {
+   "type": "chain",
+   "from": "f2 -0.1",
+   "to": "f3 -0.1",
+   "label": "HOW THE ACCOUNT CHANGED",
+   "color": "oil",
+   "steps": [
+    {
+     "icon": "eye",
+     "title": "\"SEVERE CONSEQUENCES\"",
+     "sub": "FIRST STATEMENT · THE CENTER",
+     "color": "danger",
+     "at": "f2:first"
+    },
+    {
+     "icon": "flame",
+     "title": "GUNPOWDER CHARGE",
+     "sub": "CONVENTIONAL MUNITIONS SHOP · THE CENTER",
+     "color": "oil",
+     "at": "f2:gunpowder"
+    },
+    {
+     "icon": "check",
+     "title": "RADIATION NORMAL",
+     "sub": "PER EMERGENCIES MINISTRY",
+     "color": "ok",
+     "at": "f2:radiation"
+    },
+    {
+     "icon": "shield",
+     "title": "IAEA WANTS MORE INFO",
+     "sub": "TOLD: NON-NUCLEAR EXPLOSIVES",
+     "color": "info",
+     "at": "f2:IAEA"
+    }
+   ],
+   "source": "THE CENTER, EMERGENCIES MINISTRY, IAEA VIA AP, CBC · UNVERIFIED"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.4",
+     "lon": 42,
+     "lat": 55,
+     "R": 900
+    },
+    {
+     "at": "cta +1",
+     "lon": 40,
+     "lat": 53,
+     "R": 560
+    },
+    {
+     "at": "end",
+     "lon": 40,
+     "lat": 53,
+     "R": 560
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "RUS",
+     "color": "violet",
+     "alpha": 0.45
+    },
+    {
+     "iso": "UKR",
+     "color": "info",
+     "alpha": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      43.315,
+      54.948
+     ],
+     "color": "danger"
+    }
+   ],
+   "lines": [
+    [
+     "OUTSIDE CHECK",
+     "text"
+    ],
+    [
+     "ALLOWED?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "AP, CBC, NBC, AL JAZEERA, WASH. POST, AXIOS, MOSCOW TIMES",
+    "DEC 5, 2026 · ARC ILLUSTRATIVE · CLAIMS UNVERIFIED"
+   ]
+  }
+ ],
+ "upload": {
+  "title": "Deadly Blast at Russia's Nuclear Weapons Lab. What Blew Up? #shorts",
+  "description": "A blast and fire hit the Russian Federal Nuclear Center (RFNC-VNIIEF, part of Rosatom) in the closed city of Sarov, Nizhny Novgorod region, on Thursday evening, December 3, 2026. The center says five employees were killed. Its first statement spoke only of an emergency with \"severe consequences\"; hours later it said an investigation found that a gunpowder charge detonated accidentally at an experimental workshop producing conventional munitions, with no threat to facilities holding fissile materials, the public or the environment. Russia's Emergencies Ministry said radiation levels are normal according to laboratory data. The IAEA said it was told the incident happened during experimental work involving non-nuclear explosives and is seeking further information from Russia. Kremlin spokesman Dmitry Peskov said the state would help the victims' families. Ukraine said it struck a munitions factory in Dzerzhinsk, about 140 km (90 miles) north of Sarov, around the same time, according to reports; Ukrainian officials did not claim the Sarov blast, and Russian officials have not linked the two. Sarov — formerly known as Arzamas-16 — is where Soviet scientists built the first Soviet atomic bomb and remains Russia's main nuclear weapons research center. AP notes the site is so secretive that independent information is virtually impossible to obtain; none of the official claims could be independently verified. The arc on the map is illustrative.\n\nSources:\nAP via The Hill, Boston Globe, Dallas News, Dec 4, 2026: Blast at Russia's main nuclear arms research center kills 5, but officials say no radiation leaked\nCBC News, Dec 4, 2026: 5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia\nNBC News, Dec 4, 2026: Five workers killed in blast at Russia's main nuclear research center\nAl Jazeera, Dec 4, 2026: Fire at Russian nuclear research centre kills five, no wider risk reported / What is Sarov, and why is it central to Russia's nuclear weapons programme?\nThe Washington Post, Dec 4, 2026: 5 dead in Russian nuclear facility incident\nAxios, Dec 4, 2026: What to know about the mysterious blast in Russia's secret nuclear city\nThe Moscow Times, Dec 4, 2026: Explosion Kills 5 at Top Nuclear Research Facility in Nizhny Novgorod\nCBS News, Dec 4, 2026: Russian officials say fire at nuclear research facility kills 5",
+  "tags": [
+   "Sarov",
+   "Russia",
+   "nuclear",
+   "Rosatom",
+   "VNIIEF",
+   "IAEA",
+   "Russian Federal Nuclear Center",
+   "Nizhny Novgorod",
+   "Ukraine",
+   "geopolitics",
+   "news",
+   "shorts"
+  ],
+  "cover": "f1:Center +0.2"
+ }
+}
