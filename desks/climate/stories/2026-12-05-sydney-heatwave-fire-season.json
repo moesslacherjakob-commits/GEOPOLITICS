@@ -1,0 +1,623 @@
+{
+ "id": "2026-12-05-sydney-heatwave-fire-season",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Forty-one degrees at Sydney Airport. Australia's bushfire summer has just begun. What's driving it?"
+  },
+  {
+   "id": "f1",
+   "text": "Sydney Harbour hit thirty-nine point four degrees on Friday, its hottest December day since two thousand five, ABC News reports. Sydney Airport went above forty-one. Down the coast, Jervis Bay and Green Cape set new December heat records, reports say."
+  },
+  {
+   "id": "f2",
+   "text": "Total fire bans covered Greater Sydney, the Central Coast and the Blue Mountains, Reuters reports. Fire danger was rated high, two steps below catastrophic. In Tasmania, a fire near Triabunna has spread to fifteen hundred hectares, ABC News reports."
+  },
+  {
+   "id": "f3",
+   "text": "What's driving it? Reuters links the hot, dry weather to a powerful El Niño. The World Meteorological Organization calls it the strongest since records began in nineteen fifty. During the last El Niño, Australia had its driest three months on record, Reuters reports."
+  },
+  {
+   "id": "cta",
+   "text": "Will Australia face its worst fire season since Black Summer? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE HEAT",
+   "seg": "f1",
+   "color": "danger"
+  },
+  {
+   "n": "02",
+   "name": "THE FIRE RISK",
+   "seg": "f2",
+   "color": "accent"
+  },
+  {
+   "n": "03",
+   "name": "THE REASON",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "heat"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": 120,
+     "lat": -15,
+     "R": 400
+    },
+    {
+     "at": 3.6,
+     "lon": 150,
+     "lat": -34,
+     "R": 480
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "AUS",
+     "color": "heat",
+     "alpha": 0.35,
+     "at": 0.4
+    }
+   ],
+   "chip": {
+    "text": "NSW · DEC 4, 2026",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "headline": {
+    "at": "hook:Sydney",
+    "lines": [
+     [
+      "SYDNEY BAKES",
+      "text",
+      120
+     ],
+     [
+      "FIRE BANS IN FORCE",
+      "danger",
+      100
+     ]
+    ]
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "f3 -0.05",
+   "center": [
+    149,
+    -36
+   ],
+   "detail": [
+    "AUS"
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": 150,
+     "lat": -34,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0,
+     "oy": 0
+    },
+    {
+     "at": "f1 +1.2",
+     "lon": 151.0,
+     "lat": -33.95,
+     "dist": 9,
+     "pitch": 48,
+     "yaw": -10,
+     "oy": 180
+    },
+    {
+     "at": "f1:Down",
+     "lon": 150.6,
+     "lat": -35.6,
+     "dist": 16,
+     "pitch": 40,
+     "yaw": 0,
+     "oy": 170
+    },
+    {
+     "at": "f2 +0.2",
+     "lon": 150.9,
+     "lat": -33.75,
+     "dist": 13,
+     "pitch": 42,
+     "yaw": 8,
+     "oy": 170
+    },
+    {
+     "at": "f2:catastrophic +0.3",
+     "lon": 150.9,
+     "lat": -33.75,
+     "dist": 13,
+     "pitch": 42,
+     "yaw": 8,
+     "oy": 170
+    },
+    {
+     "at": "f2:Tasmania +0.2",
+     "lon": 147.6,
+     "lat": -42.3,
+     "dist": 14,
+     "pitch": 40,
+     "yaw": 0,
+     "oy": 170
+    },
+    {
+     "at": "f3 -0.05",
+     "lon": 147.8,
+     "lat": -42.5,
+     "dist": 12,
+     "pitch": 45,
+     "yaw": 6,
+     "oy": 170
+    }
+   ],
+   "layers": [
+    {
+     "kind": "field",
+     "at": "f1 +0.2",
+     "until": "f2:Tasmania",
+     "palette": "heat",
+     "alpha": 0.8,
+     "grow": 1.8,
+     "clip": "AUS",
+     "blobs": [
+      {
+       "loc": [
+        150.7,
+        -33.8
+       ],
+       "r": 1.6,
+       "v": 1
+      },
+      {
+       "loc": [
+        150.3,
+        -35.0
+       ],
+       "r": 1.4,
+       "v": 0.85
+      },
+      {
+       "loc": [
+        149.8,
+        -36.8
+       ],
+       "r": 1.3,
+       "v": 0.8
+      },
+      {
+       "loc": [
+        148.5,
+        -33.5
+       ],
+       "r": 2.2,
+       "v": 0.7
+      }
+     ]
+    },
+    {
+     "kind": "note",
+     "text": "HEAT AREA ILLUSTRATIVE · NOT A DATA MAP",
+     "y": 1170,
+     "at": "f1 +0.2",
+     "until": "f2:Tasmania"
+    },
+    {
+     "kind": "column",
+     "loc": [
+      151.21,
+      -33.85
+     ],
+     "value": 39.4,
+     "display": "39.4°C",
+     "label": "SYDNEY HARBOUR",
+     "color": "heat",
+     "dur": 1.0,
+     "at": "f1:thirty-nine -0.2",
+     "until": "f1:Down",
+     "scale": 0.08
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      151.18,
+      -33.94
+     ],
+     "style": "pulse",
+     "color": "danger",
+     "at": "f1:Airport -0.2",
+     "until": "f1:Down",
+     "label": {
+      "text": "SYDNEY AIRPORT · 41°C+",
+      "sub": "READINGS VARY 41.1–41.7 · REPORTS",
+      "dx": -420,
+      "dy": 170
+     }
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      151.21,
+      -33.85
+     ],
+     "text": "HOTTEST DEC DAY SINCE 2005",
+     "sub": "SYDNEY HARBOUR · PER ABC NEWS",
+     "color": "accent",
+     "dx": -380,
+     "dy": -20,
+     "at": "f1:hottest",
+     "until": "f1:Down"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      150.73,
+      -35.12
+     ],
+     "style": "pulse",
+     "color": "danger",
+     "at": "f1:Jervis -0.2",
+     "until": "f1$ +0.3",
+     "label": {
+      "text": "JERVIS BAY · 37°C",
+      "sub": "DECEMBER RECORD · REPORTS",
+      "dx": -380,
+      "dy": -150
+     }
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      150.05,
+      -37.26
+     ],
+     "style": "pulse",
+     "color": "danger",
+     "at": "f1:Green -0.2",
+     "until": "f1$ +0.3",
+     "label": {
+      "text": "GREEN CAPE · 36.6°C",
+      "sub": "DECEMBER RECORD · REPORTS",
+      "dx": -380,
+      "dy": -40
+     }
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      151.0,
+      -33.85
+     ],
+     "style": "dot",
+     "color": "danger",
+     "at": "f2:Greater -0.2",
+     "until": "f2:Tasmania -0.3",
+     "label": {
+      "text": "GREATER SYDNEY",
+      "sub": "TOTAL FIRE BAN",
+      "dx": 40,
+      "dy": 90
+     }
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      151.34,
+      -33.42
+     ],
+     "style": "dot",
+     "color": "danger",
+     "at": "f2:Central -0.2",
+     "until": "f2:Tasmania -0.3",
+     "label": {
+      "text": "CENTRAL COAST",
+      "sub": "TOTAL FIRE BAN",
+      "dx": -60,
+      "dy": -150
+     }
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      150.31,
+      -33.72
+     ],
+     "style": "dot",
+     "color": "danger",
+     "at": "f2:Blue -0.2",
+     "until": "f2:Tasmania -0.3",
+     "label": {
+      "text": "BLUE MOUNTAINS",
+      "sub": "TOTAL FIRE BAN",
+      "dx": -300,
+      "dy": -40
+     }
+    },
+    {
+     "kind": "stamp",
+     "text": "RATED HIGH",
+     "icon": "flame",
+     "color": "accent",
+     "screen": [
+      540,
+      430
+     ],
+     "note": "TWO STEPS BELOW CATASTROPHIC · NSW RFS VIA REUTERS",
+     "at": "f2:danger -0.3",
+     "until": "f2:Tasmania -0.2"
+    },
+    {
+     "kind": "field",
+     "at": "f2:Tasmania",
+     "until": "f3 -0.05",
+     "palette": "fire",
+     "alpha": 0.9,
+     "grow": 1.5,
+     "pulse": true,
+     "clip": "AUS",
+     "blobs": [
+      {
+       "loc": [
+        147.85,
+        -42.5
+       ],
+       "r": 0.12,
+       "v": 1
+      },
+      {
+       "loc": [
+        147.8,
+        -42.45
+       ],
+       "r": 0.08,
+       "v": 0.8
+      }
+     ]
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      147.91,
+      -42.51
+     ],
+     "style": "x",
+     "color": "danger",
+     "at": "f2:Triabunna -0.2",
+     "until": "f3 -0.05",
+     "label": {
+      "text": "≈1,500 HECTARES",
+      "sub": "FIRE NEAR TRIABUNNA · PER ABC NEWS",
+      "dx": -420,
+      "dy": -120
+     }
+    },
+    {
+     "kind": "note",
+     "text": "FIRE AREA ILLUSTRATIVE · NOT TO SCALE",
+     "y": 1170,
+     "at": "f2:Tasmania",
+     "until": "f3 -0.05"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "from": "f3 -0.05",
+   "to": "f3:During -0.1",
+   "center": [
+    175,
+    -10
+   ],
+   "camera": [
+    {
+     "at": "f3 -0.05",
+     "lon": 160,
+     "lat": -15,
+     "dist": 140,
+     "pitch": 15,
+     "yaw": 0,
+     "oy": 140
+    },
+    {
+     "at": "f3:World",
+     "lon": -145,
+     "lat": -3,
+     "dist": 150,
+     "pitch": 25,
+     "yaw": 0,
+     "oy": 140
+    },
+    {
+     "at": "f3:During -0.1",
+     "lon": -135,
+     "lat": 0,
+     "dist": 140,
+     "pitch": 30,
+     "yaw": 4,
+     "oy": 140
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "AUS",
+     "color": "heat",
+     "alpha": 0.35,
+     "at": "f3 +0.1"
+    },
+    {
+     "kind": "field",
+     "at": "f3 +0.3",
+     "palette": "heat",
+     "alpha": 0.85,
+     "grow": 1.8,
+     "pulse": true,
+     "blobs": [
+      {
+       "loc": [
+        -110,
+        -1
+       ],
+       "r": 14,
+       "v": 1
+      },
+      {
+       "loc": [
+        -135,
+        0
+       ],
+       "r": 13,
+       "v": 0.9
+      },
+      {
+       "loc": [
+        -160,
+        0
+       ],
+       "r": 11,
+       "v": 0.7
+      }
+     ]
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -130,
+      0
+     ],
+     "text": "STRONGEST SINCE 1950",
+     "sub": "EL NIÑO · PER WMO, DEC 3",
+     "color": "danger",
+     "dx": -60,
+     "dy": -260,
+     "at": "f3:strongest"
+    },
+    {
+     "kind": "note",
+     "text": "WARM AREA ILLUSTRATIVE · NOT A DATA MAP",
+     "y": 1170,
+     "at": "f3 +0.3"
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "from": "f3:During -0.1",
+   "to": "f3$ +0.3",
+   "items": [
+    {
+     "icon": "drop",
+     "big": "DRIEST",
+     "text": "3 MONTHS ON RECORD · LAST EL NIÑO, 2023–24",
+     "color": "heat",
+     "at": "f3:During +0.2"
+    }
+   ],
+   "source": "SOURCE: REUTERS · DEC 2026"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "lines": [
+    [
+     "SYDNEY: HOTTEST DEC DAY SINCE 2005",
+     "text"
+    ],
+    [
+     "WORST SINCE BLACK SUMMER?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "REUTERS · ABC NEWS (AUS) · WMO · YAHOO NEWS AUSTRALIA",
+    "DEC 4–5, 2026 · MAP AREAS ILLUSTRATIVE"
+   ],
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": 150,
+     "lat": -30,
+     "R": 640
+    },
+    {
+     "at": "cta +1",
+     "lon": 140,
+     "lat": -28,
+     "R": 600
+    },
+    {
+     "at": "end",
+     "lon": 140,
+     "lat": -28,
+     "R": 600
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "AUS",
+     "color": "heat",
+     "alpha": 0.35
+    }
+   ]
+  }
+ ],
+ "upload": {
+  "title": "Sydney's Hottest December Day Since 2005 #shorts",
+  "description": "Australia's first major heatwave of the bushfire season peaked on Friday, December 4, 2026. Sydney Harbour reached 39.4°C, its hottest December day since 2005 (ABC News), Sydney Airport went above 41°C, and Jervis Bay and Green Cape set December heat records (reports). Total fire bans covered Greater Sydney, the Central Coast and the Blue Mountains, with fire danger rated \"high\" (Reuters). In Tasmania, a fire near Triabunna spread to about 1,500 hectares (ABC News). Reuters links the hot, dry conditions to a powerful El Niño, which the WMO calls the strongest since 1950.\n\nSources: Reuters (via NBC News, US News); ABC News Australia; Yahoo News Australia; World Meteorological Organization — based on search-result excerpts (page fetch blocked). Sydney Airport readings vary by report (41.1–41.7°C). Map heat and fire areas are illustrative.\n\n#climate #weather #heatwave #australia #bushfire #elnino",
+  "tags": [
+   "climate",
+   "weather",
+   "extreme weather",
+   "news",
+   "heatwave",
+   "Australia",
+   "Sydney",
+   "bushfire",
+   "New South Wales",
+   "Tasmania",
+   "El Niño",
+   "fire ban"
+  ],
+  "cover": "f1:Airport"
+ },
+ "thumbnail": {
+  "at": "f2:Blue +0.6",
+  "number": "39.4°C",
+  "numberColor": "danger",
+  "source": "SYDNEY HARBOUR · DEC 4 · PER ABC NEWS",
+  "focus": [
+   150.9,
+   -33.8
+  ],
+  "lines": [
+   [
+    "FIRE BANS ON",
+    "text"
+   ],
+   [
+    "EL NIÑO SUMMER",
+    "accent"
+   ]
+  ],
+  "zoom": 1.15
+ }
+}
