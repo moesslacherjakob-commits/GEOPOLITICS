@@ -1,0 +1,533 @@
+{
+ "id": "2026-12-06-arkansas-december-tornado",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "A tornado hit an Arkansas city after midnight. How far does this storm reach?"
+  },
+  {
+   "id": "f1",
+   "text": "Siloam Springs, in northwest Arkansas. The National Weather Service logged a radar-confirmed tornado over the city at twelve twenty-six on Sunday morning. Police say several people were hurt, with no deaths reported. Schools stay closed through Wednesday."
+  },
+  {
+   "id": "f2",
+   "text": "Governor Sarah Huckabee Sanders declared a state of emergency, releasing two hundred fifty thousand dollars from a disaster fund. CBS News reports more than twenty-five thousand homes and businesses lost power across Texas, Arkansas, Louisiana and Mississippi."
+  },
+  {
+   "id": "f3",
+   "text": "How far? Tornado warnings followed in Mississippi on Sunday morning. The Storm Prediction Center put parts of five states, from Mississippi to Georgia, under a level three of five severe weather risk. A tornado watch covered twenty-two Alabama counties, including Birmingham."
+  },
+  {
+   "id": "cta",
+   "text": "Will December tornadoes become more common in the South? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE STRIKE",
+   "seg": "f1",
+   "color": "danger"
+  },
+  {
+   "n": "02",
+   "name": "THE DAMAGE",
+   "seg": "f2",
+   "color": "accent"
+  },
+  {
+   "n": "03",
+   "name": "THE REACH",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "storm"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": -80,
+     "lat": 25,
+     "R": 400
+    },
+    {
+     "at": 3.6,
+     "lon": -94.5,
+     "lat": 36.2,
+     "R": 480
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "USA",
+     "color": "storm",
+     "alpha": 0.25,
+     "at": 0.4
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -94.54,
+      36.188
+     ],
+     "color": "danger",
+     "at": 1.0
+    }
+   ],
+   "chip": {
+    "text": "ARKANSAS · DEC 6, 2026",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "headline": {
+    "at": "hook:hit",
+    "lines": [
+     [
+      "MIDNIGHT TORNADO",
+      "text",
+      120
+     ],
+     [
+      "THE SOUTH ON ALERT",
+      "accent",
+      100
+     ]
+    ]
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "f3 -0.05",
+   "center": [
+    -93,
+    34
+   ],
+   "detail": [
+    "USA"
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": -94.5,
+     "lat": 36.2,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0,
+     "oy": 0
+    },
+    {
+     "at": "f1 +1.4",
+     "lon": -94.54,
+     "lat": 36.19,
+     "dist": 8,
+     "pitch": 50,
+     "yaw": -8,
+     "oy": 190
+    },
+    {
+     "at": "f1:Schools",
+     "lon": -94.54,
+     "lat": 36.19,
+     "dist": 7,
+     "pitch": 52,
+     "yaw": 6,
+     "oy": 190
+    },
+    {
+     "at": "f2 +0.2",
+     "lon": -94.3,
+     "lat": 35.9,
+     "dist": 14,
+     "pitch": 40,
+     "yaw": 0,
+     "oy": 170
+    },
+    {
+     "at": "f2:CBS",
+     "lon": -93.5,
+     "lat": 32.5,
+     "dist": 48,
+     "pitch": 30,
+     "yaw": 0,
+     "oy": 170
+    },
+    {
+     "at": "f3 -0.05",
+     "lon": -93,
+     "lat": 32.5,
+     "dist": 50,
+     "pitch": 32,
+     "yaw": 4,
+     "oy": 170
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "US-AR",
+     "color": "danger",
+     "alpha": 0.3,
+     "at": "hook$ +0.4",
+     "until": "f2:CBS"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -94.54,
+      36.188
+     ],
+     "style": "pulse",
+     "color": "danger",
+     "at": "f1 +0.3",
+     "until": "f2:CBS",
+     "label": {
+      "text": "SILOAM SPRINGS",
+      "sub": "NORTHWEST ARKANSAS",
+      "dx": -200,
+      "dy": -200,
+      "until": "f1:radar-confirmed"
+     }
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -94.54,
+      36.188
+     ],
+     "text": "TORNADO · 12:26 AM",
+     "sub": "RADAR-CONFIRMED · NWS TULSA, PRELIM.",
+     "color": "danger",
+     "dx": -200,
+     "dy": -200,
+     "at": "f1:radar-confirmed",
+     "until": "f1:Police"
+    },
+    {
+     "kind": "card",
+     "screen": [
+      90,
+      360,
+      620
+     ],
+     "title": "SILOAM SPRINGS",
+     "badge": "POLICE / DISTRICT",
+     "color": "danger",
+     "at": "f1:Police -0.2",
+     "until": "f2 +0.1",
+     "rows": [
+      {
+       "icon": "people",
+       "text": "SEVERAL PEOPLE HURT",
+       "at": "f1:hurt -0.2"
+      },
+      {
+       "icon": "check",
+       "text": "NO DEATHS REPORTED",
+       "at": "f1:deaths -0.2"
+      },
+      {
+       "icon": "x",
+       "text": "SCHOOLS SHUT THROUGH WED",
+       "at": "f1:Schools -0.1"
+      }
+     ]
+    },
+    {
+     "kind": "stamp",
+     "text": "STATE OF EMERGENCY",
+     "icon": "shield",
+     "color": "accent",
+     "screen": [
+      540,
+      470
+     ],
+     "note": "$250,000 FOR RECOVERY · GOV. SANDERS, DEC 6",
+     "at": "f2:emergency -0.4",
+     "until": "f2:CBS -0.1"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-TX",
+     "color": "accent",
+     "alpha": 0.3,
+     "pulse": true,
+     "at": "f2:Texas -0.2"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-AR",
+     "color": "accent",
+     "alpha": 0.3,
+     "pulse": true,
+     "at": "f2:Arkansas -0.2"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-LA",
+     "color": "accent",
+     "alpha": 0.3,
+     "pulse": true,
+     "at": "f2:Louisiana -0.2"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-MS",
+     "color": "accent",
+     "alpha": 0.3,
+     "pulse": true,
+     "at": "f2:Mississippi -0.2"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -92.5,
+      34.8
+     ],
+     "text": "25,000+ WITHOUT POWER",
+     "sub": "HOMES & BUSINESSES · PER CBS NEWS",
+     "color": "accent",
+     "dx": -200,
+     "dy": -300,
+     "at": "f2:twenty-five"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "from": "f3 -0.05",
+   "to": "f3$ +0.3",
+   "center": [
+    -88,
+    34
+   ],
+   "camera": [
+    {
+     "at": "f3 -0.05",
+     "lon": -91,
+     "lat": 33.5,
+     "dist": 40,
+     "pitch": 30,
+     "yaw": 0,
+     "oy": 170
+    },
+    {
+     "at": "f3:Storm",
+     "lon": -87.5,
+     "lat": 34.2,
+     "dist": 34,
+     "pitch": 38,
+     "yaw": 6,
+     "oy": 180
+    },
+    {
+     "at": "f3:Alabama",
+     "lon": -86.9,
+     "lat": 33.5,
+     "dist": 16,
+     "pitch": 46,
+     "yaw": 10,
+     "oy": 190
+    },
+    {
+     "at": "f3$ +0.3",
+     "lon": -86.85,
+     "lat": 33.5,
+     "dist": 15,
+     "pitch": 48,
+     "yaw": 12,
+     "oy": 190
+    }
+   ],
+   "layers": [
+    {
+     "kind": "marker",
+     "loc": [
+      -90.878,
+      32.353
+     ],
+     "style": "pulse",
+     "color": "danger",
+     "at": "f3:warnings -0.3",
+     "until": "f3:Alabama",
+     "label": {
+      "text": "TORNADO WARNINGS",
+      "sub": "MISSISSIPPI · SUN MORNING",
+      "dx": -180,
+      "dy": -190
+     }
+    },
+    {
+     "kind": "tint",
+     "iso": "US-MS",
+     "color": "storm",
+     "alpha": 0.3,
+     "hatch": true,
+     "at": "f3:five -0.2"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-AL",
+     "color": "storm",
+     "alpha": 0.3,
+     "hatch": true,
+     "at": "f3:five"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-TN",
+     "color": "storm",
+     "alpha": 0.3,
+     "hatch": true,
+     "at": "f3:five +0.2"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-KY",
+     "color": "storm",
+     "alpha": 0.3,
+     "hatch": true,
+     "at": "f3:five +0.4"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-GA",
+     "color": "storm",
+     "alpha": 0.3,
+     "hatch": true,
+     "at": "f3:Georgia -0.2"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -87.0,
+      35.6
+     ],
+     "text": "LEVEL 3 OF 5 RISK",
+     "sub": "PARTS OF 5 STATES · SPC, DEC 6",
+     "color": "storm",
+     "dx": -120,
+     "dy": -280,
+     "at": "f3:level",
+     "until": "f3:Alabama"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -86.802,
+      33.521
+     ],
+     "style": "pulse",
+     "color": "danger",
+     "at": "f3:Birmingham -0.3",
+     "label": {
+      "text": "TORNADO WATCH",
+      "sub": "22 ALABAMA COUNTIES · SPC",
+      "dx": -380,
+      "dy": -170
+     }
+    },
+    {
+     "kind": "note",
+     "text": "SHADED: STATES WITH AREAS AT RISK · NOT THE EXACT RISK ZONE",
+     "y": 1170,
+     "at": "f3:five"
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "lines": [
+    [
+     "SILOAM SPRINGS: STATE OF EMERGENCY",
+     "text"
+    ],
+    [
+     "MORE DECEMBER TORNADOES?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "CBS NEWS · CNN · FOX WEATHER · KY3 · NWS / SPC VIA REPORTS",
+    "DEC 6, 2026 · SHADED AREAS APPROXIMATE"
+   ],
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -90,
+     "lat": 34,
+     "R": 640
+    },
+    {
+     "at": "cta +1",
+     "lon": -92,
+     "lat": 33,
+     "R": 600
+    },
+    {
+     "at": "end",
+     "lon": -92,
+     "lat": 33,
+     "R": 600
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "USA",
+     "color": "storm",
+     "alpha": 0.25
+    }
+   ]
+  }
+ ],
+ "upload": {
+  "title": "A December Tornado Hits Arkansas #shorts",
+  "description": "A radar-confirmed tornado struck Siloam Springs in northwest Arkansas at 12:26 a.m. on Sunday, December 6, 2026 (NWS Tulsa, preliminary). Police said several people were hurt and no deaths were reported; schools are closed through Wednesday. Gov. Sarah Huckabee Sanders declared a state of emergency and released $250,000 for recovery. More than 25,000 homes and businesses lost power across Texas, Arkansas, Louisiana and Mississippi (CBS News). The Storm Prediction Center put parts of Mississippi, Alabama, Tennessee, Kentucky and Georgia under a Level 3 of 5 severe weather risk, and a tornado watch covered 22 Alabama counties including Birmingham.\n\nSources: CBS News; CNN (via ABC17); Fox Weather; KY3; 5NEWS; National Weather Service and Storm Prediction Center (via reports) — based on search-result excerpts (page fetch blocked). Injury count not yet released; the tornado has no official EF rating yet. Shaded map areas are approximate.\n\n#climate #weather #tornado #arkansas #severeweather",
+  "tags": [
+   "climate",
+   "weather",
+   "extreme weather",
+   "news",
+   "tornado",
+   "Arkansas",
+   "Siloam Springs",
+   "severe weather",
+   "Alabama",
+   "Mississippi",
+   "state of emergency",
+   "December tornado"
+  ],
+  "cover": "f1:radar-confirmed"
+ },
+ "thumbnail": {
+  "at": "f3:level +0.6",
+  "focus": [
+   -87.5,
+   33.8
+  ],
+  "number": "5 STATES",
+  "numberColor": "danger",
+  "source": "LEVEL 3 OF 5 RISK · SPC, DEC 6 · VIA REPORTS",
+  "lines": [
+   [
+    "AFTER ARKANSAS",
+    "text"
+   ],
+   [
+    "TORNADO ALERT",
+    "accent"
+   ]
+  ],
+  "zoom": 1.15
+ }
+}
