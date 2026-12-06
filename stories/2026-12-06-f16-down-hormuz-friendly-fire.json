@@ -1,0 +1,585 @@
+{
+ "id": "2026-12-06-f16-down-hormuz-friendly-fire",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "An American fighter jet falls into the sea near Hormuz. Who brought it down?"
+  },
+  {
+   "id": "f1",
+   "text": "Friday, at the Strait of Hormuz. A US F-16 went down, and the pilot ejected off the coast of Oman. US officials say a drone boat reached him first, then rescue helicopters. Central Command says he is in good condition."
+  },
+  {
+   "id": "f2",
+   "text": "The cause is disputed. Iran's Mehr agency first said Iranian air defences hit the jet, then withdrew the report. Iran's military command now blames a missile from another US F-16. US officials say friendly fire is being investigated, but an Iranian missile is not ruled out."
+  },
+  {
+   "id": "f3",
+   "text": "Iran's Revolutionary Guard claims it seized an American drone boat, and showed one on state TV. The US has not confirmed it. Al Jazeera notes, if confirmed, this would be the fourth US aircraft lost to friendly fire in this war."
+  },
+  {
+   "id": "cta",
+   "text": "Will the Pentagon confirm friendly fire? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE CRASH",
+   "seg": "f1",
+   "color": "info"
+  },
+  {
+   "n": "02",
+   "name": "THREE VERSIONS",
+   "seg": "f2",
+   "color": "oil"
+  },
+  {
+   "n": "03",
+   "name": "THE DRONE BOAT",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "violet"
+  }
+ ],
+ "thumbnail": {
+  "at": "f2:another +0.4",
+  "focus": [
+   56.85,
+   25.95
+  ],
+  "zoom": 1.25,
+  "number": "3",
+  "numberColor": "oil",
+  "lines": [
+   [
+    "VERSIONS",
+    "text"
+   ],
+   [
+    "ONE LOST JET",
+    "accent"
+   ]
+  ],
+  "source": "PER IRAN + U.S. OFFICIALS · DEC 4–5"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": 52,
+     "lat": 24,
+     "R": 400
+    },
+    {
+     "at": 3.6,
+     "lon": 56.6,
+     "lat": 26.0,
+     "R": 620
+    }
+   ],
+   "chip": {
+    "text": "STRAIT OF HORMUZ · DEC 6, 2026",
+    "at": 0.25
+   },
+   "highlights": [
+    {
+     "iso": "IRN",
+     "color": "oil",
+     "at": "hook:Hormuz.",
+     "alpha": 0.45
+    },
+    {
+     "iso": "OMN",
+     "color": "neutral",
+     "at": "hook:Hormuz.",
+     "alpha": 0.3
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      56.85,
+      25.95
+     ],
+     "color": "danger",
+     "at": "hook:falls",
+     "label": "F-16 DOWN",
+     "sub": "NEAR HORMUZ · APPROX.",
+     "dx": 150,
+     "dy": -110,
+     "big": true
+    }
+   ],
+   "headline": {
+    "at": "hook:fighter",
+    "lines": [
+     [
+      "U.S. F-16",
+      "text",
+      104
+     ],
+     [
+      "DOWN",
+      "danger",
+      124
+     ]
+    ]
+   },
+   "card": {
+    "at": "hook:Who",
+    "icon": "jet",
+    "iconColor": "oil",
+    "color": "oil",
+    "kicker": "PILOT RESCUED · CAUSE UNCLEAR",
+    "title": "WHO HIT IT?",
+    "reticle": true
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "cta -0.1",
+   "center": [
+    56.85,
+    25.95
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": 56.6,
+     "lat": 26.0,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0
+    },
+    {
+     "at": "f1 +0.4",
+     "lon": 56.5,
+     "lat": 26.3,
+     "dist": 16,
+     "pitch": 48,
+     "yaw": 0,
+     "oy": 190
+    },
+    {
+     "at": "f1:ejected",
+     "lon": 56.6,
+     "lat": 25.95,
+     "dist": 9,
+     "pitch": 52,
+     "yaw": 6,
+     "oy": 190
+    },
+    {
+     "at": "f1:drone",
+     "lon": 56.7,
+     "lat": 25.9,
+     "dist": 7,
+     "pitch": 54,
+     "yaw": -4,
+     "oy": 190
+    },
+    {
+     "at": "f1:Central",
+     "lon": 56.6,
+     "lat": 26.0,
+     "dist": 12,
+     "pitch": 50,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "f2:Mehr",
+     "lon": 55.6,
+     "lat": 26.8,
+     "dist": 22,
+     "pitch": 46,
+     "yaw": -4,
+     "oy": 200
+    },
+    {
+     "at": "f2:military",
+     "lon": 56.4,
+     "lat": 26.0,
+     "dist": 14,
+     "pitch": 50,
+     "yaw": 5,
+     "oy": 190
+    },
+    {
+     "at": "f2:officials",
+     "lon": 56.6,
+     "lat": 26.0,
+     "dist": 18,
+     "pitch": 46,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "f3 +0.2",
+     "lon": 55.5,
+     "lat": 26.6,
+     "dist": 26,
+     "pitch": 44,
+     "yaw": -6,
+     "oy": 200
+    },
+    {
+     "at": "f3:Al",
+     "lon": 54.5,
+     "lat": 27.0,
+     "dist": 60,
+     "pitch": 38,
+     "yaw": 0,
+     "oy": 210
+    },
+    {
+     "at": "cta",
+     "lon": 56.2,
+     "lat": 26.2,
+     "dist": 34,
+     "pitch": 42,
+     "yaw": 0,
+     "oy": 200
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "IRN",
+     "color": "oil",
+     "alpha": 0.5,
+     "fill": 0.06,
+     "at": "f1"
+    },
+    {
+     "kind": "tint",
+     "iso": "OMN",
+     "color": "neutral",
+     "alpha": 0.4,
+     "fill": 0.04,
+     "at": "f1"
+    },
+    {
+     "kind": "tint",
+     "iso": "ARE",
+     "color": "neutral",
+     "alpha": 0.3,
+     "fill": 0.03,
+     "at": "f1"
+    },
+    {
+     "kind": "marker",
+     "loc": "Strait of Hormuz",
+     "style": "dot",
+     "color": "text",
+     "at": "f1 +0.3",
+     "until": "f1:ejected -0.1",
+     "label": {
+      "text": "STRAIT OF HORMUZ",
+      "dx": -170,
+      "dy": -130
+     }
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      56.85,
+      25.95
+     ],
+     "style": "x",
+     "color": "danger",
+     "at": "f1:went",
+     "until": "cta -0.1",
+     "label": {
+      "text": "U.S. F-16 DOWN",
+      "sub": "FRI DEC 4 · AREA APPROX.",
+      "dx": 170,
+      "dy": -130,
+      "until": "f1:drone -0.1"
+     }
+    },
+    {
+     "kind": "tag",
+     "loc": "OMN",
+     "text": "OMAN",
+     "sub": "PILOT EJECTED OFF ITS COAST",
+     "color": "text",
+     "dx": 140,
+     "dy": 120,
+     "at": "f1:Oman.",
+     "until": "f1:Central -0.1"
+    },
+    {
+     "kind": "movers",
+     "path": [
+      [
+       57.3,
+       25.4
+      ],
+      [
+       56.95,
+       25.7
+      ],
+      [
+       56.85,
+       25.95
+      ]
+     ],
+     "icon": "ship",
+     "count": 1,
+     "speed": 0.12,
+     "at": "f1:drone",
+     "until": "f2 -0.2"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      640
+     ],
+     "kicker": "U.S. OFFICIALS",
+     "text": "DRONE BOAT FIRST, THEN RESCUE HELICOPTERS",
+     "color": "info",
+     "at": "f1:drone",
+     "until": "f1:Central -0.1"
+    },
+    {
+     "kind": "stamp",
+     "text": "PILOT RESCUED",
+     "icon": "check",
+     "color": "ok",
+     "screen": [
+      540,
+      430
+     ],
+     "at": "f1:Central",
+     "until": "f2 -0.2",
+     "note": "GOOD CONDITION · PER CENTCOM"
+    },
+    {
+     "kind": "arc",
+     "from": [
+      55.4,
+      27.1
+     ],
+     "to": [
+      56.85,
+      25.95
+     ],
+     "color": "oil",
+     "height": 0.25,
+     "width": 5,
+     "at": "f2:Mehr",
+     "until": "f2:military -0.2"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      640
+     ],
+     "kicker": "MEHR · IRAN",
+     "text": "IRANIAN AIR DEFENCES HIT IT — REPORT WITHDRAWN",
+     "color": "oil",
+     "at": "f2:Mehr",
+     "until": "f2:military -0.2"
+    },
+    {
+     "kind": "arc",
+     "from": [
+      58.7,
+      24.8
+     ],
+     "to": [
+      56.85,
+      25.95
+     ],
+     "color": "info",
+     "height": 0.3,
+     "width": 5,
+     "at": "f2:missile",
+     "until": "f2:officials -0.2"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      640
+     ],
+     "kicker": "IRAN'S MILITARY COMMAND",
+     "text": "A MISSILE FROM ANOTHER U.S. F-16",
+     "color": "info",
+     "at": "f2:military",
+     "until": "f2:officials -0.2"
+    },
+    {
+     "kind": "note",
+     "text": "ARCS ILLUSTRATIVE · CLAIMS UNVERIFIED",
+     "y": 1180,
+     "at": "f2:Mehr",
+     "until": "f2$"
+    },
+    {
+     "kind": "stamp",
+     "text": "UNDER INVESTIGATION",
+     "icon": "eye",
+     "color": "oil",
+     "screen": [
+      540,
+      430
+     ],
+     "at": "f2:officials",
+     "until": "f3 -0.2",
+     "note": "FRIENDLY FIRE OR IRANIAN MISSILE · U.S. OFFICIALS"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      54.8,
+      26.9
+     ],
+     "style": "pulse",
+     "color": "violet",
+     "at": "f3:seized",
+     "until": "f3:Al -0.1",
+     "label": {
+      "text": "IRAN'S COAST",
+      "sub": "BOAT ON STATE TV · CLAIM BY IRGC · APPROX.",
+      "dx": -120,
+      "dy": -150
+     }
+    },
+    {
+     "kind": "stamp",
+     "text": "UNCONFIRMED",
+     "icon": "eye",
+     "color": "violet",
+     "screen": [
+      540,
+      430
+     ],
+     "at": "f3:confirmed#0",
+     "until": "f3:Al -0.1",
+     "note": "NO U.S. CONFIRMATION · CLAIM UNVERIFIED"
+    },
+    {
+     "kind": "card",
+     "screen": [
+      90,
+      330,
+      700
+     ],
+     "title": "IF CONFIRMED",
+     "badge": "PER AL JAZEERA",
+     "color": "danger",
+     "at": "f3:Al",
+     "until": "cta -0.1",
+     "rows": [
+      {
+       "icon": "jet",
+       "text": "4TH U.S. AIRCRAFT LOST TO FRIENDLY FIRE",
+       "at": "f3:fourth"
+      },
+      {
+       "icon": "flag",
+       "text": "IN THE IRAN WAR, SINCE FEBRUARY",
+       "at": "f3:war."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.4",
+     "lon": 56.5,
+     "lat": 26,
+     "R": 900
+    },
+    {
+     "at": "cta +1",
+     "lon": 55,
+     "lat": 25,
+     "R": 600
+    },
+    {
+     "at": "end",
+     "lon": 55,
+     "lat": 25,
+     "R": 600
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "IRN",
+     "color": "oil",
+     "alpha": 0.45
+    },
+    {
+     "iso": "OMN",
+     "color": "neutral",
+     "alpha": 0.3
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      56.85,
+      25.95
+     ],
+     "color": "danger"
+    }
+   ],
+   "lines": [
+    [
+     "FRIENDLY FIRE",
+     "text"
+    ],
+    [
+     "CONFIRMED?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "AL JAZEERA, CBS, NBC, ABC, THE HILL, AIR & SPACE FORCES, MIDDLE EAST EYE, AP",
+    "DEC 6, 2026 · LOCATIONS APPROX. · ARCS ILLUSTRATIVE"
+   ]
+  }
+ ],
+ "upload": {
+  "title": "US F-16 Down Near Hormuz. Shot by Its Own Side? #shorts",
+  "description": "A U.S. Air Force F-16 went down near the Strait of Hormuz on Friday, December 4, 2026. U.S. Central Command (CENTCOM) said its forces rescued the pilot after an emergency ejection near the coast of Oman and that the pilot is in good condition; CENTCOM says the exact cause is under investigation. According to U.S. officials cited by AP, NBC News and Air & Space Forces Magazine, an unmanned Saronic Corsair surface vessel reached the pilot first, before Air Force rescue helicopters picked him up. The cause is disputed: Iran's semi-official Mehr news agency first reported that Iranian air defences had downed the jet, then withdrew the report as inaccurate. Iran's Khatam al-Anbiya military command later said Iranian air-defence data showed the jet was hit by a missile fired by another U.S. F-16. U.S. officials told NBC News, ABC News and CBS News the loss is being investigated as possible friendly fire, while an Iranian surface-to-air missile has not been ruled out; Air Force Chief of Staff Gen. Ken Wilsbach said it would be premature to confirm anything. President Trump said the jet could have been hit or had a technical problem. Iran's Revolutionary Guard (IRGC) Navy says it seized a U.S. unmanned vessel in the Strait of Hormuz and Iranian state TV showed a grey unmanned boat on Iran's coast; the U.S. has not confirmed the claim or said whether any of its unmanned vessels was lost, and it could not be independently verified. Al Jazeera notes, if confirmed, it would be the fourth U.S. aircraft lost to friendly fire in the Iran war. The exact crash location has not been disclosed; map positions are approximate and the arcs are illustrative.\n\nSources:\nAl Jazeera, Dec 5, 2026: Trump says pilot of F-16 jet downed near Strait of Hormuz 'in good shape' / As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?\nCBS News, Dec 5, 2026: Downing of U.S. F-16 fighter jet near Strait of Hormuz under investigation as possible friendly fire incident, sources say\nNBC News, Dec 5, 2026: F-16 that crashed over Strait of Hormuz may have been downed by friendly fire, sources say\nABC News, Dec 5, 2026: Iran live updates: Initial indications F-16 went down due to friendly fire, sources say\nThe Hill, Dec 5, 2026: US military investigating if friendly fire downed F-16 near Iran\nAir & Space Forces Magazine, Dec 5, 2026: Friendly Fire Believed Responsible for Downed F-16 Near Iran\nMiddle East Eye, Dec 5, 2026: IRGC claims seizure of US unmanned vessel as questions mount over F-16 crash\nAP via WJTV, Dec 5, 2026: Iran says it captured unmanned US vessel during military operation\nCTV News, Dec 5, 2026: US investigating downed fighter jet near Strait of Hormuz as potential friendly fire incident\nThe War Zone (TWZ), Dec 5, 2026: F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz\nNewsNation, Dec 5, 2026: Iran says it captured unmanned US vessel",
+  "tags": [
+   "F-16",
+   "Strait of Hormuz",
+   "Iran",
+   "United States",
+   "CENTCOM",
+   "friendly fire",
+   "Oman",
+   "IRGC",
+   "drone boat",
+   "Iran war",
+   "geopolitics",
+   "news",
+   "shorts"
+  ],
+  "cover": "f2:another +0.4"
+ }
+}
