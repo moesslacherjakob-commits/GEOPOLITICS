@@ -1,0 +1,295 @@
+{
+ "id": "2026-12-06-gaia-dr4-closest-black-hole",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "A new star map found the nearest known black hole. But how, if it's dark?"
+  },
+  {
+   "id": "f1",
+   "text": "The European Space Agency released its fourth Gaia data set this week. It covers about two point eight billion objects, measured over sixty-six months. Gaia launched in twenty thirteen and was switched off in March twenty twenty-five."
+  },
+  {
+   "id": "f2",
+   "text": "Gaia never saw the black holes. It tracked tiny wobbles in stars, tugged by unseen partners. That revealed twenty-three new dormant black holes. The closest, Gaia BH21, is about six hundred fifty light-years away, roughly ten times the Sun's mass, according to ESA."
+  },
+  {
+   "id": "f3",
+   "text": "The same wobble trick found planets. ESA says about five hundred fifty giant planets are as good as confirmed, among thousands of candidates. One possible world circles two suns. Many results still need checks by other telescopes."
+  },
+  {
+   "id": "cta",
+   "text": "Will astronomers find a black hole even closer to Earth? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE MAP",
+   "seg": "f1",
+   "color": "accent"
+  },
+  {
+   "n": "02",
+   "name": "THE WOBBLE",
+   "seg": "f2",
+   "color": "violet"
+  },
+  {
+   "n": "03",
+   "name": "THE PLANETS",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "ok"
+  }
+ ],
+ "upload": {
+  "title": "Europe's Gaia Map Reveals the Closest Known Black Hole #shorts",
+  "description": "On December 2, 2026, the European Space Agency published Gaia Data Release 4: about 2.8 billion objects measured over 66 months by the Gaia spacecraft (launched 2013, switched off March 2025). By tracking tiny wobbles of stars, the release adds 23 dormant black holes, including Gaia BH21 about 650 light-years away and roughly 10 solar masses, the closest known black hole, according to ESA. ESA also lists about 550 temperate giant planets it calls as good as confirmed, among thousands of candidates, plus a possible planet orbiting two stars. Many results are candidates that still need follow-up observations.\n\nSources: ESA (Gaia DR4 release and Gaia Cosmos pages), Live Science, Science (AAAS), ABC News Australia, EarthSky, ZME Science, Techlicious, Yahoo News, UNIAN, Latin Times.\n\n#science #space #Gaia #ESA #blackhole #exoplanets #astronomy",
+  "tags": [
+   "science",
+   "news",
+   "space",
+   "ESA",
+   "Gaia",
+   "Gaia DR4",
+   "black hole",
+   "Gaia BH21",
+   "exoplanets",
+   "astronomy",
+   "Milky Way",
+   "astrometry"
+  ],
+  "cover": "f2:closest"
+ },
+ "thumbnail": {
+  "at": "hook:dark",
+  "focus": [
+   -3.95,
+   40.44
+  ],
+  "zoom": 1.25,
+  "number": "650",
+  "numberColor": "accent",
+  "lines": [
+   [
+    "LIGHT-YEARS AWAY",
+    "text"
+   ],
+   [
+    "BUT IT'S DARK",
+    "accent"
+   ]
+  ],
+  "source": "GAIA BH21 · DEC 2 · PER ESA"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "f1 -0.1",
+   "view": [
+    {
+     "at": 0,
+     "lon": -10,
+     "lat": 30,
+     "R": 380
+    },
+    {
+     "at": 4.5,
+     "lon": -4,
+     "lat": 38,
+     "R": 560
+    }
+   ],
+   "chip": {
+    "text": "ESA GAIA · DATA RELEASE 4 · DEC 2",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "markers": [
+    {
+     "loc": [
+      -3.95,
+      40.44
+     ],
+     "color": "accent",
+     "at": "hook:map",
+     "label": "GAIA ARCHIVE",
+     "sub": "ESA · ESAC, SPAIN",
+     "dx": -60,
+     "dy": 100,
+     "big": true
+    }
+   ],
+   "headline": {
+    "at": "hook:map",
+    "lines": [
+     [
+      "NEAREST BLACK HOLE",
+      "text",
+      84
+     ],
+     [
+      "HOW, IF IT'S DARK?",
+      "accent",
+      92
+     ]
+    ]
+   }
+  },
+  {
+   "type": "counter",
+   "from": "f1 -0.1",
+   "to": "f2 -0.1",
+   "label": "GAIA DATA RELEASE 4",
+   "sublabel": "OBJECTS IN THE CATALOGUE",
+   "icon": "eye",
+   "value": 2.8,
+   "start": 0,
+   "prefix": "≈",
+   "suffix": " BILLION",
+   "decimals": 1,
+   "at": "f1:covers",
+   "doneAt": "f1:objects",
+   "note": "66 MONTHS OF DATA · LAUNCHED 2013 · OFF MARCH 2025",
+   "source": "SOURCE: ESA"
+  },
+  {
+   "type": "flow",
+   "from": "f2 -0.1",
+   "to": "f2:closest -0.2",
+   "label": "HOW GAIA FINDS DARK OBJECTS",
+   "color": "violet",
+   "steps": [
+    {
+     "icon": "eye",
+     "title": "STAR WOBBLES",
+     "sub": "TINY SHIFTS IN ITS POSITION",
+     "color": "violet",
+     "at": "f2:never"
+    },
+    {
+     "icon": "shield",
+     "title": "UNSEEN PARTNER",
+     "sub": "ITS GRAVITY TUGS THE STAR",
+     "color": "info",
+     "at": "f2:unseen"
+    },
+    {
+     "icon": "bolt",
+     "title": "23 NEW BLACK HOLES",
+     "sub": "DORMANT · NO GLOWING MATERIAL",
+     "color": "accent",
+     "at": "f2:twenty-three"
+    }
+   ],
+   "source": "SOURCE: ESA · BLACK HOLES NOT SEEN DIRECTLY"
+  },
+  {
+   "type": "scale",
+   "from": "f2:closest -0.2",
+   "to": "f3 -0.1",
+   "label": "CLOSEST KNOWN BLACK HOLES",
+   "sublabel": "DISTANCE FROM EARTH · CIRCLE AREA TO SCALE",
+   "color": "violet",
+   "items": [
+    {
+     "name": "GAIA BH21 · NEW",
+     "value": 650,
+     "display": "≈650 LY",
+     "color": "accent",
+     "at": "f2:closest"
+    },
+    {
+     "name": "GAIA BH1 · OLD RECORD",
+     "value": 1560,
+     "display": "≈1,560 LY",
+     "color": "neutral",
+     "at": "f2:light-years"
+    }
+   ],
+   "note": "BH21 ≈ 10 SUN MASSES · PARTNER IS A WHITE DWARF",
+   "source": "SOURCES: ESA · LIVE SCIENCE · ZME SCIENCE"
+  },
+  {
+   "type": "facts",
+   "from": "f3 -0.1",
+   "to": "cta -0.1",
+   "color": "ok",
+   "items": [
+    {
+     "icon": "check",
+     "big": "≈550",
+     "text": "GIANT PLANETS \"AS GOOD AS CONFIRMED\"",
+     "color": "ok",
+     "at": "f3:five"
+    },
+    {
+     "icon": "eye",
+     "big": "THOUSANDS",
+     "text": "MORE PLANET CANDIDATES",
+     "color": "info",
+     "at": "f3:thousands"
+    },
+    {
+     "icon": "flag",
+     "big": "TWO SUNS",
+     "text": "ONE POSSIBLE WORLD · NEEDS FOLLOW-UP",
+     "color": "oil",
+     "at": "f3:two"
+    }
+   ],
+   "source": "SOURCES: ESA · SCIENCE (AAAS) · CANDIDATES NEED CONFIRMATION"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -10,
+     "lat": 30,
+     "R": 800
+    },
+    {
+     "at": "cta +1",
+     "lon": -4,
+     "lat": 38,
+     "R": 520
+    },
+    {
+     "at": "end",
+     "lon": -4,
+     "lat": 40,
+     "R": 500
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -3.95,
+      40.44
+     ],
+     "color": "accent"
+    }
+   ],
+   "lines": [
+    [
+     "650 LIGHT-YEARS AWAY",
+     "text"
+    ],
+    [
+     "ANY CLOSER ONE?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "ESA (GAIA DR4) · LIVE SCIENCE · SCIENCE (AAAS) · ABC NEWS AUSTRALIA",
+    "EARTHSKY · ZME SCIENCE · TECHLICIOUS · MANY RESULTS ARE CANDIDATES"
+   ]
+  }
+ ]
+}
