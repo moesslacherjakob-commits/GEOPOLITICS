@@ -1,0 +1,459 @@
+{
+ "id": "2026-12-07-eisenkot-minority-government",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Netanyahu could be out within a week. But his rival has no majority."
+  },
+  {
+   "id": "f1",
+   "text": "Opposition leader Gadi Eisenkot told President Isaac Herzog on Sunday that he has formed what he calls an emergency government. That was hours before his mandate ran out. If parliament approves it, Eisenkot becomes prime minister, and Netanyahu leaves office."
+  },
+  {
+   "id": "f2",
+   "text": "Here is the catch. A majority is sixty-one of one hundred twenty seats. Reports put his partners at forty-seven. But a minority government only needs more yes votes than no votes. So he is counting on Arab-led parties, with Ra'am backing him from outside."
+  },
+  {
+   "id": "f3",
+   "text": "Netanyahu's Likud says the coalition relies on parties it accuses of supporting terrorism, and Netanyahu vowed to fight on. Eisenkot says his hand stays extended, even to Likud. Talks with the ultra-Orthodox continue. The vote must come within seven days."
+  },
+  {
+   "id": "cta",
+   "text": "Will the Knesset approve Eisenkot's government? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE ANNOUNCEMENT",
+   "seg": "f1",
+   "color": "accent"
+  },
+  {
+   "n": "02",
+   "name": "THE CATCH",
+   "seg": "f2",
+   "color": "info"
+  },
+  {
+   "n": "03",
+   "name": "THE VOTE",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "danger"
+  }
+ ],
+ "upload": {
+  "title": "Eisenkot Forms Israel's Government. Without a Majority? #shorts",
+  "description": "On Sunday evening, December 6, 2026, Israeli opposition leader Gadi Eisenkot told President Isaac Herzog that he had formed what he calls an emergency government, a few hours before his mandate to form a government expired (NPR, NBC News, Washington Post, Al Jazeera, JTA, Ynet). If the Knesset approves it in a confidence vote, Eisenkot would become prime minister and caretaker Prime Minister Benjamin Netanyahu would leave office; until then Netanyahu stays in office. A majority in the 120-seat Knesset is 61 seats. Reports put Eisenkot's committed partners at 47 (JTA, Ynet, Time; some earlier reports said 46 or 48). A minority government only needs more yes than no votes (Times of Israel). Eisenkot is relying on outside support from Arab-led parties, which will not join the cabinet: Ra'am (8 seats) is expected to back him from outside, and Ynet reports the Joint List is likely to abstain. Talks with the ultra-Orthodox party United Torah Judaism ended without a coalition deal before the deadline and are to continue; UTJ has tied its support to a law exempting yeshiva students from military service (reports). Netanyahu's Likud said the coalition would be controlled by parties it calls supporters of terrorism and that a unity government is the only alternative; Netanyahu vowed to \"fight on\". Eisenkot said his hand remains extended to all factions, including Likud, until the vote. Herzog wished him success and urged him to broaden the government. Once Knesset Speaker Matan Kahana notifies lawmakers, the confidence vote must take place within seven days; no date had been set at the time of production. Seat counts differ slightly between reports.\n\nSources:\nNPR, Dec 6, 2026: Gadi Eisenkot set to become Israel's next prime minister: Here's what to know\nNBC News, Dec 6, 2026: Israel's Gadi Eisenkot says he has formed a government that could oust Netanyahu\nThe Washington Post, Dec 6, 2026: Israel's Gadi Eisenkot announces new government that would oust Netanyahu\nAl Jazeera, Dec 6, 2026: Eisenkot says Israel emergency government clinched, ousting Netanyahu\nAl Jazeera, Dec 7, 2026: Israeli opposition leader Eisenkot forms a government. What's next?\nJTA, Dec 6, 2026: Eisenkot announces he has a coalition, can oust Netanyahu\nYnet, Dec 6, 2026: Gadi Eisenkot tells Herzog he has formed a government, paving way to replace Netanyahu\nTime, Dec 6, 2026: Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu\nThe Times of Israel, Dec 6, 2026: live blog; How long could an Eisenkot minority government last?\nCNBC/Reuters, Dec 6, 2026: Israel's Eisenkot says he has formed a new government for parliament approval\n\n#geopolitics #Israel #Eisenkot #Netanyahu #Knesset #minoritygovernment",
+  "tags": [
+   "geopolitics",
+   "Israel",
+   "Eisenkot",
+   "Netanyahu",
+   "Knesset",
+   "minority government",
+   "Likud",
+   "Raam",
+   "Herzog",
+   "world news"
+  ],
+  "cover": "f2 +2"
+ },
+ "thumbnail": {
+  "at": "f1 +1.2",
+  "focus": "Jerusalem",
+  "zoom": 1.5,
+  "number": "47",
+  "numberColor": "info",
+  "lines": [
+   [
+    "OF 61 NEEDED",
+    "text"
+   ],
+   [
+    "NETANYAHU OUT?",
+    "accent"
+   ]
+  ],
+  "source": "EISENKOT'S PARTNERS · PER REPORTS · DEC 6"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": 22,
+     "lat": 34,
+     "R": 360
+    },
+    {
+     "at": 3.6,
+     "lon": 35,
+     "lat": 31.6,
+     "R": 640
+    }
+   ],
+   "chip": {
+    "text": "ISRAEL · DEC 6, 2026",
+    "at": 0.25
+   },
+   "highlights": [
+    {
+     "iso": "ISR",
+     "color": "accent",
+     "at": "hook:Netanyahu",
+     "alpha": 0.6
+    }
+   ],
+   "markers": [
+    {
+     "loc": "Jerusalem",
+     "color": "accent",
+     "at": "hook:out",
+     "label": "KNESSET",
+     "sub": "VOTE WITHIN 7 DAYS",
+     "dx": -140,
+     "dy": -80,
+     "big": true
+    }
+   ],
+   "headline": {
+    "at": "hook:be",
+    "lines": [
+     [
+      "NEW PM",
+      "text",
+      110
+     ],
+     [
+      "IN A WEEK?",
+      "accent",
+      116
+     ]
+    ]
+   },
+   "card": {
+    "at": "hook:rival",
+    "icon": "people",
+    "iconColor": "danger",
+    "color": "danger",
+    "kicker": "EISENKOT'S PARTNERS",
+    "title": "NO MAJORITY",
+    "reticle": false
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "cta -0.1",
+   "center": [
+    35,
+    31.6
+   ],
+   "detail": [
+    "ISR"
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": 35,
+     "lat": 31.6,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0
+    },
+    {
+     "at": "f1 +0.5",
+     "lon": 35.1,
+     "lat": 31.75,
+     "dist": 5.8,
+     "pitch": 52,
+     "yaw": -10,
+     "oy": 190
+    },
+    {
+     "at": "f1:If -0.3",
+     "lon": 35.2,
+     "lat": 31.78,
+     "dist": 4.0,
+     "pitch": 56,
+     "yaw": 6,
+     "oy": 200
+    },
+    {
+     "at": "f2 +0.2",
+     "lon": 35.0,
+     "lat": 31.6,
+     "dist": 8.5,
+     "pitch": 40,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "f3 +0.2",
+     "lon": 35.15,
+     "lat": 31.8,
+     "dist": 5.2,
+     "pitch": 50,
+     "yaw": 12,
+     "oy": 190
+    },
+    {
+     "at": "f3:Talks -0.3",
+     "lon": 35.2,
+     "lat": 31.78,
+     "dist": 4.4,
+     "pitch": 54,
+     "yaw": -4,
+     "oy": 200
+    },
+    {
+     "at": "cta +0.4",
+     "lon": 35.0,
+     "lat": 31.6,
+     "dist": 10,
+     "pitch": 38,
+     "yaw": 0,
+     "oy": 200
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "ISR",
+     "color": "accent",
+     "alpha": 0.5,
+     "fill": 0.08,
+     "dash": true,
+     "at": "f1"
+    },
+    {
+     "kind": "marker",
+     "loc": "Jerusalem",
+     "style": "pulse",
+     "color": "accent",
+     "at": "f1",
+     "until": "cta -0.2",
+     "label": {
+      "text": "JERUSALEM",
+      "sub": "KNESSET · 120 SEATS",
+      "dx": 170,
+      "dy": -170,
+      "until": "f1:That -0.2"
+     }
+    },
+    {
+     "kind": "card",
+     "screen": [
+      90,
+      320,
+      640
+     ],
+     "title": "EISENKOT TO HERZOG",
+     "badge": "SUN DEC 6",
+     "color": "accent",
+     "at": "f1:Isaac",
+     "until": "f1:If -0.2",
+     "rows": [
+      {
+       "icon": "check",
+       "text": "\"EMERGENCY GOVERNMENT\" FORMED",
+       "at": "f1:emergency"
+      },
+      {
+       "icon": "flag",
+       "text": "HOURS BEFORE MANDATE ENDED",
+       "at": "f1:hours"
+      }
+     ]
+    },
+    {
+     "kind": "stamp",
+     "text": "PM EISENKOT?",
+     "icon": "flag",
+     "color": "accent",
+     "screen": [
+      540,
+      1060
+     ],
+     "at": "f1:Eisenkot#1",
+     "until": "f2 -0.2",
+     "note": "ONLY IF THE KNESSET APPROVES"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      320,
+      640
+     ],
+     "kicker": "LIKUD · CLAIM",
+     "text": "RELIES ON PARTIES IT SAYS BACK TERRORISM",
+     "color": "danger",
+     "at": "f3",
+     "until": "f3:Eisenkot -0.2"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      320,
+      640
+     ],
+     "kicker": "GADI EISENKOT · PARAPHRASED",
+     "text": "MY HAND STAYS EXTENDED — EVEN TO LIKUD",
+     "color": "info",
+     "at": "f3:Eisenkot",
+     "until": "f3:Talks -0.2"
+    }
+   ]
+  },
+  {
+   "type": "scale",
+   "from": "f2:majority -0.4",
+   "to": "f2:So -0.15",
+   "label": "KNESSET SEATS",
+   "sublabel": "MAJORITY VS. EISENKOT'S PARTNERS",
+   "color": "info",
+   "items": [
+    {
+     "name": "MAJORITY",
+     "value": 61,
+     "display": "61",
+     "color": "neutral",
+     "at": "f2:sixty-one"
+    },
+    {
+     "name": "HIS PARTNERS",
+     "value": 47,
+     "display": "47",
+     "color": "info",
+     "icon": "people",
+     "at": "f2:forty-seven"
+    }
+   ],
+   "note": "MINORITY GOVT NEEDS ONLY MORE YES THAN NO",
+   "source": "PER JTA · YNET · TIME · DEC 6"
+  },
+  {
+   "type": "chain",
+   "from": "f2:So -0.1",
+   "to": "f3 -0.1",
+   "label": "HOW HE COULD WIN",
+   "color": "accent",
+   "steps": [
+    {
+     "icon": "people",
+     "title": "47 PARTNERS VOTE YES",
+     "sub": "PER REPORTS",
+     "color": "info",
+     "at": "f2:So"
+    },
+    {
+     "icon": "shield",
+     "title": "RA'AM: OUTSIDE SUPPORT",
+     "sub": "ARAB-LED · 8 SEATS",
+     "color": "ok",
+     "at": "f2:Arab-led"
+    },
+    {
+     "icon": "check",
+     "title": "MORE YES THAN NO",
+     "sub": "= GOVERNMENT APPROVED",
+     "color": "accent",
+     "at": "f2:Ra'am"
+    }
+   ],
+   "source": "YNET · AL JAZEERA · TIMES OF ISRAEL"
+  },
+  {
+   "type": "timeline",
+   "from": "f3:Talks -0.15",
+   "to": "cta -0.15",
+   "label": "THE CLOCK",
+   "color": "accent",
+   "items": [
+    {
+     "date": "OCT 27",
+     "title": "ELECTION",
+     "sub": "NO BLOC AT 61",
+     "at": "f3:Talks"
+    },
+    {
+     "date": "DEC 6",
+     "title": "GOVT ANNOUNCED",
+     "sub": "UTJ TALKS STILL OPEN",
+     "color": "accent",
+     "at": "f3:ultra-Orthodox"
+    },
+    {
+     "date": "≤ 7 DAYS",
+     "title": "KNESSET VOTE",
+     "sub": "AFTER SPEAKER'S NOTICE",
+     "color": "danger",
+     "big": true,
+     "at": "f3:vote"
+    }
+   ],
+   "source": "JTA · TIMES OF ISRAEL · AL JAZEERA"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.4",
+     "lon": 35,
+     "lat": 31.6,
+     "R": 900
+    },
+    {
+     "at": "cta +1",
+     "lon": 35,
+     "lat": 31.6,
+     "R": 620
+    },
+    {
+     "at": "end",
+     "lon": 35,
+     "lat": 31.7,
+     "R": 620
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "ISR",
+     "color": "accent",
+     "alpha": 0.7
+    }
+   ],
+   "markers": [
+    {
+     "loc": "Jerusalem",
+     "color": "accent"
+    }
+   ],
+   "lines": [
+    [
+     "KNESSET SAYS YES",
+     "text"
+    ],
+    [
+     "TO EISENKOT?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "NPR, NBC, WASHINGTON POST, AL JAZEERA, JTA, YNET,",
+    "TIME, TIMES OF ISRAEL, CNBC/REUTERS · DEC 6-7, 2026"
+   ]
+  }
+ ]
+}
