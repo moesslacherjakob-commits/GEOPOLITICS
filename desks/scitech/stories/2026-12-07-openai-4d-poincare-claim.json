@@ -1,0 +1,305 @@
+{
+ "id": "2026-12-07-openai-4d-poincare-claim",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "OpenAI says its AI cracked a famous math puzzle about shapes. Has anyone checked?"
+  },
+  {
+   "id": "f1",
+   "text": "In nineteen oh four, Henri Poincaré asked how to tell if a shape is really a sphere. Mathematicians answered it dimension by dimension. Grigori Perelman finished three dimensions around twenty oh three. One case stayed open: smooth spheres in four dimensions."
+  },
+  {
+   "id": "f2",
+   "text": "OpenAI says an unreleased internal model found the answer, and it is no. On Friday, the company posted six manuscripts claiming infinitely many exotic four-spheres. Those are shapes that match a sphere, but cannot be smoothly reshaped into an ordinary one."
+  },
+  {
+   "id": "f3",
+   "text": "None of it is peer-reviewed. OpenAI also posted a partial computer-checkable proof. Topologist Paul Wedrich told Nature that experts have only just started on the details. Stanford's Ciprian Manolescu says the work involves new ideas."
+  },
+  {
+   "id": "cta",
+   "text": "Will mathematicians confirm OpenAI's exotic spheres within a year? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE PUZZLE",
+   "seg": "f1",
+   "color": "accent"
+  },
+  {
+   "n": "02",
+   "name": "THE CLAIM",
+   "seg": "f2",
+   "color": "violet"
+  },
+  {
+   "n": "03",
+   "name": "THE CHECK",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "oil"
+  }
+ ],
+ "upload": {
+  "title": "OpenAI Says Its AI Broke a Famous Shape Conjecture #shorts",
+  "description": "On December 4, 2026, OpenAI posted six manuscripts it says were produced by an unreleased internal AI model, claiming to disprove the smooth four-dimensional Poincaré conjecture by constructing infinitely many exotic four-spheres. The 177-page lead paper is not peer-reviewed, only part of the argument comes with a Lean formalization, and independent mathematicians say checking has just begun. The conjecture, posed by Henri Poincaré in 1904, has been settled in every other dimension; Grigori Perelman proved the three-dimensional case around 2003.\n\nSources: Nature (news), The Next Web, Technology.org, OfficeChai, Crypto Briefing, Startup Fortune, CASRAI, OpenAI openai/math repository (via coverage); background: Clay Mathematics Institute.\n\n#science #math #AI #OpenAI #Poincare #topology",
+  "tags": [
+   "science",
+   "news",
+   "math",
+   "mathematics",
+   "OpenAI",
+   "AI",
+   "Poincaré conjecture",
+   "topology",
+   "exotic sphere",
+   "four dimensions",
+   "Lean",
+   "Perelman"
+  ],
+  "cover": "f2:exotic"
+ },
+ "thumbnail": {
+  "at": "hook:checked",
+  "focus": [
+   -122.42,
+   37.77
+  ],
+  "zoom": 1.25,
+  "number": "1904",
+  "numberColor": "accent",
+  "lines": [
+   [
+    "SHAPE PUZZLE",
+    "text"
+   ],
+   [
+    "CHECKED YET?",
+    "accent"
+   ]
+  ],
+  "source": "OPENAI CLAIM · DEC 4 · NOT PEER-REVIEWED"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "f1 -0.1",
+   "view": [
+    {
+     "at": 0,
+     "lon": -110,
+     "lat": 30,
+     "R": 380
+    },
+    {
+     "at": 4.5,
+     "lon": -120,
+     "lat": 36,
+     "R": 560
+    }
+   ],
+   "chip": {
+    "text": "OPENAI CLAIM · DEC 4 · NOT PEER-REVIEWED",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "markers": [
+    {
+     "loc": [
+      -122.42,
+      37.77
+     ],
+     "color": "accent",
+     "at": "hook:famous",
+     "label": "OPENAI",
+     "sub": "SAN FRANCISCO",
+     "dx": 60,
+     "dy": 100,
+     "big": true
+    }
+   ],
+   "headline": {
+    "at": "hook:cracked",
+    "lines": [
+     [
+      "AI VS. A 1904 PUZZLE",
+      "text",
+      84
+     ],
+     [
+      "HAS ANYONE CHECKED?",
+      "accent",
+      88
+     ]
+    ]
+   }
+  },
+  {
+   "type": "timeline",
+   "from": "f1 -0.1",
+   "to": "f2 -0.1",
+   "label": "THE POINCARÉ CONJECTURE",
+   "color": "accent",
+   "items": [
+    {
+     "date": "1904",
+     "title": "POINCARÉ ASKS",
+     "sub": "WHEN IS A SHAPE A SPHERE?",
+     "color": "info",
+     "at": "f1 +0.2"
+    },
+    {
+     "date": "1961 · 1982",
+     "title": "5+ DIMENSIONS · 4D (TOPOLOGICAL)",
+     "sub": "SMALE · FREEDMAN",
+     "color": "neutral",
+     "at": "f1:dimension"
+    },
+    {
+     "date": "≈2003",
+     "title": "3 DIMENSIONS SOLVED",
+     "sub": "GRIGORI PERELMAN",
+     "color": "ok",
+     "at": "f1:Perelman"
+    },
+    {
+     "date": "STILL OPEN",
+     "title": "SMOOTH 4 DIMENSIONS",
+     "sub": "THE LAST CASE",
+     "color": "accent",
+     "big": true,
+     "at": "f1:stayed"
+    }
+   ],
+   "source": "BACKGROUND: CLAY MATHEMATICS INSTITUTE · NATURE"
+  },
+  {
+   "type": "flow",
+   "from": "f2 -0.1",
+   "to": "f3 -0.1",
+   "label": "WHAT OPENAI CLAIMS",
+   "color": "violet",
+   "steps": [
+    {
+     "icon": "chip",
+     "title": "INTERNAL AI MODEL",
+     "sub": "UNRELEASED · PER OPENAI",
+     "color": "info",
+     "at": "f2:unreleased"
+    },
+    {
+     "icon": "flag",
+     "title": "6 MANUSCRIPTS",
+     "sub": "POSTED DEC 4 · LEAD PAPER 177 PAGES",
+     "color": "violet",
+     "at": "f2:six"
+    },
+    {
+     "icon": "x",
+     "title": "EXOTIC 4-SPHERES",
+     "sub": "MATCH A SPHERE · NOT SMOOTHLY THE SAME",
+     "color": "accent",
+     "at": "f2:exotic"
+    }
+   ],
+   "source": "SOURCES: OPENAI (CLAIM, VIA COVERAGE) · NATURE · THE NEXT WEB"
+  },
+  {
+   "type": "facts",
+   "from": "f3 -0.1",
+   "to": "f3:Topologist -0.2",
+   "color": "oil",
+   "items": [
+    {
+     "icon": "x",
+     "big": "NOT PEER-REVIEWED",
+     "text": "NO INDEPENDENT CHECK YET",
+     "color": "danger",
+     "at": "f3:None"
+    },
+    {
+     "icon": "check",
+     "big": "PARTIAL",
+     "text": "COMPUTER-CHECKABLE PROOF IN LEAN",
+     "color": "info",
+     "at": "f3:partial"
+    }
+   ],
+   "source": "SOURCES: NATURE · TECHNOLOGY.ORG · CASRAI"
+  },
+  {
+   "type": "quote",
+   "from": "f3:Topologist -0.2",
+   "to": "cta -0.1",
+   "at": "f3:Topologist",
+   "lines": [
+    [
+     "\"WE'VE JUST STARTED",
+     "text"
+    ],
+    [
+     "TO LOOK AT",
+     "text"
+    ],
+    [
+     "THE DETAILS\"",
+     "oil"
+    ]
+   ],
+   "by": "PAUL WEDRICH · UNIV. OF HAMBURG · TO NATURE"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -110,
+     "lat": 30,
+     "R": 800
+    },
+    {
+     "at": "cta +1",
+     "lon": -120,
+     "lat": 36,
+     "R": 520
+    },
+    {
+     "at": "end",
+     "lon": -121,
+     "lat": 37,
+     "R": 500
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -122.42,
+      37.77
+     ],
+     "color": "accent"
+    }
+   ],
+   "lines": [
+    [
+     "A 1904 PUZZLE, AN AI CLAIM",
+     "text"
+    ],
+    [
+     "CONFIRMED IN A YEAR?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "NATURE · THE NEXT WEB · TECHNOLOGY.ORG · OFFICECHAI · CRYPTO BRIEFING",
+    "STARTUP FORTUNE · CASRAI · CLAY MATH INSTITUTE · CLAIM NOT PEER-REVIEWED"
+   ]
+  }
+ ]
+}
