@@ -1,0 +1,554 @@
+{
+ "id": "2026-12-07-el-nino-six-times-likelier",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "The strongest El Niño in modern records. How much of it is on us?"
+  },
+  {
+   "id": "f1",
+   "text": "University of Melbourne scientists tested that. Their study, in Environmental Research Letters, compares climate models of today's world with a world before industrialization. The World Meteorological Organization calls this El Niño the strongest since nineteen fifty."
+  },
+  {
+   "id": "f2",
+   "text": "About six times more likely. That's how much human-caused warming raised the odds of an El Niño this strong, the researchers find, within a range of three to eighteen times. They say it is more intense than in a pre-industrial climate."
+  },
+  {
+   "id": "f3",
+   "text": "Lead author Aditya Sengupta says an event this strong is now about one in three hundred years. The authors call it the first study to tie a single El Niño's strength to warming. Co-author Mandy Freund says such events could become more common if emissions keep rising."
+  },
+  {
+   "id": "cta",
+   "text": "Will El Niños this strong become more common? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE QUESTION",
+   "seg": "f1",
+   "color": "info"
+  },
+  {
+   "n": "02",
+   "name": "THE ODDS",
+   "seg": "f2",
+   "color": "danger"
+  },
+  {
+   "n": "03",
+   "name": "THE TREND",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "accent"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": -170,
+     "lat": 15,
+     "R": 420
+    },
+    {
+     "at": 3.6,
+     "lon": -120,
+     "lat": 0,
+     "R": 480
+    }
+   ],
+   "chip": {
+    "text": "NEW STUDY · ENV. RES. LETTERS",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "headline": {
+    "at": "hook:strongest",
+    "lines": [
+     [
+      "RECORD EL NIÑO",
+      "text",
+      112
+     ],
+     [
+      "HOW MUCH IS US?",
+      "accent",
+      104
+     ]
+    ]
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "f1:compares -0.1",
+   "center": [
+    -120,
+    0
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": -120,
+     "lat": 0,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0,
+     "oy": 0
+    },
+    {
+     "at": "f1 +1.6",
+     "lon": -118,
+     "lat": -2,
+     "dist": 100,
+     "pitch": 42,
+     "yaw": 10,
+     "oy": 160
+    },
+    {
+     "at": "f1:compares -0.1",
+     "lon": -125,
+     "lat": 0,
+     "dist": 115,
+     "pitch": 30,
+     "yaw": -6,
+     "oy": 150
+    }
+   ],
+   "layers": [
+    {
+     "kind": "field",
+     "at": "hook$ +0.3",
+     "palette": "heat",
+     "alpha": 0.9,
+     "grow": 2.0,
+     "pulse": true,
+     "blobs": [
+      {
+       "loc": [
+        -108,
+        -1
+       ],
+       "r": 14,
+       "v": 1
+      },
+      {
+       "loc": [
+        -132,
+        0
+       ],
+       "r": 13,
+       "v": 0.9
+      },
+      {
+       "loc": [
+        -155,
+        0
+       ],
+       "r": 11,
+       "v": 0.7
+      },
+      {
+       "loc": [
+        -88,
+        -4
+       ],
+       "r": 8,
+       "v": 0.8
+      }
+     ]
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -125,
+      0
+     ],
+     "text": "STRONGEST SINCE 1950",
+     "sub": "MODERN RECORDS · PER WMO",
+     "color": "danger",
+     "dx": -40,
+     "dy": -250,
+     "at": "f1 +0.3"
+    },
+    {
+     "kind": "note",
+     "text": "WARM AREA ILLUSTRATIVE · NOT A DATA MAP",
+     "y": 1170,
+     "at": "hook$ +0.3"
+    }
+   ]
+  },
+  {
+   "type": "chain",
+   "from": "f1:compares -0.1",
+   "to": "f1:World#2 -0.1",
+   "label": "HOW THE STUDY WORKS",
+   "color": "info",
+   "steps": [
+    {
+     "icon": "thermo",
+     "title": "MODELS: TODAY'S CLIMATE",
+     "sub": "WITH HUMAN-CAUSED WARMING",
+     "color": "danger",
+     "at": "f1:today's"
+    },
+    {
+     "icon": "factory",
+     "title": "MODELS: PRE-INDUSTRIAL",
+     "sub": "WITHOUT IT",
+     "color": "cold",
+     "at": "f1:before"
+    },
+    {
+     "icon": "eye",
+     "title": "COMPARE THE ODDS",
+     "sub": "OF AN EL NIÑO THIS STRONG",
+     "color": "accent",
+     "at": "f1:industrialization"
+    }
+   ],
+   "source": "SOURCE: UNIVERSITY OF MELBOURNE · ENVIRONMENTAL RESEARCH LETTERS"
+  },
+  {
+   "type": "map",
+   "from": "f1:World#2 -0.1",
+   "to": "f2 -0.05",
+   "center": [
+    -120,
+    0
+   ],
+   "camera": [
+    {
+     "at": "f1:World#2 -0.1",
+     "lon": -125,
+     "lat": 2,
+     "dist": 130,
+     "pitch": 20,
+     "yaw": 0,
+     "oy": 140
+    },
+    {
+     "at": "f2 -0.05",
+     "lon": -115,
+     "lat": 0,
+     "dist": 105,
+     "pitch": 38,
+     "yaw": 8,
+     "oy": 150
+    }
+   ],
+   "layers": [
+    {
+     "kind": "field",
+     "at": "f1:World#2 -0.1",
+     "palette": "heat",
+     "alpha": 0.9,
+     "grow": 0.6,
+     "blobs": [
+      {
+       "loc": [
+        -108,
+        -1
+       ],
+       "r": 14,
+       "v": 1
+      },
+      {
+       "loc": [
+        -132,
+        0
+       ],
+       "r": 13,
+       "v": 0.9
+      },
+      {
+       "loc": [
+        -155,
+        0
+       ],
+       "r": 11,
+       "v": 0.7
+      },
+      {
+       "loc": [
+        -88,
+        -4
+       ],
+       "r": 8,
+       "v": 0.8
+      }
+     ]
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -125,
+      0
+     ],
+     "text": "STRONGEST SINCE 1950",
+     "sub": "MODERN RECORDS · PER WMO",
+     "color": "danger",
+     "dx": -40,
+     "dy": -250,
+     "at": "f1:strongest"
+    },
+    {
+     "kind": "note",
+     "text": "WARM AREA ILLUSTRATIVE · NOT A DATA MAP",
+     "y": 1170,
+     "at": "f1:World#2 -0.1"
+    }
+   ]
+  },
+  {
+   "type": "scale",
+   "from": "f2 -0.05",
+   "to": "f2:intense -0.1",
+   "label": "ODDS OF AN EL NIÑO THIS STRONG",
+   "sublabel": "PRE-INDUSTRIAL = 1",
+   "color": "danger",
+   "items": [
+    {
+     "name": "PRE-INDUSTRIAL CLIMATE",
+     "value": 1,
+     "display": "×1",
+     "color": "cold",
+     "at": "f2 +0.1"
+    },
+    {
+     "name": "TODAY'S CLIMATE",
+     "value": 6,
+     "display": "≈×6",
+     "color": "danger",
+     "at": "f2:six"
+    }
+   ],
+   "note": "RANGE: 3 TO 18 TIMES · PER THE STUDY",
+   "source": "SOURCE: SENGUPTA, FREUND & KING · UNIV. OF MELBOURNE · ENV. RES. LETTERS"
+  },
+  {
+   "type": "map",
+   "from": "f2:intense -0.1",
+   "to": "f3:authors -0.1",
+   "center": [
+    -120,
+    0
+   ],
+   "camera": [
+    {
+     "at": "f2:intense -0.1",
+     "lon": -110,
+     "lat": -3,
+     "dist": 90,
+     "pitch": 48,
+     "yaw": -10,
+     "oy": 170
+    },
+    {
+     "at": "f3:Sengupta",
+     "lon": -125,
+     "lat": 0,
+     "dist": 120,
+     "pitch": 28,
+     "yaw": 4,
+     "oy": 150
+    },
+    {
+     "at": "f3:authors -0.1",
+     "lon": -130,
+     "lat": 2,
+     "dist": 135,
+     "pitch": 20,
+     "yaw": 0,
+     "oy": 140
+    }
+   ],
+   "layers": [
+    {
+     "kind": "field",
+     "at": "f2:intense -0.1",
+     "palette": "heat",
+     "alpha": 0.95,
+     "grow": 0.8,
+     "pulse": true,
+     "blobs": [
+      {
+       "loc": [
+        -108,
+        -1
+       ],
+       "r": 15,
+       "v": 1
+      },
+      {
+       "loc": [
+        -132,
+        0
+       ],
+       "r": 14,
+       "v": 0.95
+      },
+      {
+       "loc": [
+        -156,
+        0
+       ],
+       "r": 12,
+       "v": 0.75
+      },
+      {
+       "loc": [
+        -88,
+        -4
+       ],
+       "r": 8,
+       "v": 0.85
+      }
+     ]
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -115,
+      -1
+     ],
+     "text": "MORE INTENSE",
+     "sub": "THAN PRE-INDUSTRIAL · PER STUDY",
+     "color": "danger",
+     "dx": 60,
+     "dy": -240,
+     "at": "f2:intense",
+     "until": "f3 -0.1"
+    },
+    {
+     "kind": "stamp",
+     "text": "1 IN 300 YEARS",
+     "icon": "thermo",
+     "color": "accent",
+     "screen": [
+      540,
+      600
+     ],
+     "note": "RARITY TODAY · PER LEAD AUTHOR A. SENGUPTA",
+     "at": "f3:three",
+     "until": "f3:authors -0.1"
+    },
+    {
+     "kind": "note",
+     "text": "WARM AREA ILLUSTRATIVE · NOT A DATA MAP",
+     "y": 1170,
+     "at": "f2:intense -0.1"
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "from": "f3:authors -0.1",
+   "to": "cta -0.1",
+   "items": [
+    {
+     "icon": "flag",
+     "big": "FIRST",
+     "text": "STUDY TO TIE ONE EL NIÑO'S STRENGTH TO WARMING · PER AUTHORS",
+     "color": "accent",
+     "at": "f3:first"
+    },
+    {
+     "icon": "factory",
+     "big": "EMISSIONS ↑",
+     "text": "SUCH EVENTS COULD BECOME MORE COMMON · M. FREUND",
+     "color": "danger",
+     "at": "f3:Freund"
+    }
+   ],
+   "source": "SOURCE: UNIVERSITY OF MELBOURNE · VIA NBC NEWS, UPI, ACCUWEATHER"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "lines": [
+    [
+     "≈6× MORE LIKELY, STUDY SAYS",
+     "text"
+    ],
+    [
+     "MORE COMMON AHEAD?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "UNIV. OF MELBOURNE · ENV. RES. LETTERS · WMO · NBC NEWS · UPI · ACCUWEATHER",
+    "DEC 2026 · MODEL-BASED ESTIMATE · MAP AREAS ILLUSTRATIVE"
+   ],
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -125,
+     "lat": 0,
+     "R": 640
+    },
+    {
+     "at": "cta +1",
+     "lon": -150,
+     "lat": 5,
+     "R": 600
+    },
+    {
+     "at": "end",
+     "lon": -150,
+     "lat": 5,
+     "R": 600
+    }
+   ]
+  }
+ ],
+ "upload": {
+  "title": "Study: Climate Change Made This El Niño 6x More Likely #shorts",
+  "description": "A new University of Melbourne study in Environmental Research Letters finds that human-caused warming made an El Niño as strong as the current one about six times more likely (range: 3 to 18 times), and more intense than in a pre-industrial climate. Lead author Aditya Sengupta says an event this strong is now roughly a one-in-300-year event; the authors call it the first study to attribute the strength of a single El Niño to global warming, and co-author Mandy Freund says such events could become more common if emissions keep rising. The WMO calls the current El Niño the strongest since modern records began in 1950.\n\nSources: University of Melbourne / EurekAlert release; Environmental Research Letters (Sengupta, Freund & King); NBC News; UPI; AccuWeather; WMO — based on search-result excerpts (page fetch blocked). Figures are model-based estimates. Map warm areas are illustrative, not data maps.\n\n#climate #weather #elnino #climatechange #attribution",
+  "tags": [
+   "climate",
+   "weather",
+   "extreme weather",
+   "news",
+   "El Niño",
+   "climate change",
+   "attribution study",
+   "University of Melbourne",
+   "Pacific Ocean",
+   "WMO",
+   "global warming",
+   "record El Niño"
+  ],
+  "cover": "f2:six"
+ },
+ "thumbnail": {
+  "at": "f1:Environmental",
+  "number": "×6",
+  "numberColor": "danger",
+  "source": "MORE LIKELY · PER UNIV. OF MELBOURNE STUDY",
+  "focus": [
+   -115,
+   -1
+  ],
+  "lines": [
+   [
+    "RECORD EL NIÑO",
+    "text"
+   ],
+   [
+    "OUR FINGERPRINT?",
+    "accent"
+   ]
+  ],
+  "zoom": 1.3
+ }
+}
