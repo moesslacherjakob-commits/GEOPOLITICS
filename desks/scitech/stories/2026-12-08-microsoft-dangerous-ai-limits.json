@@ -1,0 +1,488 @@
+{
+ "id": "2026-12-08-microsoft-dangerous-ai-limits",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Microsoft says the most dangerous AI may not belong in private hands. Then whose?"
+  },
+  {
+   "id": "f1",
+   "text": "Microsoft president Brad Smith published a white paper on Tuesday. He asks Congress to pass an AI safety law in the first half of 2027. Its core, per Microsoft: legal power for the government to halt or delay a model deemed too dangerous."
+  },
+  {
+   "id": "f2",
+   "text": "Why now? Last week, the NSA said AI companies disclosed discoveries affecting some encryption. On Monday, NATO chief Mark Rutte warned AI could weaken codes sooner than feared. Microsoft wants clear limits on private AI designed to break encryption."
+  },
+  {
+   "id": "f3",
+   "text": "Whose hands? In a Washington Post interview, Smith said some research and development might be reserved for national labs, like Los Alamos and Lawrence Livermore. Microsoft also wants government tests of frontier models and customer checks at cloud firms, sparing smaller developers."
+  },
+  {
+   "id": "cta",
+   "text": "Will Congress pass an AI safety law by mid-2027? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE PROPOSAL",
+   "seg": "f1",
+   "color": "accent"
+  },
+  {
+   "n": "02",
+   "name": "WHY NOW",
+   "seg": "f2",
+   "color": "violet"
+  },
+  {
+   "n": "03",
+   "name": "WHOSE HANDS",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "oil"
+  }
+ ],
+ "upload": {
+  "title": "Microsoft: Keep the Most Dangerous AI Out of Private Hands #shorts",
+  "description": "On December 8, 2026, Microsoft president Brad Smith published a blog post and white paper asking Congress to pass AI safety legislation in the first half of 2027, including legal authority for the government to halt or delay the release of a model deemed too dangerous and clear limits on private parties deploying AI designed to break encryption. In a Washington Post interview, Smith said certain research and development might be reserved for national labs such as Los Alamos and Lawrence Livermore. These are Microsoft's proposals; the move follows an NSA advisory (Dec 2) on AI discoveries affecting some encryption and a warning by NATO Secretary-General Mark Rutte (Dec 7).\n\nSources: The Washington Post, CNBC, GeekWire, Quartz, Bitcoin Magazine, Business Upturn, Insider Paper, Anadolu (Financial Times report on Rutte) — Microsoft blog post and white paper (Dec 8, 2026).\n\n#tech #AI #AIsafety #Microsoft #encryption #regulation",
+  "tags": [
+   "technology",
+   "news",
+   "AI",
+   "AI safety",
+   "AI regulation",
+   "Microsoft",
+   "Brad Smith",
+   "Congress",
+   "encryption",
+   "national labs",
+   "Los Alamos",
+   "NSA",
+   "NATO",
+   "frontier AI"
+  ],
+  "cover": "f1:halt"
+ },
+ "thumbnail": {
+  "at": "f1:Congress +0.3",
+  "focus": [
+   -100,
+   44
+  ],
+  "zoom": 1.12,
+  "number": "2027",
+  "numberColor": "accent",
+  "lines": [
+   [
+    "AI SAFETY LAW",
+    "text"
+   ],
+   [
+    "BY MID-YEAR?",
+    "accent"
+   ]
+  ],
+  "source": "MICROSOFT PROPOSAL · DEC 8"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "f1 -0.1",
+   "view": [
+    {
+     "at": 0,
+     "lon": -40,
+     "lat": 30,
+     "R": 400
+    },
+    {
+     "at": 4.2,
+     "lon": -110,
+     "lat": 44,
+     "R": 640
+    }
+   ],
+   "chip": {
+    "text": "MICROSOFT WHITE PAPER · DEC 8",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "highlights": [
+    {
+     "iso": "USA",
+     "color": "accent",
+     "at": "hook:Microsoft",
+     "alpha": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -122.12,
+      47.67
+     ],
+     "color": "accent",
+     "at": "hook:says",
+     "label": "MICROSOFT · REDMOND"
+    }
+   ],
+   "headline": {
+    "at": "hook:most",
+    "lines": [
+     [
+      "TOO DANGEROUS",
+      "text",
+      84
+     ],
+     [
+      "FOR PRIVATE HANDS?",
+      "accent",
+      84
+     ]
+    ]
+   }
+  },
+  {
+   "type": "map",
+   "from": "f1 -0.1",
+   "to": "f2 -0.1",
+   "center": [
+    -98,
+    39
+   ],
+   "camera": [
+    {
+     "at": "f1 -0.1",
+     "lon": -122,
+     "lat": 47,
+     "dist": 40,
+     "pitch": 10,
+     "yaw": 0,
+     "oy": 180
+    },
+    {
+     "at": "f1:Congress",
+     "lon": -100,
+     "lat": 42,
+     "dist": 80,
+     "pitch": 32,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "f2 -0.1",
+     "lon": -92,
+     "lat": 40,
+     "dist": 88,
+     "pitch": 40,
+     "yaw": 5,
+     "oy": 210
+    }
+   ],
+   "layers": [
+    {
+     "kind": "marker",
+     "loc": [
+      -122.12,
+      47.67
+     ],
+     "style": "pulse",
+     "color": "accent",
+     "at": "f1 +0.2"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -122.12,
+      47.67
+     ],
+     "text": "MICROSOFT",
+     "sub": "REDMOND, WA",
+     "color": "accent",
+     "dx": 80,
+     "dy": -110,
+     "at": "f1:Smith"
+    },
+    {
+     "kind": "arc",
+     "from": [
+      -122.12,
+      47.67
+     ],
+     "to": [
+      -77.01,
+      38.89
+     ],
+     "color": "accent",
+     "height": 0.35,
+     "at": "f1:Congress"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -77.01,
+      38.89
+     ],
+     "style": "pulse",
+     "color": "oil",
+     "at": "f1:Congress +1.0"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -77.01,
+      38.89
+     ],
+     "text": "CONGRESS",
+     "sub": "ASKED TO ACT BY MID-2027",
+     "color": "oil",
+     "dx": -60,
+     "dy": 150,
+     "at": "f1:Congress +1.2"
+    },
+    {
+     "kind": "card",
+     "screen": [
+      60,
+      290,
+      700
+     ],
+     "title": "MICROSOFT'S ASK",
+     "badge": "PROPOSAL",
+     "color": "accent",
+     "at": "f1:safety",
+     "until": "f2 -0.1",
+     "rows": [
+      {
+       "icon": "flag",
+       "text": "AI SAFETY LAW · FIRST HALF 2027",
+       "at": "f1:safety"
+      },
+      {
+       "icon": "x",
+       "text": "POWER TO HALT OR DELAY A MODEL",
+       "at": "f1:halt"
+      },
+      {
+       "icon": "shield",
+       "text": "IF DEEMED TOO DANGEROUS",
+       "at": "f1:dangerous."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "from": "f2 -0.1",
+   "to": "f3 -0.1",
+   "label": "WHY NOW · THE ENCRYPTION WORRY",
+   "color": "violet",
+   "items": [
+    {
+     "date": "DEC 2",
+     "title": "NSA ADVISORY",
+     "sub": "AI FIRMS DISCLOSED DISCOVERIES AFFECTING SOME ENCRYPTION",
+     "color": "info",
+     "at": "f2:NSA"
+    },
+    {
+     "date": "DEC 7",
+     "title": "NATO CHIEF RUTTE",
+     "sub": "AI COULD WEAKEN CODES SOONER THAN FEARED",
+     "color": "oil",
+     "at": "f2:Rutte"
+    },
+    {
+     "date": "DEC 8",
+     "title": "MICROSOFT",
+     "sub": "LIMIT PRIVATE AI BUILT TO BREAK ENCRYPTION",
+     "color": "accent",
+     "big": true,
+     "at": "f2:limits"
+    }
+   ],
+   "source": "NSA VIA CNBC · RUTTE VIA FT/ANADOLU · MICROSOFT"
+  },
+  {
+   "type": "map",
+   "from": "f3 -0.1",
+   "to": "f3:also -0.2",
+   "center": [
+    -112,
+    37
+   ],
+   "camera": [
+    {
+     "at": "f3 -0.1",
+     "lon": -108,
+     "lat": 38,
+     "dist": 75,
+     "pitch": 30,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "f3:labs",
+     "lon": -113,
+     "lat": 37,
+     "dist": 58,
+     "pitch": 40,
+     "yaw": 0,
+     "oy": 220
+    },
+    {
+     "at": "f3:also -0.2",
+     "lon": -113,
+     "lat": 37,
+     "dist": 54,
+     "pitch": 44,
+     "yaw": -4,
+     "oy": 220
+    }
+   ],
+   "layers": [
+    {
+     "kind": "marker",
+     "loc": [
+      -106.3,
+      35.88
+     ],
+     "style": "pulse",
+     "color": "oil",
+     "at": "f3:Alamos"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -106.3,
+      35.88
+     ],
+     "text": "LOS ALAMOS",
+     "sub": "NATIONAL LAB · NEW MEXICO",
+     "color": "oil",
+     "dx": -60,
+     "dy": 150,
+     "at": "f3:Alamos"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -121.77,
+      37.68
+     ],
+     "style": "pulse",
+     "color": "oil",
+     "at": "f3:Livermore"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -121.77,
+      37.68
+     ],
+     "text": "LAWRENCE LIVERMORE",
+     "sub": "NATIONAL LAB · CALIFORNIA",
+     "color": "oil",
+     "dx": 160,
+     "dy": -150,
+     "at": "f3:Livermore"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      60,
+      300,
+      700
+     ],
+     "kicker": "SMITH · WASHINGTON POST INTERVIEW",
+     "text": "SOME R&D MIGHT BE RESERVED FOR NATIONAL LABS",
+     "color": "oil",
+     "at": "f3:interview"
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "from": "f3:also -0.2",
+   "to": "cta -0.1",
+   "color": "accent",
+   "items": [
+    {
+     "icon": "eye",
+     "big": "GOV'T TESTS",
+     "text": "OF FRONTIER AI MODELS",
+     "color": "accent",
+     "at": "f3:tests"
+    },
+    {
+     "icon": "people",
+     "big": "CUSTOMER CHECKS",
+     "text": "AT CLOUD PROVIDERS",
+     "color": "info",
+     "at": "f3:customer"
+    },
+    {
+     "icon": "check",
+     "big": "SPARED",
+     "text": "SMALLER DEVELOPERS",
+     "color": "ok",
+     "at": "f3:sparing"
+    }
+   ],
+   "source": "MICROSOFT PROPOSALS (COMPANY POSITION) VIA GEEKWIRE · QUARTZ"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -100,
+     "lat": 40,
+     "R": 760
+    },
+    {
+     "at": "cta +1",
+     "lon": -60,
+     "lat": 35,
+     "R": 560
+    },
+    {
+     "at": "end",
+     "lon": -20,
+     "lat": 30,
+     "R": 500
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -77.01,
+      38.89
+     ],
+     "color": "accent"
+    }
+   ],
+   "lines": [
+    [
+     "AI SAFETY LAW BY MID-2027?",
+     "text"
+    ],
+    [
+     "YES OR NO?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "WASHINGTON POST · CNBC · GEEKWIRE · QUARTZ · BITCOIN MAGAZINE",
+    "BUSINESS UPTURN · INSIDER PAPER · ANADOLU (FT REPORT ON RUTTE)",
+    "MICROSOFT WHITE PAPER, DEC 8 · ALL MICROSOFT POINTS = PROPOSALS"
+   ]
+  }
+ ]
+}
