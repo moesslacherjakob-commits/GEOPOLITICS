@@ -1,0 +1,606 @@
+{
+ "id": "2026-12-08-ecuador-san-vicente-floods",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Up to twelve people missing after mud swept an Ecuadorian town. How bad is it?"
+  },
+  {
+   "id": "f1",
+   "text": "San Vicente, on Ecuador's Pacific coast. Overflowing creeks sent water and mud through the town before dawn Saturday. The provincial prefect told AFP ten to twelve people are unaccounted for, calling it unprecedented. He says four people died there."
+  },
+  {
+   "id": "f2",
+   "text": "Inland, in Santo Domingo province, emergency service ECU 911 says five children from one family died when a landslide buried their home. Nationwide, the risk management agency counts at least forty-six deaths since late August, UPI reports."
+  },
+  {
+   "id": "f3",
+   "text": "The agency says more than a hundred and seventy-eight thousand people are affected, in all twenty-four provinces. The World Meteorological Organization calls this El Niño the strongest since 1950. Ecuador's El Niño committee expects its most intense impact through March."
+  },
+  {
+   "id": "cta",
+   "text": "Will Ecuador's rains ease before March? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE FLOOD",
+   "seg": "f1",
+   "color": "info"
+  },
+  {
+   "n": "02",
+   "name": "THE TOLL",
+   "seg": "f2",
+   "color": "danger"
+  },
+  {
+   "n": "03",
+   "name": "THE SCALE",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "accent"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": -65,
+     "lat": 5,
+     "R": 420
+    },
+    {
+     "at": 3.6,
+     "lon": -80.0,
+     "lat": -0.6,
+     "R": 640
+    }
+   ],
+   "chip": {
+    "text": "ECUADOR · MANABÍ",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "headline": {
+    "at": "hook:missing",
+    "lines": [
+     [
+      "UP TO 12 MISSING",
+      "text",
+      112
+     ],
+     [
+      "MUD HITS A TOWN",
+      "info",
+      100
+     ]
+    ]
+   },
+   "highlights": [
+    {
+     "iso": "ECU",
+     "color": "info",
+     "at": "hook:missing",
+     "alpha": 0.35
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -80.407,
+      -0.59
+     ],
+     "color": "danger",
+     "at": "hook:town",
+     "label": "SAN VICENTE",
+     "dx": -320,
+     "dy": -80
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "f3",
+   "center": [
+    -79.5,
+    -1
+   ],
+   "detail": [
+    "ECU"
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": -80.0,
+     "lat": -0.6,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0,
+     "oy": 0
+    },
+    {
+     "at": "f1 +0.9",
+     "lon": -80.35,
+     "lat": -0.62,
+     "dist": 7,
+     "pitch": 42,
+     "yaw": -10,
+     "oy": 150
+    },
+    {
+     "at": "f1:prefect",
+     "lon": -80.3,
+     "lat": -0.7,
+     "dist": 9,
+     "pitch": 48,
+     "yaw": 6,
+     "oy": 160
+    },
+    {
+     "at": "f2 +0.6",
+     "lon": -79.3,
+     "lat": -0.3,
+     "dist": 8,
+     "pitch": 42,
+     "yaw": 0,
+     "oy": 160
+    },
+    {
+     "at": "f2:Nationwide -0.3",
+     "lon": -79.3,
+     "lat": -0.32,
+     "dist": 7.5,
+     "pitch": 44,
+     "yaw": -6,
+     "oy": 160
+    },
+    {
+     "at": "f2:Nationwide",
+     "lon": -78.6,
+     "lat": -1.6,
+     "dist": 34,
+     "pitch": 26,
+     "yaw": 0,
+     "oy": 140
+    },
+    {
+     "at": "f3",
+     "lon": -78.6,
+     "lat": -1.7,
+     "dist": 38,
+     "pitch": 24,
+     "yaw": -4,
+     "oy": 140
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "EC-M",
+     "color": "info",
+     "alpha": 0.22,
+     "dash": true,
+     "at": "f1 +0.4",
+     "until": "f2"
+    },
+    {
+     "kind": "field",
+     "at": "f1 +0.4",
+     "until": "f2",
+     "palette": "rain",
+     "clip": "land",
+     "alpha": 0.8,
+     "grow": 1.4,
+     "pulse": true,
+     "blobs": [
+      {
+       "loc": [
+        -80.38,
+        -0.6
+       ],
+       "r": 0.35,
+       "v": 1
+      },
+      {
+       "loc": [
+        -80.2,
+        -0.9
+       ],
+       "r": 0.5,
+       "v": 0.7
+      },
+      {
+       "loc": [
+        -80.1,
+        -0.3
+       ],
+       "r": 0.4,
+       "v": 0.6
+      }
+     ]
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -80.407,
+      -0.59
+     ],
+     "style": "pulse",
+     "color": "danger",
+     "at": "f1 +0.6",
+     "until": "f2",
+     "label": {
+      "text": "SAN VICENTE",
+      "sub": "MANABÍ PROVINCE",
+      "dx": 80,
+      "dy": -260
+     }
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -80.42,
+      -0.58
+     ],
+     "text": "CREEKS OVERFLOWED",
+     "sub": "BEFORE DAWN · SAT DEC 5",
+     "color": "info",
+     "dx": -380,
+     "dy": 160,
+     "at": "f1:Overflowing",
+     "until": "f1:prefect"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      160,
+      420,
+      760
+     ],
+     "kicker": "MANABÍ PREFECT VIA AFP · \"UNPRECEDENTED\"",
+     "text": "10–12 UNACCOUNTED FOR",
+     "color": "danger",
+     "at": "f1:prefect +0.3",
+     "until": "f1:four"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -80.4,
+      -0.6
+     ],
+     "text": "4 DEAD IN SAN VICENTE",
+     "sub": "PER PREFECT · DEC 7",
+     "color": "danger",
+     "dx": -380,
+     "dy": 170,
+     "at": "f1:four",
+     "until": "f2"
+    },
+    {
+     "kind": "tint",
+     "iso": "EC-SD",
+     "color": "danger",
+     "alpha": 0.3,
+     "hatch": true,
+     "at": "f2 +0.2",
+     "until": "f2:Nationwide"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      -79.36,
+      -0.28
+     ],
+     "style": "x",
+     "color": "danger",
+     "at": "f2:Santo",
+     "until": "f2:Nationwide",
+     "label": {
+      "text": "LANDSLIDE · 5 CHILDREN KILLED",
+      "sub": "NUEVO ISRAEL · PER ECU 911",
+      "dx": -300,
+      "dy": -250
+     }
+    },
+    {
+     "kind": "tint",
+     "iso": "ECU",
+     "color": "danger",
+     "alpha": 0.28,
+     "dash": true,
+     "at": "f2:Nationwide",
+     "until": "f3"
+    },
+    {
+     "kind": "marker",
+     "loc": "Quito",
+     "style": "dot",
+     "color": "text",
+     "at": "f2:Nationwide",
+     "until": "f3",
+     "label": {
+      "text": "QUITO",
+      "dx": 60,
+      "dy": -90
+     }
+    },
+    {
+     "kind": "note",
+     "text": "RAIN AREA ILLUSTRATIVE · LANDSLIDE SITE APPROXIMATE",
+     "y": 1170,
+     "at": "f1 +0.4",
+     "until": "f3"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "from": "f3",
+   "to": "cta -0.1",
+   "center": [
+    -90,
+    -2
+   ],
+   "camera": [
+    {
+     "at": "f3",
+     "lon": -79,
+     "lat": -1.5,
+     "dist": 40,
+     "pitch": 24,
+     "yaw": 0,
+     "oy": 140
+    },
+    {
+     "at": "f3:World",
+     "lon": -100,
+     "lat": -2,
+     "dist": 150,
+     "pitch": 16,
+     "yaw": 0,
+     "oy": 120
+    },
+    {
+     "at": "f3:committee",
+     "lon": -84,
+     "lat": -1.5,
+     "dist": 60,
+     "pitch": 26,
+     "yaw": 4,
+     "oy": 130
+    },
+    {
+     "at": "cta -0.1",
+     "lon": -82,
+     "lat": -1.5,
+     "dist": 54,
+     "pitch": 30,
+     "yaw": 0,
+     "oy": 130
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "ECU",
+     "color": "danger",
+     "alpha": 0.3,
+     "pulse": true,
+     "at": "f3",
+     "until": "cta -0.1"
+    },
+    {
+     "kind": "field",
+     "at": "f3:World -0.3",
+     "until": "cta -0.1",
+     "palette": "heat",
+     "alpha": 0.6,
+     "grow": 1.5,
+     "blobs": [
+      {
+       "loc": [
+        -105,
+        -1
+       ],
+       "r": 14,
+       "v": 0.9
+      },
+      {
+       "loc": [
+        -130,
+        0
+       ],
+       "r": 13,
+       "v": 0.75
+      },
+      {
+       "loc": [
+        -87,
+        -2
+       ],
+       "r": 6,
+       "v": 0.7
+      }
+     ]
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -110,
+      -1
+     ],
+     "text": "STRONGEST EL NIÑO SINCE 1950",
+     "sub": "PER WMO",
+     "color": "accent",
+     "dx": -40,
+     "dy": -270,
+     "at": "f3:World",
+     "until": "f3:committee"
+    },
+    {
+     "kind": "tag",
+     "loc": "ECU",
+     "text": "MOST INTENSE IMPACT",
+     "sub": "THROUGH MARCH · EL NIÑO COMMITTEE",
+     "color": "info",
+     "dx": -330,
+     "dy": -250,
+     "at": "f3:committee",
+     "until": "cta -0.1"
+    },
+    {
+     "kind": "note",
+     "text": "WARM-WATER AREA ILLUSTRATIVE",
+     "y": 1170,
+     "at": "f3:World -0.3",
+     "until": "cta -0.1"
+    }
+   ]
+  },
+  {
+   "type": "counter",
+   "from": "f2:at -0.1",
+   "to": "f2$ +0.3",
+   "label": "DEATHS IN ECUADOR",
+   "sublabel": "SINCE THE AUG 29 RED ALERT",
+   "icon": "people",
+   "color": "danger",
+   "value": 46,
+   "start": 0,
+   "prefix": "AT LEAST ",
+   "suffix": "",
+   "decimals": 0,
+   "at": "f2:at",
+   "doneAt": "f2:forty-six",
+   "note": "RAIN, FLOODS AND LANDSLIDES",
+   "source": "SOURCE: ECUADOR'S RISK MANAGEMENT AGENCY (SNGR) VIA UPI · DEC 7"
+  },
+  {
+   "type": "facts",
+   "from": "f3 +0.1",
+   "to": "f3:World -0.2",
+   "items": [
+    {
+     "icon": "people",
+     "big": "178,000+",
+     "text": "PEOPLE AFFECTED",
+     "color": "danger",
+     "at": "f3:hundred"
+    },
+    {
+     "icon": "rain",
+     "big": "2,767",
+     "text": "RAIN EMERGENCIES SINCE AUG 29",
+     "color": "info",
+     "at": "f3:affected +0.6"
+    },
+    {
+     "icon": "flag",
+     "big": "24 OF 24",
+     "text": "PROVINCES HIT",
+     "color": "accent",
+     "at": "f3:all"
+    }
+   ],
+   "source": "SOURCE: ECUADOR'S RISK MANAGEMENT AGENCY (SNGR) VIA UPI, AFP"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "lines": [
+    [
+     "46 DEAD SINCE AUGUST.",
+     "text"
+    ],
+    [
+     "RAINS EASE BEFORE MARCH?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "AFP (FRANCE 24) · AL JAZEERA · UPI · SNGR · ECU 911 · WMO",
+    "DEC 5–8, 2026 · RAIN AND WARM-WATER AREAS ILLUSTRATIVE"
+   ],
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -80,
+     "lat": -1,
+     "R": 700
+    },
+    {
+     "at": "cta +1",
+     "lon": -78,
+     "lat": -2,
+     "R": 640
+    },
+    {
+     "at": "end",
+     "lon": -78,
+     "lat": -2,
+     "R": 640
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -80.407,
+      -0.59
+     ],
+     "color": "danger"
+    }
+   ]
+  }
+ ],
+ "upload": {
+  "title": "Mud Sweeps an Ecuador Town as El Niño Toll Hits 46 #shorts",
+  "description": "Overflowing creeks sent water and mud through San Vicente in Ecuador's Manabí province before dawn on Saturday, December 5. The provincial prefect told AFP that 10 to 12 people are unaccounted for and called the disaster unprecedented; he said four people died there. In Santo Domingo province, ECU 911 confirmed five children from one family died when a landslide buried their home. Ecuador's risk management agency (SNGR) counts at least 46 deaths and more than 178,000 people affected since a red alert began on August 29 (via UPI), with 2,767 rain emergencies across all 24 provinces. The WMO calls this El Niño the strongest since 1950.\n\nSources: AFP (via France 24); Al Jazeera; UPI; Ecuador's National Secretariat for Risk Management (SNGR); ECU 911; WMO (based on search-result excerpts; page fetch blocked). Death tolls differ slightly between agencies and are provisional. Rain and warm-water areas and the landslide location on the map are approximate and illustrative.\n\n#climate #weather #elnino #ecuador #floods",
+  "tags": [
+   "climate",
+   "weather",
+   "extreme weather",
+   "news",
+   "El Niño",
+   "Ecuador",
+   "floods",
+   "landslide",
+   "San Vicente",
+   "Manabí",
+   "South America",
+   "mudslide"
+  ],
+  "cover": "f1:prefect +1"
+ },
+ "thumbnail": {
+  "at": "f1 +2.8",
+  "focus": [
+   -80.38,
+   -0.6
+  ],
+  "zoom": 1.3,
+  "number": "UP TO 12",
+  "numberColor": "danger",
+  "source": "SAN VICENTE · PREFECT VIA AFP · DEC 7",
+  "lines": [
+   [
+    "STILL MISSING",
+    "text"
+   ],
+   [
+    "AFTER THE MUD",
+    "accent"
+   ]
+  ]
+ }
+}
