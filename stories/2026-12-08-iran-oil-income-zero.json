@@ -1,0 +1,564 @@
+{
+ "id": "2026-12-08-iran-oil-income-zero",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Iran's oil income could hit zero this month. Does Washington still want a deal?"
+  },
+  {
+   "id": "f1",
+   "text": "Zero by the end of December. That's the forecast of US Treasury Secretary Scott Bessent, the first time in forty-seven years, he says. CIA Director John Ratcliffe made the same call on Saturday. Iran has not confirmed it."
+  },
+  {
+   "id": "f2",
+   "text": "The tool is a US naval blockade of Iranian ports. Central Command says a US aircraft disabled the gas tanker Fogas in the Gulf of Oman on Sunday, after its crew ignored warnings. Since July, it says, seven ships were disabled and one hundred sixty-six turned back."
+  },
+  {
+   "id": "f3",
+   "text": "And the deal? President Trump said on Monday that Washington doesn't need to deal with Iran anymore. Foreign Minister Abbas Araghchi says Tehran wants a deal that ensures real peace, but is more prepared than ever to fight back."
+  },
+  {
+   "id": "cta",
+   "text": "Will Washington and Tehran sign a deal before spring? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE FORECAST",
+   "seg": "f1",
+   "color": "oil"
+  },
+  {
+   "n": "02",
+   "name": "THE BLOCKADE",
+   "seg": "f2",
+   "color": "info"
+  },
+  {
+   "n": "03",
+   "name": "THE DEAL?",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "violet"
+  }
+ ],
+ "thumbnail": {
+  "at": "f1:forecast -0.3",
+  "focus": [
+   50.32,
+   29.24
+  ],
+  "zoom": 1.25,
+  "number": "0",
+  "numberColor": "danger",
+  "lines": [
+   [
+    "FOR TEHRAN",
+    "text"
+   ],
+   [
+    "BY DEC 31?",
+    "accent"
+   ]
+  ],
+  "source": "U.S. FORECAST · BESSENT, RATCLIFFE · DEC 5–7"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": 45,
+     "lat": 28,
+     "R": 420
+    },
+    {
+     "at": 3.6,
+     "lon": 51.5,
+     "lat": 28.2,
+     "R": 640
+    }
+   ],
+   "chip": {
+    "text": "IRAN · DEC 8, 2026",
+    "at": 0.25
+   },
+   "highlights": [
+    {
+     "iso": "IRN",
+     "color": "oil",
+     "at": "hook:oil",
+     "alpha": 0.45
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      50.32,
+      29.24
+     ],
+     "color": "oil",
+     "at": "hook:income",
+     "label": "KHARG ISLAND",
+     "sub": "IRAN'S MAIN OIL TERMINAL",
+     "dx": -170,
+     "dy": -120,
+     "big": true
+    }
+   ],
+   "headline": {
+    "at": "hook:income",
+    "lines": [
+     [
+      "IRAN'S OIL INCOME",
+      "text",
+      88
+     ],
+     [
+      "ZERO?",
+      "danger",
+      130
+     ]
+    ]
+   },
+   "card": {
+    "at": "hook:Does",
+    "icon": "money",
+    "iconColor": "oil",
+    "color": "oil",
+    "kicker": "U.S. BLOCKADE SINCE JULY",
+    "title": "STILL A DEAL?",
+    "reticle": true
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "cta -0.1",
+   "center": [
+    54.5,
+    26.8
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": 51.5,
+     "lat": 28.2,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0
+    },
+    {
+     "at": "f1 +0.3",
+     "lon": 50.6,
+     "lat": 28.9,
+     "dist": 14,
+     "pitch": 50,
+     "yaw": -6,
+     "oy": 190
+    },
+    {
+     "at": "f1:CIA",
+     "lon": 52.5,
+     "lat": 27.6,
+     "dist": 40,
+     "pitch": 44,
+     "yaw": 0,
+     "oy": 210
+    },
+    {
+     "at": "f2 +0.2",
+     "lon": 57.6,
+     "lat": 25.6,
+     "dist": 34,
+     "pitch": 46,
+     "yaw": 4,
+     "oy": 200
+    },
+    {
+     "at": "f2:aircraft",
+     "lon": 58.3,
+     "lat": 25.0,
+     "dist": 13,
+     "pitch": 52,
+     "yaw": 8,
+     "oy": 190
+    },
+    {
+     "at": "f2:Since",
+     "lon": 57.8,
+     "lat": 25.4,
+     "dist": 30,
+     "pitch": 46,
+     "yaw": 0,
+     "oy": 210
+    },
+    {
+     "at": "f3 +0.2",
+     "lon": 54.0,
+     "lat": 28.5,
+     "dist": 80,
+     "pitch": 36,
+     "yaw": -4,
+     "oy": 220
+    },
+    {
+     "at": "f3:Foreign",
+     "lon": 52.5,
+     "lat": 31.5,
+     "dist": 55,
+     "pitch": 42,
+     "yaw": 2,
+     "oy": 210
+    },
+    {
+     "at": "cta",
+     "lon": 54.0,
+     "lat": 28.0,
+     "dist": 70,
+     "pitch": 38,
+     "yaw": 0,
+     "oy": 210
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "IRN",
+     "color": "oil",
+     "alpha": 0.5,
+     "fill": 0.06,
+     "at": "f1"
+    },
+    {
+     "kind": "tint",
+     "iso": "OMN",
+     "color": "neutral",
+     "alpha": 0.3,
+     "fill": 0.03,
+     "at": "f2"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      50.32,
+      29.24
+     ],
+     "style": "pulse",
+     "color": "oil",
+     "at": "f1 +0.2",
+     "until": "f2 -0.2",
+     "label": {
+      "text": "KHARG ISLAND",
+      "sub": "IRAN'S MAIN OIL EXPORT TERMINAL",
+      "dx": -150,
+      "dy": -150
+     }
+    },
+    {
+     "kind": "barrier",
+     "path": [
+      [
+       56.9,
+       24.2
+      ],
+      [
+       57.9,
+       24.9
+      ],
+      [
+       58.8,
+       25.6
+      ]
+     ],
+     "text": "U.S. BLOCKADE",
+     "sub": "OF IRANIAN PORTS · SINCE JULY",
+     "stampLoc": [
+      59.0,
+      24.2
+     ],
+     "stampUntil": "f2:aircraft -0.2",
+     "at": "f2",
+     "until": "cta -0.2"
+    },
+    {
+     "kind": "movers",
+     "path": [
+      [
+       56.4,
+       26.8
+      ],
+      [
+       57.2,
+       25.8
+      ],
+      [
+       57.9,
+       24.95
+      ]
+     ],
+     "icon": "ship",
+     "count": 3,
+     "speed": 0.07,
+     "spacing": 0.25,
+     "blockAt": 0.95,
+     "at": "f2",
+     "until": "f3 -0.2"
+    },
+    {
+     "kind": "arc",
+     "from": [
+      60.2,
+      23.4
+     ],
+     "to": [
+      58.4,
+      24.85
+     ],
+     "color": "info",
+     "height": 0.2,
+     "width": 4,
+     "at": "f2:aircraft",
+     "until": "f2:Since -0.2"
+    },
+    {
+     "kind": "marker",
+     "loc": [
+      58.4,
+      24.85
+     ],
+     "style": "x",
+     "color": "danger",
+     "at": "f2:disabled",
+     "until": "f3 -0.2",
+     "label": {
+      "text": "M/T FOGAS",
+      "sub": "GAS TANKER · DISABLED · AREA APPROX.",
+      "dx": 150,
+      "dy": 150,
+      "until": "f2:Since -0.2"
+     }
+    },
+    {
+     "kind": "stamp",
+     "text": "WARNINGS IGNORED",
+     "icon": "x",
+     "color": "danger",
+     "screen": [
+      540,
+      430
+     ],
+     "at": "f2:ignored",
+     "until": "f2:Since -0.2",
+     "note": "PER U.S. CENTRAL COMMAND"
+    },
+    {
+     "kind": "card",
+     "screen": [
+      90,
+      330,
+      700
+     ],
+     "title": "SINCE JULY",
+     "badge": "PER CENTCOM",
+     "color": "info",
+     "at": "f2:Since",
+     "until": "f3 -0.2",
+     "rows": [
+      {
+       "icon": "x",
+       "text": "7 SHIPS DISABLED",
+       "at": "f2:seven"
+      },
+      {
+       "icon": "ship",
+       "text": "166 SHIPS TURNED BACK",
+       "at": "f2:hundred"
+      }
+     ]
+    },
+    {
+     "kind": "callout",
+     "loc": [
+      52.5,
+      31.5
+     ],
+     "place": "WASHINGTON",
+     "icon": "flag",
+     "screen": [
+      800,
+      360
+     ],
+     "at": "f3:Trump",
+     "until": "f3:Foreign -0.2"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      600
+     ],
+     "kicker": "PRESIDENT TRUMP · DEC 7",
+     "text": "WASHINGTON DOESN'T NEED TO DEAL WITH IRAN ANYMORE",
+     "color": "info",
+     "at": "f3:Trump",
+     "until": "f3:Foreign -0.2"
+    },
+    {
+     "kind": "marker",
+     "loc": "Tehran",
+     "style": "pulse",
+     "color": "oil",
+     "at": "f3:Foreign",
+     "until": "cta -0.2",
+     "label": {
+      "text": "TEHRAN",
+      "dx": -140,
+      "dy": 140
+     }
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      640
+     ],
+     "kicker": "IRAN'S FM ABBAS ARAGHCHI",
+     "text": "WANTS A DEAL THAT ENSURES REAL PEACE",
+     "color": "oil",
+     "at": "f3:Foreign",
+     "until": "f3:prepared -0.2"
+    },
+    {
+     "kind": "stamp",
+     "text": "READY TO FIGHT BACK",
+     "icon": "shield",
+     "color": "danger",
+     "screen": [
+      540,
+      430
+     ],
+     "at": "f3:prepared",
+     "until": "cta -0.2",
+     "note": "\"MORE PREPARED THAN EVER\" · ARAGHCHI"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "from": "f1:forecast -0.1",
+   "to": "f1$ +0.1",
+   "label": "IRAN'S OIL INCOME",
+   "color": "oil",
+   "items": [
+    {
+     "date": "DEC 5",
+     "title": "CIA DIRECTOR RATCLIFFE",
+     "sub": "ZERO BY END OF DECEMBER",
+     "color": "info",
+     "at": "f1:forecast +0.3"
+    },
+    {
+     "date": "DEC 7",
+     "title": "TREASURY SEC. BESSENT",
+     "sub": "\"FIRST TIME IN 47 YEARS\"",
+     "color": "info",
+     "at": "f1:Bessent"
+    },
+    {
+     "date": "DEC 31",
+     "title": "ZERO?",
+     "sub": "U.S. FORECAST · IRAN HAS NOT CONFIRMED",
+     "color": "danger",
+     "big": true,
+     "at": "f1:Iran"
+    }
+   ],
+   "source": "BESSENT ON X · RATCLIFFE VIA TIMES OF ISRAEL, EJP"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.4",
+     "lon": 54,
+     "lat": 28,
+     "R": 900
+    },
+    {
+     "at": "cta +1",
+     "lon": 52,
+     "lat": 27,
+     "R": 600
+    },
+    {
+     "at": "end",
+     "lon": 52,
+     "lat": 27,
+     "R": 600
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "IRN",
+     "color": "oil",
+     "alpha": 0.45
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      58.4,
+      24.85
+     ],
+     "color": "danger"
+    }
+   ],
+   "lines": [
+    [
+     "A DEAL",
+     "text"
+    ],
+    [
+     "BEFORE SPRING?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "TIMES OF ISRAEL, AL JAZEERA, JERUSALEM POST, CENTCOM VIA AP/OILPRICE, SHIP & BUNKER, TRIBUNE",
+    "DEC 8, 2026 · LOCATIONS APPROX. · ARC ILLUSTRATIVE"
+   ]
+  }
+ ],
+ "upload": {
+  "title": "Iran's Oil Income to Hit Zero? Trump Says No Deal Needed #shorts",
+  "description": "U.S. Treasury Secretary Scott Bessent wrote on X on December 7, 2026 that Iran will lose all of its oil income by the end of the month, for the first time in 47 years; CIA Director John Ratcliffe made a similar forecast on Saturday, December 5, according to reports. Iran has not confirmed these U.S. forecasts. Analysts at Kpler had earlier said Iran's crude revenue would dry up around mid-December because payments lag deliveries, while noting that smaller volumes can still move overland. U.S. Central Command (CENTCOM) says a U.S. aircraft disabled the Angola-flagged LPG tanker M/T Fogas in the Gulf of Oman late Sunday, December 6, after its crew repeatedly ignored directions while trying to get past the U.S. naval blockade of Iranian ports; no injuries were reported. CENTCOM says that since July U.S. forces have disabled seven vessels and turned back 166. On Monday, December 7, President Trump told reporters that Iran has \"no oil\" and that Washington doesn't need to deal with Iran anymore, without saying whether military operations would end. Iran's Foreign Minister Abbas Araghchi said Tehran wants a deal that ensures real peace, and that Iran is more prepared than ever to fight back. The exact position of the Fogas strike was not disclosed; map positions are approximate and the arc is illustrative.\n\nSources:\nTimes of Israel live blog, Dec 8, 2026: Iran 'will lose all oil income by end of month,' says US Treasury Secretary Bessent\nScott Bessent on X, Dec 7, 2026\nThe Tribune (ANI), Dec 7, 2026: Iran will lose all oil income by end of month, says US Treasury secy Bessent\nEJP, Dec 2026: CIA director: Iran will have no oil income by month's end\nAl Jazeera live blog, Dec 8, 2026: Iran war live: Trump says US 'doesn't need to deal with' Tehran anymore\nThe Jerusalem Post, Dec 7, 2026: Trump says US no longer needs to 'deal with Iran,' stops short of declaring end to campaign\nOilPrice.com, Dec 7, 2026: U.S. Strikes Tanker Trying to Breach Blockade Against Iran\nShip & Bunker, Dec 7, 2026: US Forces Disable LPG Tanker in Gulf of Oman Over Iran Blockade Violation\nYahoo News, Dec 7, 2026: US strikes Iran-linked tanker in Gulf of Oman as crew repeatedly ignores blockade warnings\nThe Brief, Dec 7, 2026: Iran's Foreign Minister Says Tehran Wants a Deal That \"Ensures Real Peace\"\nKpler, Oct 22, 2026: Iran's oil on water outside the blockade zone hits zero",
+  "tags": [
+   "Iran",
+   "oil",
+   "blockade",
+   "Strait of Hormuz",
+   "Gulf of Oman",
+   "Trump",
+   "Bessent",
+   "Araghchi",
+   "CENTCOM",
+   "Iran war",
+   "sanctions",
+   "geopolitics",
+   "news",
+   "shorts"
+  ],
+  "cover": "f1:forecast -0.3"
+ }
+}
