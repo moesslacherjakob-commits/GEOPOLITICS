@@ -4,7 +4,6 @@ Evergreen questions behind the news. Pick one that ties to this week's headlines
 
 ## Open
 - Lebanon after the war: can Hezbollah really be disarmed? (from the 2026-12-02 explainer)
-- The Baltic border: why Estonia, Latvia and Finland are closing their doors to Russia
 - Bab al-Mandab and Suez: the Red Sea route explained
 - How sanctions on oil actually work (price caps, shadow fleets, who pays)
 - Taiwan Strait: why the world's chips depend on 130 kilometres of water
@@ -25,3 +24,4 @@ Evergreen questions behind the news. Pick one that ties to this week's headlines
 - 2026-11-18: Why Ukraine keeps hitting the Kerch Bridge to Crimea (used)
 - 2026-11-25: NATO Article 5: what "an attack on one is an attack on all" really obliges (used)
 - 2026-12-02: Iran's "axis of resistance": who belongs, how it broke, who still fights (used)
+- 2026-12-09: The Baltic border: why Finland and Estonia closed their doors to Russia (used)
