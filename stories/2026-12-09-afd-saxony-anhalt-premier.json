@@ -1,0 +1,441 @@
+{
+ "id": "2026-12-09-afd-saxony-anhalt-premier",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "Germany's far right now governs a state. First since the Nazi era. Who helped?"
+  },
+  {
+   "id": "f1",
+   "text": "Saxony-Anhalt, in eastern Germany. On Tuesday its parliament elected Ulrich Siegmund of the AfD as state premier. Germany's domestic intelligence agency classifies his state branch as proven right-wing extremist. All other major parties had ruled out a coalition."
+  },
+  {
+   "id": "f2",
+   "text": "So how did he win? The AfD holds thirty-nine of eighty-three seats. Siegmund fell one vote short in the first round, then got forty-four in the second. That means, AP reports, five lawmakers from other parties backed him. The ballot was secret, so nobody knows who."
+  },
+  {
+   "id": "f3",
+   "text": "Chancellor Friedrich Merz called it a profound turning point, but said Germany's institutions can defend themselves. In the chamber, some lawmakers turned their backs. Outside parliament in Magdeburg, more than a thousand people protested."
+  },
+  {
+   "id": "cta",
+   "text": "Will Siegmund's government last a full term? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE VOTE",
+   "seg": "f1",
+   "color": "danger"
+  },
+  {
+   "n": "02",
+   "name": "THE MATH",
+   "seg": "f2",
+   "color": "info"
+  },
+  {
+   "n": "03",
+   "name": "THE REACTION",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "violet"
+  }
+ ],
+ "thumbnail": {
+  "at": "f1:premier",
+  "focus": "Magdeburg",
+  "zoom": 1.3,
+  "number": "44",
+  "numberColor": "danger",
+  "lines": [
+   [
+    "SECRET BALLOT",
+    "text"
+   ],
+   [
+    "5 FROM OUTSIDE?",
+    "accent"
+   ]
+  ],
+  "source": "VOTES FOR SIEGMUND · AFD HAS 39 SEATS · AP · DEC 8"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": 5,
+     "lat": 47,
+     "R": 400
+    },
+    {
+     "at": 3.4,
+     "lon": 11.6,
+     "lat": 52.0,
+     "R": 660
+    }
+   ],
+   "chip": {
+    "text": "GERMANY · DEC 8, 2026",
+    "at": 0.25
+   },
+   "highlights": [
+    {
+     "iso": "DEU",
+     "color": "danger",
+     "at": "hook:far",
+     "alpha": 0.45
+    }
+   ],
+   "markers": [
+    {
+     "loc": "Magdeburg",
+     "color": "danger",
+     "at": "hook:governs",
+     "label": "MAGDEBURG",
+     "sub": "SAXONY-ANHALT",
+     "dx": -170,
+     "dy": -110,
+     "big": true
+    }
+   ],
+   "headline": {
+    "at": "hook:far",
+    "lines": [
+     [
+      "FAR RIGHT",
+      "text",
+      100
+     ],
+     [
+      "IN POWER",
+      "danger",
+      124
+     ]
+    ]
+   },
+   "card": {
+    "at": "hook:Who",
+    "icon": "people",
+    "iconColor": "danger",
+    "color": "danger",
+    "kicker": "FIRST SINCE THE NAZI ERA",
+    "title": "WHO HELPED?",
+    "reticle": true
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "cta -0.1",
+   "center": [
+    11.5,
+    51.5
+   ],
+   "detail": [
+    "DEU"
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": 11.6,
+     "lat": 52.0,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0
+    },
+    {
+     "at": "f1 +0.3",
+     "lon": 11.7,
+     "lat": 51.95,
+     "dist": 9,
+     "pitch": 48,
+     "yaw": -6,
+     "oy": 190
+    },
+    {
+     "at": "f1:intelligence",
+     "lon": 10.8,
+     "lat": 51.3,
+     "dist": 17,
+     "pitch": 42,
+     "yaw": 0,
+     "oy": 210
+    },
+    {
+     "at": "f2 +0.2",
+     "lon": 11.63,
+     "lat": 52.13,
+     "dist": 6,
+     "pitch": 52,
+     "yaw": 6,
+     "oy": 190
+    },
+    {
+     "at": "f3 +0.2",
+     "lon": 11.8,
+     "lat": 52.3,
+     "dist": 14,
+     "pitch": 40,
+     "yaw": -4,
+     "oy": 210
+    },
+    {
+     "at": "f3:Outside",
+     "lon": 11.63,
+     "lat": 52.13,
+     "dist": 5,
+     "pitch": 54,
+     "yaw": 4,
+     "oy": 190
+    },
+    {
+     "at": "cta",
+     "lon": 10.8,
+     "lat": 51.3,
+     "dist": 20,
+     "pitch": 38,
+     "yaw": 0,
+     "oy": 210
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "DEU",
+     "color": "neutral",
+     "alpha": 0.35,
+     "fill": 0.03,
+     "at": "f1"
+    },
+    {
+     "kind": "extrude",
+     "iso": "DE-ST",
+     "color": "danger",
+     "height": 0.5,
+     "at": "f1 +0.2"
+    },
+    {
+     "kind": "marker",
+     "loc": "Magdeburg",
+     "style": "pulse",
+     "color": "danger",
+     "at": "f1:parliament",
+     "label": {
+      "text": "MAGDEBURG",
+      "sub": "STATE PARLIAMENT",
+      "dx": 150,
+      "dy": -150
+     }
+    },
+    {
+     "kind": "card",
+     "screen": [
+      90,
+      330,
+      760
+     ],
+     "title": "ULRICH SIEGMUND · AFD",
+     "badge": "DEC 8",
+     "color": "danger",
+     "at": "f1:elected",
+     "until": "f2 -0.2",
+     "rows": [
+      {
+       "icon": "flag",
+       "text": "ELECTED STATE PREMIER",
+       "at": "f1:premier"
+      },
+      {
+       "icon": "eye",
+       "text": "STATE BRANCH: \"PROVEN RIGHT-WING EXTREMIST\"",
+       "at": "f1:classifies"
+      },
+      {
+       "icon": "x",
+       "text": "NO COALITION PARTNER",
+       "at": "f1:ruled"
+      }
+     ]
+    },
+    {
+     "kind": "stamp",
+     "text": "SECRET BALLOT",
+     "icon": "eye",
+     "color": "danger",
+     "screen": [
+      540,
+      430
+     ],
+     "at": "f2:secret",
+     "until": "f3 -0.2",
+     "note": "DEFECTORS UNKNOWN"
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      330,
+      640
+     ],
+     "kicker": "CHANCELLOR FRIEDRICH MERZ",
+     "text": "A PROFOUND TURNING POINT",
+     "color": "violet",
+     "at": "f3:Chancellor",
+     "until": "f3:chamber -0.2"
+    },
+    {
+     "kind": "callout",
+     "loc": "Magdeburg",
+     "place": "BERLIN",
+     "icon": "flag",
+     "screen": [
+      800,
+      360
+     ],
+     "at": "f3:Chancellor",
+     "until": "f3:chamber -0.2"
+    },
+    {
+     "kind": "card",
+     "screen": [
+      90,
+      330,
+      700
+     ],
+     "title": "MAGDEBURG · DEC 8",
+     "badge": "PER AP",
+     "color": "violet",
+     "at": "f3:chamber",
+     "until": "cta -0.2",
+     "rows": [
+      {
+       "icon": "people",
+       "text": "LAWMAKERS TURNED THEIR BACKS",
+       "at": "f3:turned"
+      },
+      {
+       "icon": "flag",
+       "text": "1,000+ PROTESTERS OUTSIDE",
+       "at": "f3:thousand"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "from": "f2:AfD -0.1",
+   "to": "f2:secret -0.15",
+   "label": "SAXONY-ANHALT PARLIAMENT",
+   "sublabel": "83 SEATS · 42 NEEDED · AP: 5 VOTES FROM OTHER PARTIES",
+   "color": "info",
+   "bars": [
+    {
+     "label": "AFD SEATS",
+     "value": 39,
+     "display": "39",
+     "color": "neutral",
+     "at": "f2:thirty-nine",
+     "dur": 1.0
+    },
+    {
+     "label": "ROUND 1",
+     "value": 41,
+     "display": "41",
+     "color": "info",
+     "at": "f2:short",
+     "dur": 1.0
+    },
+    {
+     "label": "ROUND 2",
+     "value": 44,
+     "display": "44",
+     "color": "danger",
+     "at": "f2:forty-four",
+     "dur": 1.0
+    }
+   ],
+   "source": "AP VIA ABC NEWS, CBC, NPR · AL JAZEERA"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.4",
+     "lon": 11,
+     "lat": 51.5,
+     "R": 900
+    },
+    {
+     "at": "cta +1",
+     "lon": 11.6,
+     "lat": 52,
+     "R": 640
+    },
+    {
+     "at": "end",
+     "lon": 11.6,
+     "lat": 52,
+     "R": 640
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "DEU",
+     "color": "danger",
+     "alpha": 0.4
+    }
+   ],
+   "markers": [
+    {
+     "loc": "Magdeburg",
+     "color": "danger"
+    }
+   ],
+   "lines": [
+    [
+     "A FULL TERM",
+     "text"
+    ],
+    [
+     "FOR THE AFD?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "AP VIA ABC NEWS/CBC/NPR, AL JAZEERA, WASHINGTON POST,",
+    "ITV, ISRAEL HAYOM · DEC 8–9, 2026"
+   ]
+  }
+ ],
+ "upload": {
+  "title": "Far Right Takes a German State. Who Voted for Them? #shorts",
+  "description": "On Tuesday, December 8, 2026, the state parliament of Saxony-Anhalt in Magdeburg elected Ulrich Siegmund of the Alternative for Germany (AfD) as state premier, the first time a far-right party leads a German state government since the Nazi era, according to AP and other outlets. Germany's domestic intelligence agency classifies the AfD's Saxony-Anhalt branch as \"proven right-wing extremist\", and all other major parties had ruled out a coalition with it. The AfD holds 39 of the parliament's 83 seats. Siegmund fell one vote short of the required majority in the first round and received 44 votes in the second, two more than the 42 needed. According to AP, that means five lawmakers from other parties backed him; the ballot was secret, so it is not known who they are. Chancellor Friedrich Merz called the result a \"profound turning point\" for Germany and said he believes the country's institutions can defend themselves. Some lawmakers turned their backs during the swearing-in, and more than 1,000 people protested outside the parliament (estimates range up to more than 2,000). Map positions are approximate.\n\nSources:\nAP via ABC News, Dec 8, 2026: A far-right party will lead a German state for the first time since the Nazi era\nCBC News, Dec 8, 2026: Germany's far-right AfD party to govern for first time, in Saxony-Anhalt state\nNPR, Dec 8, 2026: A far-right party will lead a German state for the first time since the Nazi era\nAl Jazeera, Dec 8, 2026: Germany's AfD to lead first far-right state government since World War II\nThe Washington Post, Dec 8, 2026: In far-right breakthrough, Germany's AfD wins control of a regional government\nITV News, Dec 2026: Merz calls far-right vote 'a profound turning point' for Germany after AfD win\nIsrael Hayom, Dec 8, 2026: AfD's Ulrich Siegmund wins Saxony-Anhalt premiership\nAnadolu Agency, Dec 8, 2026: Germany's AfD wins first-ever state premiership as Siegmund takes Saxony-Anhalt",
+  "tags": [
+   "Germany",
+   "AfD",
+   "Saxony-Anhalt",
+   "Ulrich Siegmund",
+   "Magdeburg",
+   "far right",
+   "Merz",
+   "firewall",
+   "Europe",
+   "German politics",
+   "geopolitics",
+   "news",
+   "shorts"
+  ],
+  "cover": "f1:Siegmund"
+ }
+}
