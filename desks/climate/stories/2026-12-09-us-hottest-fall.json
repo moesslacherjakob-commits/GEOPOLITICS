@@ -1,0 +1,714 @@
+{
+ "id": "2026-12-09-us-hottest-fall",
+ "lang": "en",
+ "script": [
+  {
+   "id": "hook",
+   "text": "America's hottest fall on record. Twenty-one states set or tied records. What's behind it?"
+  },
+  {
+   "id": "f1",
+   "text": "Fifty-eight point three degrees Fahrenheit. That was the Lower forty-eight's average from September to November, NOAA says. The warmest fall in a hundred and thirty-two years of records, beating two thousand sixteen by seven tenths of a degree."
+  },
+  {
+   "id": "f2",
+   "text": "Twenty-one states set or tied their own fall heat records, ABC News reports. The Northeast had its warmest November ever. But out West, Arizona, New Mexico, Utah and Colorado, taken together, had their wettest fall on record, NOAA says."
+  },
+  {
+   "id": "f3",
+   "text": "What's behind it? NOAA points in part to a very strong El Niño. And the year isn't done. January to November ran about one degree warmer than the record set in twenty twenty-four, reports say. Yale Climate Connections calls a record year nearly certain."
+  },
+  {
+   "id": "cta",
+   "text": "Will twenty twenty-six end as America's warmest year on record? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE RECORD",
+   "seg": "f1",
+   "color": "danger"
+  },
+  {
+   "n": "02",
+   "name": "THE MAP",
+   "seg": "f2",
+   "color": "accent"
+  },
+  {
+   "n": "03",
+   "name": "THE REASON",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "heat"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": -60,
+     "lat": 20,
+     "R": 400
+    },
+    {
+     "at": 3.6,
+     "lon": -97,
+     "lat": 38,
+     "R": 480
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "USA",
+     "color": "heat",
+     "alpha": 0.35,
+     "at": 0.4
+    }
+   ],
+   "chip": {
+    "text": "NOAA · SEP–NOV 2026",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "headline": {
+    "at": "hook:fall",
+    "lines": [
+     [
+      "HOTTEST FALL",
+      "text",
+      120
+     ],
+     [
+      "ON RECORD",
+      "danger",
+      120
+     ]
+    ]
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "f1:Fahrenheit +0.1",
+   "center": [
+    -97,
+    38
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": -97,
+     "lat": 38,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0,
+     "oy": 0
+    },
+    {
+     "at": "f1:Fahrenheit +0.1",
+     "lon": -97,
+     "lat": 37,
+     "dist": 48,
+     "pitch": 35,
+     "yaw": 0,
+     "oy": 160
+    }
+   ],
+   "layers": [
+    {
+     "kind": "field",
+     "at": "hook$ +0.3",
+     "palette": "heat",
+     "alpha": 0.8,
+     "grow": 1.4,
+     "clip": "USA",
+     "blobs": [
+      {
+       "loc": [
+        -97,
+        38
+       ],
+       "r": 14,
+       "v": 0.85
+      },
+      {
+       "loc": [
+        -80,
+        40
+       ],
+       "r": 8,
+       "v": 0.9
+      },
+      {
+       "loc": [
+        -110,
+        40
+       ],
+       "r": 9,
+       "v": 0.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "from": "f1:Fahrenheit +0.1",
+   "to": "f1$ +0.3",
+   "label": "WARMEST FALLS · LOWER 48",
+   "sublabel": "SEP–NOV AVG · +4.7°F VS 20TH-CENTURY AVG",
+   "bars": [
+    {
+     "label": "2016",
+     "value": 57.6,
+     "display": "57.6°F",
+     "color": "neutral",
+     "at": "f1:warmest"
+    },
+    {
+     "label": "2026",
+     "value": 58.3,
+     "display": "58.3°F",
+     "color": "danger",
+     "at": "f1:Fahrenheit +0.4"
+    }
+   ],
+   "source": "SOURCE: NOAA NCEI · RECORDS SINCE 1895"
+  },
+  {
+   "type": "map",
+   "from": "f1$ +0.3",
+   "to": "f3 -0.05",
+   "center": [
+    -97,
+    38
+   ],
+   "detail": [
+    "USA"
+   ],
+   "camera": [
+    {
+     "at": "f1$ +0.3",
+     "lon": -97,
+     "lat": 38,
+     "dist": 46,
+     "pitch": 30,
+     "yaw": 0,
+     "oy": 160
+    },
+    {
+     "at": "f2:Northeast -0.2",
+     "lon": -75,
+     "lat": 42,
+     "dist": 22,
+     "pitch": 42,
+     "yaw": -8,
+     "oy": 170
+    },
+    {
+     "at": "f2:November +0.3",
+     "lon": -75,
+     "lat": 42,
+     "dist": 20,
+     "pitch": 44,
+     "yaw": -4,
+     "oy": 170
+    },
+    {
+     "at": "f2:West",
+     "lon": -109,
+     "lat": 37,
+     "dist": 24,
+     "pitch": 42,
+     "yaw": 6,
+     "oy": 170
+    },
+    {
+     "at": "f3 -0.05",
+     "lon": -109,
+     "lat": 37,
+     "dist": 22,
+     "pitch": 45,
+     "yaw": 10,
+     "oy": 170
+    }
+   ],
+   "layers": [
+    {
+     "kind": "field",
+     "at": "f1$ +0.3",
+     "until": "f2:West",
+     "palette": "heat",
+     "alpha": 0.7,
+     "grow": 1.2,
+     "clip": "USA",
+     "blobs": [
+      {
+       "loc": [
+        -90,
+        37
+       ],
+       "r": 13,
+       "v": 0.85
+      },
+      {
+       "loc": [
+        -76,
+        42
+       ],
+       "r": 7,
+       "v": 0.95
+      },
+      {
+       "loc": [
+        -100,
+        33
+       ],
+       "r": 8,
+       "v": 0.8
+      }
+     ]
+    },
+    {
+     "kind": "stamp",
+     "text": "21 STATES",
+     "icon": "thermo",
+     "color": "danger",
+     "screen": [
+      540,
+      420
+     ],
+     "note": "SET OR TIED FALL RECORDS · PER ABC NEWS",
+     "at": "f2 +0.2",
+     "until": "f2:Northeast -0.3"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-CT",
+     "color": "danger",
+     "alpha": 0.45,
+     "at": "f2:Northeast",
+     "until": "f2:West"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-DE",
+     "color": "danger",
+     "alpha": 0.45,
+     "at": "f2:Northeast",
+     "until": "f2:West"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-ME",
+     "color": "danger",
+     "alpha": 0.45,
+     "at": "f2:Northeast",
+     "until": "f2:West"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-MD",
+     "color": "danger",
+     "alpha": 0.45,
+     "at": "f2:Northeast",
+     "until": "f2:West"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-MA",
+     "color": "danger",
+     "alpha": 0.45,
+     "at": "f2:Northeast",
+     "until": "f2:West"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-NH",
+     "color": "danger",
+     "alpha": 0.45,
+     "at": "f2:Northeast",
+     "until": "f2:West"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-NJ",
+     "color": "danger",
+     "alpha": 0.45,
+     "at": "f2:Northeast",
+     "until": "f2:West"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-NY",
+     "color": "danger",
+     "alpha": 0.45,
+     "at": "f2:Northeast",
+     "until": "f2:West"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-PA",
+     "color": "danger",
+     "alpha": 0.45,
+     "at": "f2:Northeast",
+     "until": "f2:West"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-RI",
+     "color": "danger",
+     "alpha": 0.45,
+     "at": "f2:Northeast",
+     "until": "f2:West"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-VT",
+     "color": "danger",
+     "alpha": 0.45,
+     "at": "f2:Northeast",
+     "until": "f2:West"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-WV",
+     "color": "danger",
+     "alpha": 0.45,
+     "at": "f2:Northeast",
+     "until": "f2:West"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -75.5,
+      42.8
+     ],
+     "text": "WARMEST NOVEMBER",
+     "sub": "NORTHEAST · PER NOAA",
+     "color": "danger",
+     "dx": -330,
+     "dy": -230,
+     "at": "f2:November -0.3",
+     "until": "f2:West"
+    },
+    {
+     "kind": "field",
+     "at": "f2:West",
+     "until": "f3 -0.05",
+     "palette": "rain",
+     "alpha": 0.85,
+     "grow": 1.4,
+     "clip": [
+      "US-AZ",
+      "US-NM",
+      "US-UT",
+      "US-CO"
+     ],
+     "blobs": [
+      {
+       "loc": [
+        -111.5,
+        34.5
+       ],
+       "r": 3,
+       "v": 0.9
+      },
+      {
+       "loc": [
+        -106,
+        34.5
+       ],
+       "r": 3,
+       "v": 0.85
+      },
+      {
+       "loc": [
+        -111.5,
+        39.5
+       ],
+       "r": 3,
+       "v": 0.8
+      },
+      {
+       "loc": [
+        -105.5,
+        39
+       ],
+       "r": 3,
+       "v": 0.8
+      }
+     ]
+    },
+    {
+     "kind": "tint",
+     "iso": "US-AZ",
+     "color": "info",
+     "alpha": 0.25,
+     "at": "f2:West",
+     "until": "f3 -0.05"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-NM",
+     "color": "info",
+     "alpha": 0.25,
+     "at": "f2:West",
+     "until": "f3 -0.05"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-UT",
+     "color": "info",
+     "alpha": 0.25,
+     "at": "f2:West",
+     "until": "f3 -0.05"
+    },
+    {
+     "kind": "tint",
+     "iso": "US-CO",
+     "color": "info",
+     "alpha": 0.25,
+     "at": "f2:West",
+     "until": "f3 -0.05"
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -108.5,
+      37
+     ],
+     "text": "WETTEST FALL ON RECORD",
+     "sub": "AZ · NM · UT · CO COMBINED · PER NOAA",
+     "color": "info",
+     "dx": -260,
+     "dy": -300,
+     "at": "f2:wettest -0.2",
+     "until": "f3 -0.05"
+    },
+    {
+     "kind": "note",
+     "text": "HEAT AND RAIN AREAS ILLUSTRATIVE · NOT A DATA MAP",
+     "y": 1170,
+     "at": "f1$ +0.3",
+     "until": "f3 -0.05"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "from": "f3 -0.05",
+   "to": "f3:January -0.1",
+   "center": [
+    -140,
+    0
+   ],
+   "camera": [
+    {
+     "at": "f3 -0.05",
+     "lon": -115,
+     "lat": 20,
+     "dist": 130,
+     "pitch": 15,
+     "yaw": 0,
+     "oy": 140
+    },
+    {
+     "at": "f3:El",
+     "lon": -130,
+     "lat": 5,
+     "dist": 150,
+     "pitch": 25,
+     "yaw": 0,
+     "oy": 140
+    },
+    {
+     "at": "f3:January -0.1",
+     "lon": -128,
+     "lat": 4,
+     "dist": 145,
+     "pitch": 28,
+     "yaw": 3,
+     "oy": 140
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "USA",
+     "color": "heat",
+     "alpha": 0.35,
+     "at": "f3 +0.1"
+    },
+    {
+     "kind": "field",
+     "at": "f3 +0.3",
+     "palette": "heat",
+     "alpha": 0.85,
+     "grow": 1.8,
+     "pulse": true,
+     "blobs": [
+      {
+       "loc": [
+        -110,
+        -1
+       ],
+       "r": 14,
+       "v": 1
+      },
+      {
+       "loc": [
+        -135,
+        0
+       ],
+       "r": 13,
+       "v": 0.9
+      },
+      {
+       "loc": [
+        -160,
+        0
+       ],
+       "r": 11,
+       "v": 0.7
+      }
+     ]
+    },
+    {
+     "kind": "tag",
+     "loc": [
+      -130,
+      0
+     ],
+     "text": "VERY STRONG EL NIÑO",
+     "sub": "A FACTOR, PER NOAA",
+     "color": "danger",
+     "dx": -60,
+     "dy": -260,
+     "at": "f3:El"
+    },
+    {
+     "kind": "note",
+     "text": "WARM AREA ILLUSTRATIVE · NOT A DATA MAP",
+     "y": 1170,
+     "at": "f3 +0.3"
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "from": "f3:January -0.1",
+   "to": "f3$ +0.3",
+   "items": [
+    {
+     "icon": "thermo",
+     "big": "≈ +1°F",
+     "text": "JAN–NOV 2026 VS RECORD PACE OF 2024 · REPORTS",
+     "color": "danger",
+     "at": "f3:January +0.2"
+    },
+    {
+     "icon": "check",
+     "big": "NEARLY CERTAIN",
+     "text": "RECORD U.S. YEAR · PER YALE CLIMATE CONNECTIONS",
+     "color": "accent",
+     "at": "f3:Yale"
+    }
+   ],
+   "source": "SOURCES: WEATHER.COM · YALE CLIMATE CONNECTIONS"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "lines": [
+    [
+     "LOWER 48: HOTTEST FALL ON RECORD",
+     "text"
+    ],
+    [
+     "A RECORD YEAR TOO?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "NOAA NCEI · ABC NEWS · WEATHER.COM · YALE CLIMATE CONNECTIONS",
+    "DEC 7–8, 2026 · MAP AREAS ILLUSTRATIVE"
+   ],
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -120,
+     "lat": 20,
+     "R": 640
+    },
+    {
+     "at": "cta +1",
+     "lon": -97,
+     "lat": 35,
+     "R": 600
+    },
+    {
+     "at": "end",
+     "lon": -97,
+     "lat": 35,
+     "R": 600
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "USA",
+     "color": "heat",
+     "alpha": 0.35
+    }
+   ]
+  }
+ ],
+ "upload": {
+  "title": "The U.S. Just Had Its Hottest Fall Since 1895 #shorts",
+  "description": "Meteorological fall 2026 (September–November) was the warmest on record for the contiguous U.S.: 58.3°F on average, 4.7°F above the 20th-century average and 0.7°F above the previous record set in 2016, in NOAA records going back 132 years. 21 states set or tied fall temperature records (ABC News), the Northeast had its warmest November on record, and Arizona, New Mexico, Utah and Colorado combined had their wettest fall on record (NOAA). NOAA points in part to a very strong El Niño. January–November ran about 1°F above 2024's record pace (reports); Yale Climate Connections calls a record U.S. year nearly certain, pending December.\n\nSources: NOAA National Centers for Environmental Information (November 2026 U.S. climate report); ABC News; weather.com; Yale Climate Connections — based on search-result excerpts (page fetch blocked). Map heat and rain areas are illustrative.\n\n#climate #weather #record #usa #elnino #noaa",
+  "tags": [
+   "climate",
+   "weather",
+   "extreme weather",
+   "news",
+   "NOAA",
+   "record heat",
+   "warmest fall",
+   "United States",
+   "El Niño",
+   "Southwest",
+   "Northeast",
+   "climate record"
+  ],
+  "cover": "f2:Northeast +0.5"
+ },
+ "thumbnail": {
+  "at": "f1:Fahrenheit -0.2",
+  "number": "58.3°F",
+  "numberColor": "danger",
+  "source": "LOWER 48 · SEP–NOV 2026 · PER NOAA",
+  "focus": [
+   -95,
+   38
+  ],
+  "lines": [
+   [
+    "21 STATES",
+    "text"
+   ],
+   [
+    "RECORD HEAT",
+    "accent"
+   ]
+  ],
+  "zoom": 1.1
+ }
+}
