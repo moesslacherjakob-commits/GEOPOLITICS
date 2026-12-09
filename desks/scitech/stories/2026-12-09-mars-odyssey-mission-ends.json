@@ -1,0 +1,296 @@
+{
+ "id": "2026-12-09-mars-odyssey-mission-ends",
+ "lang": "en",
+ "gap": 0.9,
+ "tail": 3.2,
+ "script": [
+  {
+   "id": "hook",
+   "text": "NASA's longest-serving Mars orbiter just ended its mission after twenty-five years. What stopped it?"
+  },
+  {
+   "id": "f1",
+   "text": "Mars Odyssey launched in April two thousand one and reached Mars that October. It was planned for just over two and a half years. It lasted about ten times longer, a record for any spacecraft at Mars."
+  },
+  {
+   "id": "f2",
+   "text": "The answer is steering. Odyssey needs at least three reaction wheels to point itself. One failed in twenty thirteen, another in early November. Engineers switched to thrusters. On December sixth, a pressure drop showed a day or two of fuel left. Final commands went up on December seventh."
+  },
+  {
+   "id": "f3",
+   "text": "Odyssey mapped chemical elements and minerals across Mars and hunted for water ice beneath the surface. It also relayed rover data. Reports say NASA is now down to one orbiter at Mars, the Mars Reconnaissance Orbiter."
+  },
+  {
+   "id": "cta",
+   "text": "Will NASA's last Mars orbiter keep working until a new one arrives? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE RECORD",
+   "seg": "f1",
+   "color": "accent"
+  },
+  {
+   "n": "02",
+   "name": "THE END",
+   "seg": "f2",
+   "color": "danger"
+  },
+  {
+   "n": "03",
+   "name": "THE LEGACY",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "ok"
+  }
+ ],
+ "upload": {
+  "title": "NASA Ends Mars Odyssey, Its Longest-Serving Mars Orbiter #shorts",
+  "description": "NASA announced on December 8, 2026 that its 2001 Mars Odyssey orbiter has ended its mission after about 25 years at Mars. Launched in April 2001 and in orbit since October 2001 on a mission planned for just over 2.5 years, Odyssey lost a second of its four reaction wheels in early November (at least three are needed to point the spacecraft); engineers steered with thrusters until a propellant-tank pressure drop on December 6 showed a day or two of fuel left, and the final end-of-mission commands were sent on December 7. Odyssey mapped chemical elements and minerals on Mars, searched for subsurface water ice and relayed rover data. Reports say NASA's orbital presence at Mars is now down to the Mars Reconnaissance Orbiter.\n\nSources: NASA (Mars blog, Dec 8, 2026, via coverage), Space.com, SpaceNews, SETI Institute, Starlust, Cosmic Herald, Orbital Wire, TechNewsReel.\n\n#science #space #NASA #Mars #MarsOdyssey",
+  "tags": [
+   "science",
+   "news",
+   "space",
+   "NASA",
+   "Mars",
+   "Mars Odyssey",
+   "JPL",
+   "orbiter",
+   "reaction wheel",
+   "water ice",
+   "Mars Reconnaissance Orbiter",
+   "Perseverance",
+   "end of mission"
+  ],
+  "cover": "f1:ten"
+ },
+ "thumbnail": {
+  "at": "hook:orbiter",
+  "focus": [
+   -118.17,
+   34.2
+  ],
+  "zoom": 1.25,
+  "number": "25 YEARS",
+  "numberColor": "accent",
+  "lines": [
+   [
+    "BUILT FOR 2.5",
+    "text"
+   ],
+   [
+    "WHAT STOPPED IT?",
+    "accent"
+   ]
+  ],
+  "source": "AT MARS · MISSION ENDED DEC 7 · PER NASA"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "f1 -0.1",
+   "view": [
+    {
+     "at": 0,
+     "lon": -110,
+     "lat": 30,
+     "R": 380
+    },
+    {
+     "at": 4.5,
+     "lon": -116,
+     "lat": 33,
+     "R": 600
+    }
+   ],
+   "chip": {
+    "text": "NASA · MARS ODYSSEY · MISSION ENDED",
+    "at": 0.25,
+    "color": "accent"
+   },
+   "markers": [
+    {
+     "loc": [
+      -118.17,
+      34.2
+     ],
+     "color": "accent",
+     "at": "hook:orbiter",
+     "label": "MISSION MANAGEMENT",
+     "sub": "NASA JPL · PASADENA",
+     "dx": -60,
+     "dy": 100,
+     "big": true
+    }
+   ],
+   "headline": {
+    "at": "hook:Mars",
+    "lines": [
+     [
+      "25 YEARS AT MARS",
+      "text",
+      84
+     ],
+     [
+      "WHAT STOPPED IT?",
+      "accent",
+      92
+     ]
+    ]
+   }
+  },
+  {
+   "type": "scale",
+   "from": "f1 -0.1",
+   "to": "f2 -0.1",
+   "label": "MARS ODYSSEY · PLANNED VS ACTUAL",
+   "sublabel": "YEARS IN MARS ORBIT · CIRCLE AREA TO SCALE",
+   "color": "accent",
+   "items": [
+    {
+     "name": "PLANNED",
+     "value": 2.5,
+     "display": "≈2.5 YRS",
+     "color": "neutral",
+     "at": "f1:launched"
+    },
+    {
+     "name": "ACTUAL · OCT 2001–DEC 2026",
+     "value": 25,
+     "display": "≈25 YRS",
+     "color": "accent",
+     "at": "f1:ten"
+    }
+   ],
+   "note": "LAUNCHED APRIL 2001 · LONGEST-OPERATING SPACECRAFT AT MARS",
+   "source": "SOURCES: NASA · SPACE.COM · SPACENEWS"
+  },
+  {
+   "type": "timeline",
+   "from": "f2 -0.1",
+   "to": "f3 -0.1",
+   "label": "HOW THE MISSION ENDED",
+   "color": "danger",
+   "items": [
+    {
+     "date": "2013",
+     "title": "WHEEL 1 FAILS",
+     "sub": "3 OF 4 LEFT · 3 NEEDED",
+     "color": "neutral",
+     "at": "f2:One"
+    },
+    {
+     "date": "EARLY NOV 2026",
+     "title": "WHEEL 2 FAILS",
+     "sub": "ONLY 2 LEFT",
+     "color": "danger",
+     "at": "f2:another"
+    },
+    {
+     "date": "NOV–DEC",
+     "title": "THRUSTERS",
+     "sub": "STEERING ON LAST FUEL",
+     "color": "oil",
+     "at": "f2:thrusters"
+    },
+    {
+     "date": "DEC 6",
+     "title": "PRESSURE DROP",
+     "sub": "≈1–2 DAYS OF FUEL LEFT",
+     "color": "danger",
+     "at": "f2:pressure"
+    },
+    {
+     "date": "DEC 7",
+     "title": "FINAL COMMANDS",
+     "sub": "MISSION ENDED · NASA ANNOUNCED DEC 8",
+     "color": "accent",
+     "big": true,
+     "at": "f2:Final"
+    }
+   ],
+   "source": "SOURCES: NASA · SPACE.COM · SETI INSTITUTE"
+  },
+  {
+   "type": "facts",
+   "from": "f3 -0.1",
+   "to": "cta -0.1",
+   "color": "ok",
+   "items": [
+    {
+     "icon": "eye",
+     "big": "MAPPED MARS",
+     "text": "CHEMICAL ELEMENTS + MINERALS",
+     "color": "ok",
+     "at": "f3:mapped"
+    },
+    {
+     "icon": "drop",
+     "big": "WATER ICE",
+     "text": "SEARCHED BENEATH THE SURFACE",
+     "color": "info",
+     "at": "f3:ice"
+    },
+    {
+     "icon": "bolt",
+     "big": "1 ORBITER LEFT",
+     "text": "MARS RECONNAISSANCE ORBITER · PER REPORTS",
+     "color": "oil",
+     "at": "f3:Reports"
+    }
+   ],
+   "source": "SOURCES: NASA · SPACE.COM · STARLUST"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.6",
+     "lon": -100,
+     "lat": 25,
+     "R": 800
+    },
+    {
+     "at": "cta +1",
+     "lon": -116,
+     "lat": 33,
+     "R": 520
+    },
+    {
+     "at": "end",
+     "lon": -118,
+     "lat": 34,
+     "R": 500
+    }
+   ],
+   "markers": [
+    {
+     "loc": [
+      -118.17,
+      34.2
+     ],
+     "color": "accent"
+    }
+   ],
+   "lines": [
+    [
+     "ONE ORBITER LEFT",
+     "text"
+    ],
+    [
+     "WILL IT HOLD ON?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "NASA (MARS BLOG, DEC 8) · SPACE.COM · SPACENEWS · SETI INSTITUTE",
+    "STARLUST · COSMIC HERALD · ORBITAL WIRE · TECHNEWSREEL"
+   ]
+  }
+ ]
+}
