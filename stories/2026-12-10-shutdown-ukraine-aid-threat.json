@@ -1,0 +1,503 @@
+{
+ "id": "2026-12-10-shutdown-ukraine-aid-threat",
+ "lang": "en",
+ "gap": 0.8,
+ "script": [
+  {
+   "id": "hook",
+   "text": "A budget fight in Washington could cut Ukraine off by Friday. Is it a bluff?"
+  },
+  {
+   "id": "f1",
+   "text": "U.S. government funding runs out at midnight on Friday. President Trump wrote that if Democrats force a shutdown, troops would move out of Asia, Europe and Africa. And no further foreign aid, including to Ukraine."
+  },
+  {
+   "id": "f2",
+   "text": "Then came a draft Pentagon memo, first reported by the Wall Street Journal. It would suspend intelligence, munitions and logistics for Ukraine. A Pentagon official told ABC News Defense Secretary Hegseth would sign it as soon as a shutdown starts. Rubio backed the threat."
+  },
+  {
+   "id": "f3",
+   "text": "But there are limits. U.S. law sets a floor of seventy-six thousand troops in Europe. Republican Senator Roger Wicker called the threat a push on Congress. The House has passed a stopgap bill. The Senate has not. In Helsinki, Zelensky urged Washington to pressure Russia instead."
+  },
+  {
+   "id": "cta",
+   "text": "Will Congress avoid a shutdown by Friday? Yes or no?"
+  }
+ ],
+ "sections": [
+  {
+   "n": "01",
+   "name": "THE THREAT",
+   "seg": "f1",
+   "color": "danger"
+  },
+  {
+   "n": "02",
+   "name": "THE MEMO",
+   "seg": "f2",
+   "color": "info"
+  },
+  {
+   "n": "03",
+   "name": "THE LIMITS",
+   "seg": "f3",
+   "to": "cta -0.2",
+   "color": "violet"
+  }
+ ],
+ "thumbnail": {
+  "at": "f2:reported",
+  "focus": "Kiev",
+  "zoom": 1.35,
+  "kicker": "U.S. SHUTDOWN THREAT",
+  "kickerColor": "danger",
+  "lines": [
+   [
+    "FRIDAY MIDNIGHT",
+    "text"
+   ],
+   [
+    "AID CUT OFF?",
+    "accent"
+   ]
+  ],
+  "source": "PER TRUMP POST · DRAFT PENTAGON MEMO (WSJ) · DEC 7–9"
+ },
+ "scenes": [
+  {
+   "type": "globe",
+   "from": 0,
+   "to": "hook$ +0.25",
+   "exit": "zoom",
+   "view": [
+    {
+     "at": 0,
+     "lon": -45,
+     "lat": 45,
+     "R": 380
+    },
+    {
+     "at": 3.8,
+     "lon": 22,
+     "lat": 50,
+     "R": 540
+    }
+   ],
+   "chip": {
+    "text": "WASHINGTON → KYIV · DEC 10, 2026",
+    "at": 0.25
+   },
+   "highlights": [
+    {
+     "iso": "USA",
+     "color": "danger",
+     "alpha": 0.45,
+     "at": "hook:budget"
+    },
+    {
+     "iso": "UKR",
+     "color": "info",
+     "alpha": 0.55,
+     "at": "hook:Ukraine"
+    }
+   ],
+   "markers": [
+    {
+     "loc": "Kiev",
+     "color": "info",
+     "at": "hook:Ukraine",
+     "label": "KYIV",
+     "sub": "U.S. SUPPORT AT STAKE",
+     "dx": -300,
+     "dy": -150,
+     "big": true
+    }
+   ],
+   "headline": {
+    "at": "hook:fight",
+    "lines": [
+     [
+      "SHUTDOWN THREAT",
+      "text",
+      84
+     ],
+     [
+      "UKRAINE CUT OFF?",
+      "danger",
+      96
+     ]
+    ]
+   },
+   "card": {
+    "at": "hook:bluff",
+    "icon": "eye",
+    "iconColor": "accent",
+    "color": "accent",
+    "kicker": "DEADLINE: FRIDAY MIDNIGHT",
+    "title": "A BLUFF?",
+    "reticle": true
+   }
+  },
+  {
+   "type": "map",
+   "from": "hook$ +0.25",
+   "to": "cta -0.1",
+   "center": [
+    18,
+    50
+   ],
+   "camera": [
+    {
+     "at": "hook$ +0.25",
+     "lon": 22,
+     "lat": 50,
+     "dist": 43,
+     "pitch": 0,
+     "yaw": 0
+    },
+    {
+     "at": "f1 +0.4",
+     "lon": 12,
+     "lat": 49,
+     "dist": 78,
+     "pitch": 38,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "f1:Europe -0.3",
+     "lon": 9,
+     "lat": 50,
+     "dist": 46,
+     "pitch": 44,
+     "yaw": -3,
+     "oy": 200
+    },
+    {
+     "at": "f1:aid -0.3",
+     "lon": 26,
+     "lat": 49.5,
+     "dist": 40,
+     "pitch": 46,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "f2 +0.3",
+     "lon": 26,
+     "lat": 50,
+     "dist": 30,
+     "pitch": 50,
+     "yaw": 3,
+     "oy": 200
+    },
+    {
+     "at": "f2:Hegseth -0.3",
+     "lon": 24,
+     "lat": 50.2,
+     "dist": 22,
+     "pitch": 52,
+     "yaw": -2,
+     "oy": 200
+    },
+    {
+     "at": "f3 +0.3",
+     "lon": 10,
+     "lat": 50,
+     "dist": 56,
+     "pitch": 42,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "f3:Helsinki -0.4",
+     "lon": 25,
+     "lat": 56,
+     "dist": 52,
+     "pitch": 42,
+     "yaw": 0,
+     "oy": 200
+    },
+    {
+     "at": "cta",
+     "lon": 20,
+     "lat": 52,
+     "dist": 70,
+     "pitch": 40,
+     "yaw": 0,
+     "oy": 200
+    }
+   ],
+   "layers": [
+    {
+     "kind": "tint",
+     "iso": "UKR",
+     "color": "info",
+     "alpha": 0.8,
+     "fill": 0.28,
+     "at": "f1 +0.2"
+    },
+    {
+     "kind": "tint",
+     "iso": "DEU",
+     "color": "accent",
+     "alpha": 0.45,
+     "fill": 0.06,
+     "at": "f1:Europe"
+    },
+    {
+     "kind": "tint",
+     "iso": "POL",
+     "color": "accent",
+     "alpha": 0.4,
+     "fill": 0.05,
+     "at": "f1:Europe +0.2"
+    },
+    {
+     "kind": "tint",
+     "iso": "ITA",
+     "color": "accent",
+     "alpha": 0.4,
+     "fill": 0.05,
+     "at": "f1:Europe +0.4"
+    },
+    {
+     "kind": "callout",
+     "loc": "Berlin",
+     "place": "WASHINGTON",
+     "icon": "flag",
+     "screen": [
+      190,
+      400
+     ],
+     "at": "f1:Trump",
+     "until": "f1$"
+    },
+    {
+     "kind": "card",
+     "screen": [
+      90,
+      560,
+      780
+     ],
+     "title": "TRUMP ON TRUTH SOCIAL",
+     "badge": "DEC 7",
+     "color": "danger",
+     "at": "f1:troops -0.3",
+     "until": "f1$ +0.1",
+     "rows": [
+      {
+       "icon": "jet",
+       "text": "IF SHUTDOWN: TROOPS MOVED FROM ASIA, EUROPE, AFRICA",
+       "at": "f1:troops"
+      },
+      {
+       "icon": "money",
+       "text": "NO FURTHER FOREIGN AID, INCL. UKRAINE",
+       "at": "f1:aid"
+      }
+     ]
+    },
+    {
+     "kind": "route",
+     "path": [
+      "Rzeszow",
+      "Kiev"
+     ],
+     "style": "flow",
+     "color": "info",
+     "width": 6,
+     "at": "f2 +0.2",
+     "label": {
+      "text": "U.S. SUPPORT ROUTE",
+      "sub": "ILLUSTRATIVE",
+      "loc": [
+       26.5,
+       50.9
+      ],
+      "dx": 60,
+      "dy": -140,
+      "at": "f2 +0.4",
+      "until": "f2:suspend"
+     }
+    },
+    {
+     "kind": "stamp",
+     "text": "SUPPORT SUSPENDED?",
+     "icon": "x",
+     "color": "danger",
+     "screen": [
+      540,
+      480
+     ],
+     "note": "DRAFT MEMO · ONLY IF SHUTDOWN",
+     "at": "f2:suspend",
+     "until": "f2:official -0.1"
+    },
+    {
+     "kind": "card",
+     "screen": [
+      90,
+      330,
+      780
+     ],
+     "title": "DRAFT PENTAGON MEMO",
+     "badge": "UNSIGNED",
+     "color": "info",
+     "at": "f2:official",
+     "until": "f2$ +0.1",
+     "rows": [
+      {
+       "icon": "eye",
+       "text": "INTELLIGENCE · MUNITIONS · LOGISTICS",
+       "at": "f2:official"
+      },
+      {
+       "icon": "check",
+       "text": "SIGNED \"IMMEDIATELY\" IF SHUTDOWN · PER OFFICIAL (ABC)",
+       "at": "f2:Hegseth"
+      },
+      {
+       "icon": "flag",
+       "text": "RUBIO BACKS THE THREAT",
+       "at": "f2:Rubio"
+      }
+     ]
+    },
+    {
+     "kind": "marker",
+     "loc": "Helsinki",
+     "style": "pulse",
+     "color": "violet",
+     "at": "f3:Helsinki",
+     "label": {
+      "text": "HELSINKI",
+      "sub": "ZELENSKY · DEC 8",
+      "dx": -260,
+      "dy": -120
+     }
+    },
+    {
+     "kind": "bubble",
+     "screen": [
+      90,
+      360,
+      700
+     ],
+     "kicker": "ZELENSKY · PER AP",
+     "text": "\"TIME TO ... PRESSURE RUSSIA\"",
+     "color": "violet",
+     "at": "f3:Zelensky",
+     "until": "cta -0.2"
+    }
+   ]
+  },
+  {
+   "type": "facts",
+   "from": "f3:floor -0.4",
+   "to": "f3:Helsinki -0.4",
+   "items": [
+    {
+     "icon": "shield",
+     "big": "76,000",
+     "text": "U.S. TROOP FLOOR IN EUROPE · SET BY LAW",
+     "color": "violet",
+     "at": "f3:floor"
+    },
+    {
+     "icon": "people",
+     "big": "WICKER",
+     "text": "GOP SENATOR: THREAT IS A PUSH ON CONGRESS",
+     "color": "oil",
+     "at": "f3:Wicker"
+    },
+    {
+     "icon": "check",
+     "big": "HOUSE",
+     "text": "STOPGAP PASSED · SENATE NOT YET",
+     "color": "ok",
+     "at": "f3:House"
+    }
+   ],
+   "source": "AL JAZEERA · THE HILL · CBS NEWS · NPR · DEC 8–9, 2026"
+  },
+  {
+   "type": "end",
+   "from": "cta +0.1",
+   "to": "end",
+   "view": [
+    {
+     "at": "cta -0.4",
+     "lon": -20,
+     "lat": 48,
+     "R": 420
+    },
+    {
+     "at": "cta +1",
+     "lon": -25,
+     "lat": 45,
+     "R": 440
+    },
+    {
+     "at": "end",
+     "lon": -25,
+     "lat": 45,
+     "R": 440
+    }
+   ],
+   "highlights": [
+    {
+     "iso": "USA",
+     "color": "danger",
+     "alpha": 0.4
+    },
+    {
+     "iso": "UKR",
+     "color": "info",
+     "alpha": 0.5
+    }
+   ],
+   "markers": [
+    {
+     "loc": "Kiev",
+     "color": "info"
+    }
+   ],
+   "lines": [
+    [
+     "SHUTDOWN AVOIDED",
+     "text"
+    ],
+    [
+     "BY FRIDAY?",
+     "accent"
+    ]
+   ],
+   "sources": [
+    "NBC, ABC, CBC, AXIOS, BLOOMBERG, AP, AL JAZEERA,",
+    "THE HILL, CBS, NPR, TIME · DEC 7–9, 2026"
+   ]
+  }
+ ],
+ "upload": {
+  "title": "Trump Ties Ukraine Aid to a Shutdown. Bluff or Real? #shorts",
+  "description": "U.S. government funding runs out at midnight on Friday, December 11, 2026. On Monday, December 7, President Donald Trump wrote on Truth Social that if Democrats force a shutdown, the U.S. would be \"forced to move our Troops from Asia, Europe (including Ukraine and NATO), Africa, and other parts of the World\", and would \"not be in a position to give any further Foreign Aid, including to Ukraine\" (as quoted by NBC News, ABC News, CBC and others). A draft, unsigned Pentagon memo, first reported by the Wall Street Journal and later obtained by CBS News and AP, would suspend Pentagon support for Ukraine, including intelligence sharing, munitions and logistics, if funding lapses. A Pentagon official told ABC News that Defense Secretary Pete Hegseth would sign it immediately if a shutdown begins. On December 9, Secretary of State Marco Rubio said the threat \"makes all the sense\" (Al Jazeera). Limits: U.S. law bars using funds to cut U.S. forces in Europe below 76,000 for more than 45 days unless conditions set by Congress are met; Axios reports that Pentagon shutdown guidance keeps operations needed to protect life and property running. Senate Armed Services chair Roger Wicker played down the threat as pressure on lawmakers to act; Democratic Sen. Richard Blumenthal called the memo \"totally irresponsible and reprehensible\". The House passed a short-term funding bill on Wednesday; the Senate had not acted as of this video. In Helsinki on December 8, Ukrainian President Volodymyr Zelensky urged Washington to put pressure on Russia instead (AP). The support route on the map is illustrative.\n\nSources:\nNBC News, Dec 7, 2026: Trump threatens to pull troops, Ukraine aid if Congress doesn't avoid government shutdown\nABC News, Dec 2026: Trump threatens removal of US troops from around the world if government shuts down\nBloomberg, Dec 7, 2026: Trump Threatens to Move US Troops, Cut Ukraine Aid Over Shutdown Standoff\nAxios, Dec 7, 2026: Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise.\nCBC News, Dec 2026: Trump administration ready to halt Ukraine intelligence support, move troops from Europe if shutdown occurs\nThe Hill, Dec 2026: Pete Hegseth readies memo to suspend all Ukraine support if government shuts down; Senators slam Pete Hegseth over memo suspending Ukraine aid in shutdown\nAl Jazeera, Dec 8–9, 2026: US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?; Rubio backs Trump's troop, Ukraine aid threats\nAP via PBS NewsHour / Washington Post, Dec 8, 2026: Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine\nTime, Dec 8, 2026: Zelensky Calls for Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid\nCBS News, Dec 9, 2026: House passes short-term funding bill to avoid shutdown as broader Senate deal stalls\nNPR, Dec 9, 2026: Republicans are on divergent paths as they try to avoid another government shutdown",
+  "tags": [
+   "Ukraine",
+   "Trump",
+   "government shutdown",
+   "Hegseth",
+   "Pentagon",
+   "Rubio",
+   "Zelensky",
+   "US troops Europe",
+   "NATO",
+   "Congress",
+   "Ukraine aid",
+   "geopolitics",
+   "news",
+   "shorts"
+  ],
+  "cover": "f2:suspend"
+ }
+}
